@@ -1,0 +1,620 @@
+<!-- 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md -->
+<!-- 🛡️ AI・検索エンジン・JS無効クローラーが直接取得できるよう、全本文とJSON-LDをこのHTMLに静的出力する。架空UIや廃止済み操作（Board貼り付け等）を追加しないこと。 -->
+<!DOCTYPE html>
+<html lang="ko" data-static-locale="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adry — Creative Infrastructure Platform | 오드리 합동회사</title>
+  <meta name="description" content="Adry는 소재 제공(Upload), Exif 광학 메타데이터 기반 발견(Discover), Board 저장을 통한 선택의 시각화(Save), 원본 파일 취득(Download), 복합 형식 작품 공개(Work)를 통합한 Creative Infrastructure Platform입니다." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#17181C" id="theme-color" />
+  <meta name="apple-itunes-app" content="app-id=1618734040" />
+
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="canonical" href="https://adry.jp/ko/product/" />
+  <link rel="alternate" hreflang="ja" href="https://adry.jp/product/" />
+  <link rel="alternate" hreflang="en" href="https://adry.jp/en/product/" />
+  <link rel="alternate" hreflang="ko" href="https://adry.jp/ko/product/" />
+  <link rel="alternate" hreflang="x-default" href="https://adry.jp/product/" />
+
+  <meta property="og:title" content="Adry — Creative Infrastructure Platform | 오드리 합동회사" />
+  <meta property="og:description" content="Adry는 소재 제공(Upload), Exif 광학 메타데이터 기반 발견(Discover), Board 저장을 통한 선택의 시각화(Save), 원본 파일 취득(Download), 복합 형식 작품 공개(Work)를 통합한 Creative Infrastructure Platform입니다." />
+  <meta property="og:image" content="https://adry.jp/assets/product/02-discover-list.png" />
+  <meta property="og:url" content="https://adry.jp/ko/product/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Adry" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Adry — Creative Infrastructure Platform | 오드리 합동회사" />
+  <meta name="twitter:description" content="Adry는 소재 제공(Upload), Exif 광학 메타데이터 기반 발견(Discover), Board 저장을 통한 선택의 시각화(Save), 원본 파일 취득(Download), 복합 형식 작품 공개(Work)를 통합한 Creative Infrastructure Platform입니다." />
+  <meta name="twitter:image" content="https://adry.jp/assets/product/02-discover-list.png" />
+
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adry.jp/#organization",
+      "name": "오드리 합동회사",
+      "alternateName": "Audrey LLC",
+      "legalName": "Ａｕｄｒｅｙ合同会社",
+      "url": "https://adry.jp/",
+      "logo": "https://adry.jp/assets/ogp.png",
+      "foundingDate": "2024-04-17",
+      "founder": {
+        "@type": "Person",
+        "name": "나카무라 켄토"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "JP",
+        "postalCode": "565-0845",
+        "addressRegion": "오사카부",
+        "addressLocality": "스이타시",
+        "streetAddress": "야마테초 3-9-13-207"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": "https://adry.jp/support/",
+        "email": "support@adry.jp",
+        "availableLanguage": [
+          "ja",
+          "en",
+          "ko"
+        ]
+      },
+      "sameAs": [
+        "https://adry-jp.com/",
+        "https://apps.apple.com/app/adry/id1618734040"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://adry.jp/#website",
+      "url": "https://adry.jp/",
+      "name": "Adry Corporate Site",
+      "publisher": {
+        "@id": "https://adry.jp/#organization"
+      },
+      "inLanguage": [
+        "ja",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://adry.jp/product/#adry",
+      "name": "Adry",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Creative Infrastructure Platform",
+      "operatingSystem": "Web, iOS",
+      "url": "https://adry-jp.com/",
+      "downloadUrl": "https://apps.apple.com/app/adry/id1618734040",
+      "installUrl": "https://apps.apple.com/app/adry/id1618734040",
+      "description": "소재 제공(Upload), 광학 Exif 메타데이터 기반 발견(Discover), Board 큐레이션 저장(Save), 원본 바이트 다운로드(Download), 복합 형식 작품 공개(Work)를 통합한 Creative Infrastructure Platform.",
+      "inLanguage": [
+        "ja",
+        "en",
+        "ko"
+      ],
+      "publisher": {
+        "@id": "https://adry.jp/#organization"
+      },
+      "creator": {
+        "@id": "https://adry.jp/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "JPY"
+      },
+      "featureList": [
+        "01. Upload: 30종 크리에이티브 파일 업로드, 무단 다운로드 차단 미리보기, 개인정보가 제거된 13개 항목 광학 Exif 인덱싱",
+        "02. Discover: 카메라 제조사·기종·렌즈·ISO 등 Exif 속성 값 기반 사진 탐색 및 작가 Account Board 이동",
+        "03. Save: 1줄 저장 명령어와 Board 지정을 통한 리소스 큐레이션 및 선택 맥락 시각화",
+        "04. Download: Web 저장 명령어 확장자 지정을 통한 무손실 원본 바이트 다운로드 및 외부 제작 소프트웨어 연동",
+        "05. Work: ARCHIVE STUDIO 기반 6종 형식(글·음악·영상·사진·ZINE/의류·이벤트) 작품 제작, Public Catalog 발행, 타인의 열람·저장"
+      ],
+      "screenshot": [
+        "https://adry.jp/assets/product/01-upload-select.png",
+        "https://adry.jp/assets/product/02-discover-exif.png",
+        "https://adry.jp/assets/product/03-save-modal.png",
+        "https://adry.jp/assets/product/04-download-command.png",
+        "https://adry.jp/assets/product/05-work-studio.png"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://adry.jp/ko/product/#webpage",
+      "url": "https://adry.jp/ko/product/",
+      "name": "Adry — Creative Infrastructure Platform | 오드리 합동회사",
+      "description": "Adry는 소재 제공(Upload), Exif 광학 메타데이터 기반 발견(Discover), Board 저장을 통한 선택의 시각화(Save), 원본 파일 취득(Download), 복합 형식 작품 공개(Work)를 통합한 Creative Infrastructure Platform입니다.",
+      "inLanguage": "ko",
+      "isPartOf": {
+        "@id": "https://adry.jp/#website"
+      },
+      "about": {
+        "@id": "https://adry.jp/product/#adry"
+      },
+      "breadcrumb": {
+        "@id": "https://adry.jp/ko/product/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://adry.jp/ko/product/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://adry.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "프로덕트",
+          "item": "https://adry.jp/ko/product/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo-link" href="/">
+        <span class="chop-logo" aria-label="Adry"></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="/" data-i18n="navHome">홈</a>
+        <a class="nav-link" href="/?page=adry" data-i18n="navAdry">Adry</a>
+        <a class="nav-link" href="/ko/product/" aria-current="page" data-i18n="navProduct">프로덕트</a>
+        <a class="nav-link" href="/terms/" data-i18n="navTerms">이용약관</a>
+        <a class="nav-link" href="/guidelines/" data-i18n="navGuidelines">가이드라인</a>
+        <a class="nav-link" href="/privacy/" data-i18n="navPrivacy">개인정보처리방침</a>
+        <a class="nav-link" href="/data-ai/" data-i18n="navDataAi">데이터・AI</a>
+        <a class="nav-link" href="/support/" data-i18n="navSupport">문의</a>
+        <div class="lang-switcher">
+          <a class="lang-btn" href="/product/" data-lang-target="ja" hreflang="ja">日本語</a>
+          <a class="lang-btn" href="/en/product/" data-lang-target="en" hreflang="en">English</a>
+          <a class="lang-btn is-active" href="/ko/product/" data-lang-target="ko" hreflang="ko">한국어</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="product-main">
+    <article class="product-article">
+      <header class="product-hero">
+        <div>
+          <p class="product-category">Creative Infrastructure Platform</p>
+          <h1 class="product-title">Adry</h1>
+          <div class="product-access">
+            <a class="product-access-link" href="https://adry-jp.com/" target="_blank" rel="noopener noreferrer">Web 앱 열기 (adry-jp.com) ↗</a>
+            <a class="product-access-link" href="https://apps.apple.com/app/adry/id1618734040" target="_blank" rel="noopener noreferrer">App Store에서 iOS 앱 보기 ↗</a>
+          </div>
+        </div>
+        <div>
+          <p class="product-statement">원본 소재가 제공되고 발견되어 새로운 작품으로 완성되기까지의 순환을 하나의 기반 위에.</p>
+          <p class="product-summary">Adry는 사진·영상·음원·문서 등 1차 소재의 제공부터 광학 메타데이터(Exif)를 통한 발견, Board 저장을 통한 안목의 시각화, 제작 소프트웨어로 직결되는 원본 파일 취득, 그리고 완성된 Work의 공개와 순환까지 일관되게 지원하는 Creative Infrastructure Platform입니다.</p>
+        </div>
+      </header>
+
+      <nav class="product-index-nav" aria-label="프로덕트의 5가지 핵심 흐름">
+        <ol class="product-index-list">
+          <li class="product-index-item">
+            <a class="product-index-link" href="#upload">
+              <span class="product-index-num">01</span>
+              <span class="product-index-en">Upload</span>
+              <span class="product-index-sub">소재를 제공하다</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#discover">
+              <span class="product-index-num">02</span>
+              <span class="product-index-en">Discover</span>
+              <span class="product-index-sub">소재를 발견하다</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#save">
+              <span class="product-index-num">03</span>
+              <span class="product-index-en">Save</span>
+              <span class="product-index-sub">무엇을 선택했는가</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#download">
+              <span class="product-index-num">04</span>
+              <span class="product-index-en">Download</span>
+              <span class="product-index-sub">소재를 취득하다</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#work">
+              <span class="product-index-num">05</span>
+              <span class="product-index-en">Work</span>
+              <span class="product-index-sub">무엇을 만들었는가</span>
+            </a>
+          </li>
+        </ol>
+      </nav>
+
+      <section class="product-flow" id="upload" aria-labelledby="heading-upload">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">01</span>
+              <span class="product-flow-stage">Upload</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-upload">Upload｜소재를 제공하다</h2>
+            <p class="product-flow-lead">1차 창작 소재를 무단 유출과 열화로부터 보호하면서, 다음 발견과 제작으로 이어지는 정규 미리보기 및 광학 메타데이터로 네트워크에 제공합니다.</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-3">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">01.1</span>
+              <h3 class="product-step-title">기기에서 파일 선택</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../../assets/product/01-upload-select.png" alt="Adry 파일 업로드 모달 화면. 사진·동영상 및 파일 선택 버튼, 선택된 IMG_1957.heic, 추가 저장처 Board(Vinyl Archive) 및 공개 권리 확인 체크 상태" width="416" height="880" loading="eager" decoding="async">
+              </div>
+              <figcaption class="product-caption">Feed 또는 프로필의 업로드 바에서 사진·영상·음원·문서·텍스트(총 30개 형식)를 선택하고, 제목 조정 및 추가 저장 Board 지정, 공개 권리 확인을 진행합니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">01.2</span>
+              <h3 class="product-step-title">파일 업로드 및 공개 반영 확인</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../../assets/product/01-upload-published.png" alt="업로드 완료 후 IMG_1957.heic가 Feed와 MyBoard에 자동 반영되어 표시된 화면" width="416" height="880" loading="eager" decoding="async">
+              </div>
+              <figcaption class="product-caption">검사가 완료되면 1파일=1Post로 본인의 Feed와 MyBoard(및 지정한 Board)에 자동 반영됩니다. 브라우저에서의 무단 직접 저장은 차단되며 Adry 내에서 즉시 미리보기·재생할 수 있습니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">01.3</span>
+              <h3 class="product-step-title">Exif 등 메타데이터 확인</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait is-paper">
+                <img src="../../assets/product/01-upload-exif-ios.png" alt="iOS 앱 파일 상세 화면에서 우측 상단 Exif를 열어 Apple, iPhone 13 Pro Max, 렌즈, 초점거리 5.7mm, F1.5, 1/60초, ISO 200, 해상도 2820×3760, HEIF 형식을 확인하는 화면" width="860" height="1870" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">공개된 사진 상세 우측 상단의 Exif에서 촬영 정보를 확인합니다. GPS 위치 정보·시리얼 번호 등 개인정보는 자동 제외되고 허용된 최대 13개 광학 항목만 구조화되어 표시됩니다.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="discover" aria-labelledby="heading-discover">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">02</span>
+              <span class="product-flow-stage">Discover</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-discover">Discover｜소재를 발견하다</h2>
+            <p class="product-flow-lead">카메라·렌즈·노출 등 물리적 촬영 속성과 창작자의 Account Board를 기점으로 소재와 사람을 입체적으로 탐색합니다.</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-2">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.1</span>
+              <h3 class="product-step-title">Feed에서 사진 선택</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../../assets/product/02-discover-feed.png" alt="Adry Feed에 정렬된 사진 파일 Post 그리드 화면" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Feed에 배열된 사진과 크리에이티브 리소스 중 관심 있는 파일을 선택해 상세 뷰어를 엽니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.2</span>
+              <h3 class="product-step-title">Exif 정보를 열고 카메라·렌즈 속성 선택</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../../assets/product/02-discover-exif.png" alt="사진 상세 화면에서 Exif 표를 펼쳐 Apple, iPhone 13 Pro Max, 렌즈명, F1.5, ISO 200 등의 밑줄 링크 값이 표시된 상태" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">우측 상단 Exif를 펼치면 카메라 제조사·기종·렌즈·초점거리·조리개·ISO 감도 등의 값이 밑줄 링크로 표시됩니다. 원하는 속성 값을 선택해 탐색을 이어갑니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.3</span>
+              <h3 class="product-step-title">동일한 속성을 가진 사진 목록 표시</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../../assets/product/02-discover-list.png" alt="카메라 제조사 Apple 조건과 일치하는 공개 사진 Post 5건이 최신순으로 정렬된 목록 화면" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">선택한 Exif 속성 값과 일치하는 공개 사진 Post가 최신순 Feed 형식으로 나열되어, 동일한 장비나 조건으로 촬영된 다양한 시선을 비교·발견할 수 있습니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.4</span>
+              <h3 class="product-step-title">작가의 Account Board로 이동</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../../assets/product/02-discover-account.png" alt="작가 Kent Nakamura (@kent)의 Account Board 화면에 공개 및 저장된 리소스가 나열된 모습" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">상세 화면 좌측 상단의 밑줄 표시된 작가 이름을 선택하면 해당 창작자의 Account Board로 이동하여, 작가가 제공·수집한 다른 소재들을 함께 탐색할 수 있습니다.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="save" aria-labelledby="heading-save">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">03</span>
+              <span class="product-flow-stage">Save</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-save">Save｜무엇을 선택했는가</h2>
+            <p class="product-flow-lead">무엇을 만들었는지뿐 아니라 무엇을 고르고 어떤 이름으로 묶었는지도 창작자의 고유한 관점입니다. Board 저장을 통해 선택의 맥락을 아카이브화합니다.</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-3">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">03.1</span>
+              <h3 class="product-step-title">타인의 파일 선택</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../../assets/product/03-save-select.png" alt="파일 상세 화면 하단에 밑줄이 있는 저장 및 신고 버튼이 표시된 모습" width="416" height="920" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Feed나 탐색 화면에서 셀을 0.4초 길게 누르거나 상세 화면의 저장 버튼을 눌러 저장 모달을 실행합니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">03.2</span>
+              <h3 class="product-step-title">Board에 저장</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../../assets/product/03-save-modal.png" alt="저장 모달의 명령어 입력란에 { Vinyl Archive } rambler_session.public 이 입력되고 Vinyl Archive Board가 선택된 화면" width="416" height="920" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">1줄 명령어 입력란({ Board명 } 저장명.public)과 저장처 목록에서 대상 Board, 저장 이름, 공개 범위(공개/비공개)를 지정해 저장합니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">03.3</span>
+              <h3 class="product-step-title">저장한 리소스를 Board에서 확인</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../../assets/product/03-save-board.png" alt="Vinyl Archive (@vinyl_archive) Board에 저장명 rambler_session 으로 리소스가 반영된 화면" width="416" height="920" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">저장된 리소스는 지정한 Board 및 본인의 Account Board·Feed에 즉시 반영되어, 창작자의 큐레이션 컬렉션으로 축적·공유됩니다.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="download" aria-labelledby="heading-download">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">04</span>
+              <span class="product-flow-stage">Download</span>
+            </div>
+            <span class="product-flow-surface">Web Desktop</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-download">Download｜소재를 취득하다</h2>
+            <p class="product-flow-lead">열람 화면에서의 무단 스크래핑은 차단하되, 실제 제작 단계에서는 Web 저장 명령어에 파일 형식을 지정해 재압축 없는 원본 바이트를 즉시 다운로드할 수 있습니다.</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-3">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">04.1</span>
+              <h3 class="product-step-title">Web 데스크톱에서 파일 선택</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-desktop-tall">
+                <img src="../../assets/product/04-download-select.png" alt="Web 데스크톱 파일 상세 화면에서 고해상도 사진 미리보기와 하단 저장 버튼이 표시된 모습" width="1010" height="896" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Web 데스크톱 화면에서 활용하려는 파일 Post를 선택하고 해상도와 원본 포맷을 확인한 뒤 저장 모달을 엽니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">04.2</span>
+              <h3 class="product-step-title">저장 명령어로 파일 형식 지정</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-desktop-tall">
+                <img src="../../assets/product/04-download-command.png" alt="Web 데스크톱 저장 모달에 확장자를 명시한 { Vinyl Archive } rambler_sleeve_master.heic.public 명령어가 입력된 모습" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">명령어 입력란에 원본 파일 확장자(.heic / .jpg / .png / .wav / .mp4 / .pdf 등 30개 형식)를 명시하여 저장을 실행합니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">04.3</span>
+              <h3 class="product-step-title">원본 파일을 다운로드하여 제작 소프트웨어에서 활용</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-desktop-tall">
+                <img src="../../assets/product/04-download-complete.png" alt="Board 저장 완료 알림과 함께 rambler_sleeve_master.heic 원본 파일이 다운로드 반영된 Web 데스크톱 화면" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Board 저장 기록과 동시에 미리보기 변환본이 아닌 원본 파일(원본 포맷·원본 바이트)이 기기에 다운로드되어 사진 현상·디자인·영상 편집·DAW 등 외부 제작 도구에서 바로 사용할 수 있습니다.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="work" aria-labelledby="heading-work">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">05</span>
+              <span class="product-flow-stage">Work</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-work">Work｜무엇을 만들었는가</h2>
+            <p class="product-flow-lead">수집한 소재와 영감으로 완성한 결과물을 복합 표현 단위인 Work로 구성·공개하여, 다시 타인의 발견과 저장으로 이어지는 창작 순환을 완성합니다.</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-2">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.1</span>
+              <h3 class="product-step-title">ARCHIVE STUDIO에서 Work 구성</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../../assets/product/05-work-studio.png" alt="ARCHIVE STUDIO 편집 화면. 작품명 THE AWAKENING — VINYL &amp; MONOLITH 와 음악·사진·ZINE/의류 형식이 복수 선택된 상태" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">프로필의 Work에서 ARCHIVE STUDIO를 열고 작품명과 표현 형식(글·음악·영상·사진·ZINE/의류·이벤트 6종 복수 선택 가능), 커버 이미지, 각 형식의 미디어와 사양을 구성합니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.2</span>
+              <h3 class="product-step-title">제작한 Work 공개</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../../assets/product/05-work-publish.png" alt="ARCHIVE STUDIO 하단에서 ZINE 사양과 한줄 메모 입력 후 공개 상태를 공개로 선택하고 변경 저장 버튼을 누르는 화면" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">사양·한줄 메모·Feed 표시 방식(카드/Grid)·소재 기기 저장 허용 여부를 설정하고 공개 상태를 공개로 저장하면 Public Catalog 및 고유 공개 URL로 발행됩니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.3</span>
+              <h3 class="product-step-title">Public Catalog 및 형식별 갤러리 감상</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../../assets/product/05-work-gallery.png" alt="공개된 Work의 사진 감상 갤러리 화면(ARCHIVE A—04 PHOTOGRAPHY / SLEEVE &amp; GROOVE 01)" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">발행된 Work는 Public Catalog에 색인되며, 로그인 없이 열람 가능한 공개 URL에서 사진·음악·영상·글·사양별 감상 화면과 WORK DETAILS를 확인할 수 있습니다.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.4</span>
+              <h3 class="product-step-title">타인의 열람 및 Feed·Board 저장</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../../assets/product/05-work-share-save.png" alt="공개된 Work의 SHARE 공유 모달에 LINK CARD 미리보기와 01 Feed에 저장하기, 02 URL 복사 메뉴가 표시된 화면" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">감상자는 Work 카드를 0.4초 길게 누르거나 SHARE 메뉴의 &quot;01 Feed에 저장하기&quot;를 통해 저장 모달을 열고 자신의 Feed나 원하는 Board에 작품을 저장할 수 있습니다.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-specs" id="specifications" aria-labelledby="heading-specifications">
+        <div class="product-specs-head">
+          <h2 class="product-specs-title" id="heading-specifications">Platform Architecture &amp; Specifications</h2>
+          <p class="product-specs-note">현재 운영 중인 Adry 플랫폼의 실제 구현 사양입니다.</p>
+        </div>
+        <dl class="product-spec-list">
+          <div class="product-spec-row">
+            <dt class="product-spec-term">프로덕트명</dt>
+            <dd class="product-spec-desc">Adry</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">사업 카테고리</dt>
+            <dd class="product-spec-desc">Creative Infrastructure Platform</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">핵심 워크플로</dt>
+            <dd class="product-spec-desc">01. Upload (소재 제공) / 02. Discover (Exif·작가 탐색) / 03. Save (Board 큐레이션) / 04. Download (원본 파일 취득) / 05. Work (복합 형식 작품 발행 및 공개 카탈로그)</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">지원 플랫폼</dt>
+            <dd class="product-spec-desc">Web 애플리케이션 (<a href="https://adry-jp.com/" target="_blank" rel="noopener noreferrer">https://adry-jp.com/</a>) / iOS 앱 (<a href="https://apps.apple.com/app/adry/id1618734040" target="_blank" rel="noopener noreferrer">App Store</a>)</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">지원 파일 형식 (30종)</dt>
+            <dd class="product-spec-desc">이미지 (JPG, JPEG, PNG, WebP, GIF, HEIC, HEIF) / 영상 (MP4, MOV, WebM, M4V) / 오디오 (MP3, M4A, WAV, FLAC, AAC, AIFF, OGG) / 문서·텍스트 (PDF, TXT, DOC, DOCX, XLS, XLSX, PPT, PPTX, Pages, Numbers, Keynote)</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">메타데이터 및 원본 보호</dt>
+            <dd class="product-spec-desc">허용 목록 기반 촬영 Exif 추출(최대 13개 항목, GPS 위치·시리얼 번호 등 개인정보 자동 제외). 일반 열람 시 Canvas 렌더링·청크 전송으로 무단 저장을 차단하며, Web 저장 명령어의 명시적 확장자 지정(및 작가가 허용한 Work 소재) 시에만 원본 바이트 다운로드를 수행.</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">Work 표현 형식 (6종)</dt>
+            <dd class="product-spec-desc">글 (Essay) / 음악 (Music) / 영상 (Video) / 사진 (Photography) / ZINE·의류 (Object) / 이벤트 (Event) — ARCHIVE STUDIO 편집 및 Public Catalog 공개 지원.</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">데이터 및 AI 정책</dt>
+            <dd class="product-spec-desc">사용자가 업로드한 소재와 작품을 당사 또는 외부 AI 사업자의 파운데이션 모델 학습 데이터로 사용하지 않습니다 (상세: <a href="/data-ai/">데이터 취급 및 AI 정책</a>).</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">운영 회사</dt>
+            <dd class="product-spec-desc">오드리 합동회사 (Audrey LLC / Ａｕｄｒｅｙ合同会社) / 설립: 2024년 4월 17일 / 대표: 나카무라 켄토 / 소재지: 일본 오사카부 스이타시 야마테초 3-9-13-207</dd>
+          </div>
+        </dl>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a class="footer-logo" href="/">
+          <span class="chop-logo" aria-label="Adry"></span>
+        </a>
+        <div class="lang-switcher">
+          <a class="lang-btn" href="/product/" data-lang-target="ja" hreflang="ja">日本語</a>
+          <a class="lang-btn" href="/en/product/" data-lang-target="en" hreflang="en">English</a>
+          <a class="lang-btn is-active" href="/ko/product/" data-lang-target="ko" hreflang="ko">한국어</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link" href="/ko/product/" data-i18n="navProduct">프로덕트</a>
+        <a class="footer-link" href="/terms/" data-i18n="navTerms">이용약관</a>
+        <a class="footer-link" href="/guidelines/" data-i18n="navGuidelines">가이드라인</a>
+        <a class="footer-link" href="/privacy/" data-i18n="navPrivacy">개인정보처리방침</a>
+        <a class="footer-link" href="/data-ai/" data-i18n="navDataAi">데이터・AI</a>
+        <a class="footer-link" href="/support/" data-i18n="navSupport">문의</a>
+        <a class="footer-link" href="/commerce/" data-i18n="navCommerce">특정상거래법 표기</a>
+      </div>
+      <div class="footer-bottom" data-i18n="footerCopyright">© 2025 Audrey LLC. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/i18n.js"></script>
+</body>
+</html>

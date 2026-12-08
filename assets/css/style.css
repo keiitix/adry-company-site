@@ -1,4 +1,5 @@
 /* 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/commerce/commerce_usage_design.md */
+/* 📘 プロダクトページ使用設計: /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md */
 :root {
   --color-background: #17181C;
   --color-surface: #1E1F24;
@@ -1034,5 +1035,438 @@ textarea:focus {
 @media (max-width: 768px) {
   .product-flow {
     scroll-margin-top: 184px;
+  }
+}
+
+/* ==========================================================================
+   プロダクト紹介ページ（/product/, /en/product/, /ko/product/）
+   マッシモ・ヴィネッリ準拠: 直角(0px)・Helvetica/Hiragino・太字禁止(400)・影/グラデなし・押せる文字は下線
+   ========================================================================== */
+
+.nav-link,
+.footer-link,
+.lang-btn {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: transparent;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible,
+.footer-link:hover,
+.footer-link:focus-visible,
+.lang-btn:hover,
+.lang-btn:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+.product-main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 48px 24px 112px;
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .product-main {
+    padding: 64px 48px 128px;
+  }
+}
+
+.product-hero {
+  border-top: 2px solid var(--color-text);
+  padding: 36px 0 56px;
+  border-bottom: 1px solid var(--color-border-strong);
+  display: grid;
+  grid-template-columns: minmax(0, 0.382fr) minmax(0, 0.618fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.product-category {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: 12px;
+}
+
+.product-title {
+  font-size: clamp(2.8rem, 6vw, 4.6rem);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+  margin-bottom: 28px;
+}
+
+.product-access {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  border-top: 1px solid var(--color-border);
+  padding-top: 16px;
+}
+
+.product-access-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: opacity 0.15s ease;
+}
+
+.product-access-link:hover,
+.product-access-link:focus-visible {
+  opacity: 0.72;
+}
+
+.product-statement {
+  font-size: clamp(1.22rem, 2.15vw, 1.68rem);
+  font-weight: 400;
+  line-height: 1.52;
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+  margin-bottom: 20px;
+}
+
+.product-summary {
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.8;
+  color: var(--color-text-muted);
+}
+
+/* 5フロー目次インデックス */
+.product-index-nav {
+  border-bottom: 1px solid var(--color-border-strong);
+}
+
+.product-index-list {
+  list-style: none;
+  padding-left: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.product-index-item {
+  border-right: 1px solid var(--color-border);
+}
+
+.product-index-item:last-child {
+  border-right: none;
+}
+
+.product-index-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 92px;
+  padding: 18px 16px;
+  transition: background-color 0.15s ease;
+}
+
+.product-index-link:hover,
+.product-index-link:focus-visible {
+  background: var(--color-hover-bg);
+}
+
+.product-index-num {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+.product-index-en {
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.product-index-sub {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+/* 各操作フローセクション */
+.product-flow {
+  padding: 72px 0;
+  border-bottom: 1px solid var(--color-border-strong);
+}
+
+.product-flow-head {
+  display: grid;
+  grid-template-columns: minmax(0, 0.382fr) minmax(0, 0.618fr);
+  gap: 48px;
+  align-items: baseline;
+  margin-bottom: 44px;
+}
+
+.product-flow-kicker {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.product-flow-number {
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+}
+
+.product-flow-stage {
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.product-flow-surface {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+}
+
+.product-flow-title {
+  font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--color-text);
+  margin-bottom: 14px;
+}
+
+.product-flow-lead {
+  font-size: 0.96rem;
+  font-weight: 400;
+  line-height: 1.78;
+  color: var(--color-text-muted);
+}
+
+/* 操作前後ステップグリッド */
+.product-steps {
+  list-style: none;
+  padding-left: 0;
+  display: grid;
+  gap: 28px;
+}
+
+.product-steps-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.product-steps-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.product-step {
+  border-top: 1px solid var(--color-border-strong);
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.product-step-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+@media (min-width: 961px) {
+  .product-step-head {
+    min-height: 2.9em;
+  }
+}
+
+.product-step-num {
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.product-step-title {
+  font-size: 0.98rem;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.product-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.product-frame {
+  width: 100%;
+  border: 1px solid var(--color-border-strong);
+  background: #141519;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-frame.is-portrait {
+  aspect-ratio: 416 / 900;
+}
+
+.product-frame.is-landscape {
+  aspect-ratio: 1010 / 720;
+}
+
+.product-frame.is-desktop-tall {
+  aspect-ratio: 1010 / 800;
+}
+
+.product-frame.is-paper {
+  background: #FFFFFF;
+}
+
+.product-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-caption {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.72;
+  color: var(--color-text-muted);
+}
+
+/* 仕様・アーキテクチャ一覧（AI・VC調査用構造化テーブル） */
+.product-specs {
+  padding-top: 72px;
+}
+
+.product-specs-head {
+  display: grid;
+  grid-template-columns: minmax(0, 0.382fr) minmax(0, 0.618fr);
+  gap: 48px;
+  align-items: baseline;
+  margin-bottom: 32px;
+}
+
+.product-specs-title {
+  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+.product-specs-note {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.product-spec-list {
+  border-top: 2px solid var(--color-text);
+}
+
+.product-spec-row {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--color-border);
+  align-items: baseline;
+}
+
+.product-spec-term {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.product-spec-desc {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--color-text-muted);
+  line-height: 1.75;
+}
+
+.product-spec-desc a {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.product-spec-desc a:hover {
+  opacity: 0.72;
+}
+
+@media (max-width: 960px) {
+  .product-hero,
+  .product-flow-head,
+  .product-specs-head {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .product-index-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .product-index-item {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .product-steps-3 {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .product-frame.is-portrait {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 720px) {
+  .product-main {
+    padding: 32px 20px 88px;
+  }
+
+  .product-index-list,
+  .product-steps-2,
+  .product-spec-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .product-index-item {
+    border-right: none;
+  }
+
+  .product-index-link {
+    min-height: 64px;
+    padding: 14px 4px;
+  }
+
+  .product-flow {
+    padding: 52px 0;
+  }
+
+  .product-spec-row {
+    gap: 6px;
+    padding: 14px 0;
   }
 }

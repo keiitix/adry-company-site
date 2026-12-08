@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /support/thanks
+Disallow: /support/thanks.html
+
+Sitemap: https://adry.jp/sitemap.xml

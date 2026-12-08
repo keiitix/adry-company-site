@@ -1,4 +1,5 @@
 /* 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/commerce/commerce_usage_design.md */
+/* 📘 プロダクトページ多言語連携設計: /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md */
 (function () {
   'use strict';
 
@@ -7,6 +8,7 @@
       siteTitleSuffix: " | Ａｕｄｒｅｙ合同会社",
       navHome: "ホーム",
       navAdry: "Adry",
+      navProduct: "プロダクト",
       navTerms: "利用規約",
       navGuidelines: "ガイドライン",
       navPrivacy: "プライバシーポリシー",
@@ -91,6 +93,7 @@
       siteTitleSuffix: " | Audrey LLC",
       navHome: "Home",
       navAdry: "Adry",
+      navProduct: "Product",
       navTerms: "Terms",
       navGuidelines: "Guidelines",
       navPrivacy: "Privacy",
@@ -175,6 +178,7 @@
       siteTitleSuffix: " | 오드리 합동회사",
       navHome: "홈",
       navAdry: "Adry",
+      navProduct: "프로덕트",
       navTerms: "이용약관",
       navGuidelines: "가이드라인",
       navPrivacy: "개인정보처리방침",
@@ -320,14 +324,31 @@
       }
     }
 
-    // URL更新（リロードなし）
-    try {
-      var url = new URL(window.location.href);
-      if (url.searchParams.get('lang') !== lang) {
-        url.searchParams.set('lang', lang);
-        window.history.replaceState({}, '', url.toString());
+    // 🔗 プロダクト紹介ページ（日英韓の独立静的HTML）へのリンク先を現在の言語に同期する。
+    // 🚫 JS無効クローラー向けに各HTML初期値の href="/product/"（または言語別パス）は壊さず、JS実行時のみ選択言語へ合わせる。
+    var productPathByLang = {
+      ja: '/product/',
+      en: '/en/product/',
+      ko: '/ko/product/'
+    };
+    var productLinks = document.querySelectorAll('a[data-i18n="navProduct"]');
+    for (var p = 0; p < productLinks.length; p++) {
+      if (productPathByLang[lang]) {
+        productLinks[p].setAttribute('href', productPathByLang[lang]);
       }
-    } catch (e) {}
+    }
+
+    // URL更新（リロードなし。ただし静的ロケール固定ページ /product/, /en/product/, /ko/product/ では canonical URL を汚さない）
+    var staticLocale = document.documentElement.getAttribute('data-static-locale');
+    if (!staticLocale) {
+      try {
+        var url = new URL(window.location.href);
+        if (url.searchParams.get('lang') !== lang) {
+          url.searchParams.set('lang', lang);
+          window.history.replaceState({}, '', url.toString());
+        }
+      } catch (e) {}
+    }
 
     // カスタムリスナー呼出
     if (typeof window.onAdryLanguageChange === 'function') {
@@ -336,11 +357,28 @@
   }
 
   function setupLanguageSwitcher() {
+    var staticLocale = document.documentElement.getAttribute('data-static-locale');
     var buttons = document.querySelectorAll('.lang-btn');
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].addEventListener('click', function (e) {
-        e.preventDefault();
         var targetLang = this.getAttribute('data-lang-target');
+        // 🌐 静的ロケール別URLを持つページ（/product/, /en/product/, /ko/product/）では、
+        // <a class="lang-btn" href="..."> の実URL遷移を活かしつつ選択言語を localStorage に保存する。
+        if (staticLocale && this.tagName === 'A' && this.getAttribute('href')) {
+          if (targetLang && translations[targetLang]) {
+            localStorage.setItem('adry_company_lang', targetLang);
+          }
+          var currentTheme = document.documentElement.getAttribute('data-theme');
+          var params = new URLSearchParams(window.location.search);
+          if (params.get('theme') && currentTheme) {
+            e.preventDefault();
+            var dest = new URL(this.getAttribute('href'), window.location.origin);
+            dest.searchParams.set('theme', currentTheme);
+            window.location.href = dest.pathname + dest.search;
+          }
+          return;
+        }
+        e.preventDefault();
         applyLanguage(targetLang);
       });
     }
@@ -376,7 +414,9 @@
   document.addEventListener('DOMContentLoaded', function () {
     setupLanguageSwitcher();
     setupThemeToggle();
-    var currentLang = getSavedLanguage();
+    // 🌐 data-static-locale があるページ（/product/, /en/product/, /ko/product/）はURLの言語を正本とする。
+    var staticLocale = document.documentElement.getAttribute('data-static-locale');
+    var currentLang = (staticLocale && translations[staticLocale]) ? staticLocale : getSavedLanguage();
     applyLanguage(currentLang);
   });
 

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://adry.jp/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://adry.jp/product/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://adry.jp/product/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adry.jp/en/product/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://adry.jp/ko/product/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adry.jp/product/" />
+  </url>
+  <url>
+    <loc>https://adry.jp/en/product/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://adry.jp/product/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adry.jp/en/product/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://adry.jp/ko/product/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adry.jp/product/" />
+  </url>
+  <url>
+    <loc>https://adry.jp/ko/product/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://adry.jp/product/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adry.jp/en/product/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://adry.jp/ko/product/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adry.jp/product/" />
+  </url>
+  <url>
+    <loc>https://adry.jp/data-ai/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://adry.jp/terms/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://adry.jp/guidelines/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://adry.jp/privacy/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://adry.jp/support/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://adry.jp/commerce/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+</urlset>

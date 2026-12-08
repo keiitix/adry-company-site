@@ -1,4 +1,5 @@
 <!-- 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/commerce/commerce_usage_design.md -->
+<!-- 📘 プロダクト導線・静的HTML化使用設計: /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md -->
 <!DOCTYPE html>
 <html lang="ja">
 
@@ -6,17 +7,81 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ａｕｄｒｅｙ合同会社</title>
+  <meta name="description" content="Ａｕｄｒｅｙ合同会社（Audrey LLC）公式サイト。Creative Infrastructure Platform「Adry」の企画・開発・運営。" />
+  <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#17181C" id="theme-color">
+  <meta name="apple-itunes-app" content="app-id=1618734040">
 
   <link rel="icon" href="/favicon.ico">
+  <link rel="canonical" href="https://adry.jp/">
   <meta property="og:title" content="Ａｕｄｒｅｙ合同会社">
   <meta property="og:description" content="感情をつなぐ、テクノロジー。">
-  <meta property="og:image" content="assets/ogp.png">
+  <meta property="og:image" content="https://adry.jp/assets/ogp.png">
   <meta property="og:url" content="https://adry.jp/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://adry.jp/#organization",
+        "name": "Ａｕｄｒｅｙ合同会社",
+        "alternateName": "Audrey LLC",
+        "legalName": "Ａｕｄｒｅｙ合同会社",
+        "url": "https://adry.jp/",
+        "logo": "https://adry.jp/assets/ogp.png",
+        "foundingDate": "2024-04-17",
+        "founder": {
+          "@type": "Person",
+          "name": "中村研斗"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "JP",
+          "postalCode": "565-0845",
+          "addressRegion": "大阪府",
+          "addressLocality": "吹田市",
+          "streetAddress": "山手町3-9-13-207"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "url": "https://adry.jp/support/",
+          "email": "support@adry.jp",
+          "availableLanguage": ["ja", "en", "ko"]
+        },
+        "sameAs": [
+          "https://adry-jp.com/",
+          "https://apps.apple.com/app/adry/id1618734040"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://adry.jp/#website",
+        "url": "https://adry.jp/",
+        "name": "Ａｕｄｒｅｙ合同会社 | Audrey LLC",
+        "publisher": { "@id": "https://adry.jp/#organization" },
+        "inLanguage": ["ja", "en", "ko"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://adry.jp/product/#adry",
+        "name": "Adry",
+        "applicationCategory": "DesignApplication",
+        "applicationSubCategory": "Creative Infrastructure Platform",
+        "operatingSystem": "Web, iOS",
+        "url": "https://adry-jp.com/",
+        "downloadUrl": "https://apps.apple.com/app/adry/id1618734040",
+        "mainEntityOfPage": "https://adry.jp/product/",
+        "publisher": { "@id": "https://adry.jp/#organization" }
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
@@ -27,8 +92,9 @@
         <span class="chop-logo" aria-label="Adry"></span>
       </a>
       <nav class="site-nav">
-        <button class="nav-link" id="nav-home" onclick="navigateTo('home')" data-i18n="navHome">ホーム</button>
+        <button class="nav-link" id="nav-home" aria-current="page" onclick="navigateTo('home')" data-i18n="navHome">ホーム</button>
         <button class="nav-link" id="nav-adry" onclick="navigateTo('adry')" data-i18n="navAdry">Adry</button>
+        <a class="nav-link" id="nav-product" href="/product/" data-i18n="navProduct">プロダクト</a>
         <a class="nav-link" href="/terms/" data-i18n="navTerms">利用規約</a>
         <a class="nav-link" href="/guidelines/" data-i18n="navGuidelines">ガイドライン</a>
         <a class="nav-link" href="/privacy/" data-i18n="navPrivacy">プライバシーポリシー</a>
@@ -43,7 +109,67 @@
     </div>
   </header>
 
-  <main id="content"></main>
+  <!-- 🛡️ JS無効の検索クローラー・AIエージェント向けに初期ホームHTMLを静的描画する。SPA切替（home / adry）時は既存JSが #content を更新する。 -->
+  <main id="content">
+    <section class="hero-home">
+      <div class="hero-bg"></div>
+      <div class="container hero-inner">
+        <div class="hero-slider fade-in" data-hero-slider>
+          <div class="hero-slides">
+            <article class="hero-slide is-active no-media">
+              <div class="hero-content">
+                <h1 class="hero-title" data-i18n="heroTitle1">強く、楽しく</h1>
+                <p class="hero-subtitle" data-i18n="heroSubtitle1">Adryは人生を通して、夢中を提供します</p>
+              </div>
+            </article>
+            <article class="hero-slide has-media">
+              <div class="hero-content">
+                <h2 class="hero-slide-title" data-i18n="heroSlide2">見ること</h2>
+              </div>
+              <div class="hero-media">
+                <img src="assets/app/slide-view.png" alt="見ること" loading="lazy">
+              </div>
+            </article>
+            <article class="hero-slide has-media">
+              <div class="hero-content">
+                <h2 class="hero-slide-title" data-i18n="heroSlide3">作ること</h2>
+              </div>
+              <div class="hero-media">
+                <img src="assets/app/slide-build.png" alt="作ること" loading="lazy">
+              </div>
+            </article>
+            <article class="hero-slide has-media">
+              <div class="hero-content">
+                <h2 class="hero-slide-title" data-i18n="heroSlide4">創ること</h2>
+              </div>
+              <div class="hero-media">
+                <img src="assets/app/slide-create.png" alt="創ること" loading="lazy">
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="companyTitle">会社概要</h2>
+        <div class="company-card fade-in">
+          <div class="company-grid">
+            <div class="company-label" data-i18n="companyNameLabel">社名</div>
+            <div class="company-value" data-i18n="companyNameValue">Ａｕｄｒｅｙ合同会社</div>
+            <div class="company-label" data-i18n="companyLocationLabel">所在地</div>
+            <div class="company-value" data-i18n="companyLocationValue">大阪府吹田市山手町3−9−13-207</div>
+            <div class="company-label" data-i18n="companyFoundedLabel">設立</div>
+            <div class="company-value" data-i18n="companyFoundedValue">2024年4月17日</div>
+            <div class="company-label" data-i18n="companyRepLabel">代表</div>
+            <div class="company-value" data-i18n="companyRepValue">中村研斗</div>
+            <div class="company-label" data-i18n="companyBizLabel">事業内容</div>
+            <div class="company-value" data-i18n="companyBizValue">モバイルアプリケーションの企画・開発・運営</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
@@ -58,6 +184,7 @@
         </div>
       </div>
       <div class="footer-links">
+        <a class="footer-link" href="/product/" data-i18n="navProduct">プロダクト</a>
         <a class="footer-link" href="/terms/" data-i18n="navTerms">利用規約</a>
         <a class="footer-link" href="/guidelines/" data-i18n="navGuidelines">ガイドライン</a>
         <a class="footer-link" href="/privacy/" data-i18n="navPrivacy">プライバシーポリシー</a>
@@ -181,7 +308,7 @@
                   </div>
                   <div class="adry-final-content">
                     <h3 class="adry-final-headline">App Store で配信中</h3>
-                    <a class="adry-store-button" href="https://apps.apple.com/app/adry/id6739618192" target="_blank" rel="noopener noreferrer">
+                    <a class="adry-store-button" href="https://apps.apple.com/app/adry/id1618734040" target="_blank" rel="noopener noreferrer">
                       Download on the App Store
                     </a>
                   </div>
@@ -300,7 +427,11 @@
 
     window.addEventListener('DOMContentLoaded', () => {
       const initialKey = resolvePageKey();
-      navigateTo(initialKey, { updateUrl: false });
+      if (initialKey === 'home' && document.querySelector('[data-hero-slider]')) {
+        setupHeroSlider();
+      } else {
+        navigateTo(initialKey, { updateUrl: false });
+      }
     });
 
     window.addEventListener('popstate', () => {

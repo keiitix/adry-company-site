@@ -1,0 +1,620 @@
+<!-- 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md -->
+<!-- 🛡️ AI・検索エンジン・JS無効クローラーが直接取得できるよう、全本文とJSON-LDをこのHTMLに静的出力する。架空UIや廃止済み操作（Board貼り付け等）を追加しないこと。 -->
+<!DOCTYPE html>
+<html lang="ja" data-static-locale="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adry — Creative Infrastructure Platform | Ａｕｄｒｅｙ合同会社</title>
+  <meta name="description" content="Adryは、素材の提供（Upload）、Exif等の光学属性による発見（Discover）、Boardへの保存と選択の可視化（Save）、原本ファイルの取得（Download）、マルチフォーマット作品の公開（Work）を一貫して支える Creative Infrastructure Platform です。" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#17181C" id="theme-color" />
+  <meta name="apple-itunes-app" content="app-id=1618734040" />
+
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="canonical" href="https://adry.jp/product/" />
+  <link rel="alternate" hreflang="ja" href="https://adry.jp/product/" />
+  <link rel="alternate" hreflang="en" href="https://adry.jp/en/product/" />
+  <link rel="alternate" hreflang="ko" href="https://adry.jp/ko/product/" />
+  <link rel="alternate" hreflang="x-default" href="https://adry.jp/product/" />
+
+  <meta property="og:title" content="Adry — Creative Infrastructure Platform | Ａｕｄｒｅｙ合同会社" />
+  <meta property="og:description" content="Adryは、素材の提供（Upload）、Exif等の光学属性による発見（Discover）、Boardへの保存と選択の可視化（Save）、原本ファイルの取得（Download）、マルチフォーマット作品の公開（Work）を一貫して支える Creative Infrastructure Platform です。" />
+  <meta property="og:image" content="https://adry.jp/assets/product/02-discover-list.png" />
+  <meta property="og:url" content="https://adry.jp/product/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Adry" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Adry — Creative Infrastructure Platform | Ａｕｄｒｅｙ合同会社" />
+  <meta name="twitter:description" content="Adryは、素材の提供（Upload）、Exif等の光学属性による発見（Discover）、Boardへの保存と選択の可視化（Save）、原本ファイルの取得（Download）、マルチフォーマット作品の公開（Work）を一貫して支える Creative Infrastructure Platform です。" />
+  <meta name="twitter:image" content="https://adry.jp/assets/product/02-discover-list.png" />
+
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adry.jp/#organization",
+      "name": "Ａｕｄｒｅｙ合同会社",
+      "alternateName": "Audrey LLC",
+      "legalName": "Ａｕｄｒｅｙ合同会社",
+      "url": "https://adry.jp/",
+      "logo": "https://adry.jp/assets/ogp.png",
+      "foundingDate": "2024-04-17",
+      "founder": {
+        "@type": "Person",
+        "name": "中村研斗"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "JP",
+        "postalCode": "565-0845",
+        "addressRegion": "大阪府",
+        "addressLocality": "吹田市",
+        "streetAddress": "山手町3-9-13-207"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": "https://adry.jp/support/",
+        "email": "support@adry.jp",
+        "availableLanguage": [
+          "ja",
+          "en",
+          "ko"
+        ]
+      },
+      "sameAs": [
+        "https://adry-jp.com/",
+        "https://apps.apple.com/app/adry/id1618734040"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://adry.jp/#website",
+      "url": "https://adry.jp/",
+      "name": "Adry Corporate Site",
+      "publisher": {
+        "@id": "https://adry.jp/#organization"
+      },
+      "inLanguage": [
+        "ja",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://adry.jp/product/#adry",
+      "name": "Adry",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Creative Infrastructure Platform",
+      "operatingSystem": "Web, iOS",
+      "url": "https://adry-jp.com/",
+      "downloadUrl": "https://apps.apple.com/app/adry/id1618734040",
+      "installUrl": "https://apps.apple.com/app/adry/id1618734040",
+      "description": "素材の提供（Upload）、Exif等の光学メタデータによる発見（Discover）、Boardへの保存による選択の可視化（Save）、原本ファイルの取得（Download）、複合形式の作品公開（Work）を統合した Creative Infrastructure Platform。",
+      "inLanguage": [
+        "ja",
+        "en",
+        "ko"
+      ],
+      "publisher": {
+        "@id": "https://adry.jp/#organization"
+      },
+      "creator": {
+        "@id": "https://adry.jp/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "JPY"
+      },
+      "featureList": [
+        "01. Upload: 30形式のクリエイティブ素材アップロード、Adry内保護プレビュー、個人情報を除外した13項目の光学Exif構造化表示",
+        "02. Discover: カメラメーカー・型番・レンズ・ISO等のExif属性値による同一条件の写真横断探索と作者Account Boardへの遷移",
+        "03. Save: 1行保存コマンドとBoard選択による他者リソースのキュレーション保存・選択文脈の可視化",
+        "04. Download: Web保存コマンドの拡張子指定による再圧縮なし原本ファイル（原形式・原バイト）の端末ダウンロードと制作ソフト連携",
+        "05. Work: ARCHIVE STUDIOでの6形式（文章・音楽・映像・写真・ZINE/服・イベント）作品制作、Public Catalog公開、他者による閲覧・保存"
+      ],
+      "screenshot": [
+        "https://adry.jp/assets/product/01-upload-select.png",
+        "https://adry.jp/assets/product/02-discover-exif.png",
+        "https://adry.jp/assets/product/03-save-modal.png",
+        "https://adry.jp/assets/product/04-download-command.png",
+        "https://adry.jp/assets/product/05-work-studio.png"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://adry.jp/product/#webpage",
+      "url": "https://adry.jp/product/",
+      "name": "Adry — Creative Infrastructure Platform | Ａｕｄｒｅｙ合同会社",
+      "description": "Adryは、素材の提供（Upload）、Exif等の光学属性による発見（Discover）、Boardへの保存と選択の可視化（Save）、原本ファイルの取得（Download）、マルチフォーマット作品の公開（Work）を一貫して支える Creative Infrastructure Platform です。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://adry.jp/#website"
+      },
+      "about": {
+        "@id": "https://adry.jp/product/#adry"
+      },
+      "breadcrumb": {
+        "@id": "https://adry.jp/product/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://adry.jp/product/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://adry.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "プロダクト",
+          "item": "https://adry.jp/product/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo-link" href="/">
+        <span class="chop-logo" aria-label="Adry"></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="/" data-i18n="navHome">ホーム</a>
+        <a class="nav-link" href="/?page=adry" data-i18n="navAdry">Adry</a>
+        <a class="nav-link" href="/product/" aria-current="page" data-i18n="navProduct">プロダクト</a>
+        <a class="nav-link" href="/terms/" data-i18n="navTerms">利用規約</a>
+        <a class="nav-link" href="/guidelines/" data-i18n="navGuidelines">ガイドライン</a>
+        <a class="nav-link" href="/privacy/" data-i18n="navPrivacy">プライバシーポリシー</a>
+        <a class="nav-link" href="/data-ai/" data-i18n="navDataAi">データ・AI</a>
+        <a class="nav-link" href="/support/" data-i18n="navSupport">問い合わせ</a>
+        <div class="lang-switcher">
+          <a class="lang-btn is-active" href="/product/" data-lang-target="ja" hreflang="ja">日本語</a>
+          <a class="lang-btn" href="/en/product/" data-lang-target="en" hreflang="en">English</a>
+          <a class="lang-btn" href="/ko/product/" data-lang-target="ko" hreflang="ko">한국어</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="product-main">
+    <article class="product-article">
+      <header class="product-hero">
+        <div>
+          <p class="product-category">Creative Infrastructure Platform</p>
+          <h1 class="product-title">Adry</h1>
+          <div class="product-access">
+            <a class="product-access-link" href="https://adry-jp.com/" target="_blank" rel="noopener noreferrer">Web版を開く（adry-jp.com） ↗</a>
+            <a class="product-access-link" href="https://apps.apple.com/app/adry/id1618734040" target="_blank" rel="noopener noreferrer">iOS版をApp Storeで見る ↗</a>
+          </div>
+        </div>
+        <div>
+          <p class="product-statement">素材が生まれ、選ばれ、新たな作品へと結実するまでの循環を、ひとつの基盤の上に。</p>
+          <p class="product-summary">Adryは、写真・映像・音源・文書などの一次素材の提供から、光学メタデータ（Exif）による発見、Boardへの保存を通じた審美眼の可視化、制作ソフトウェアへ直結する原本ファイルの取得、そして完成したWorkの公開・循環までを一貫して支える Creative Infrastructure Platform です。「何を提供したか」「何を選んだか」「何を作ったか」がWebとiOSを横断して蓄積され、次の創作の土壌になります。</p>
+        </div>
+      </header>
+
+      <nav class="product-index-nav" aria-label="プロダクトの5つの循環">
+        <ol class="product-index-list">
+          <li class="product-index-item">
+            <a class="product-index-link" href="#upload">
+              <span class="product-index-num">01</span>
+              <span class="product-index-en">Upload</span>
+              <span class="product-index-sub">素材を提供する</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#discover">
+              <span class="product-index-num">02</span>
+              <span class="product-index-en">Discover</span>
+              <span class="product-index-sub">素材を発見する</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#save">
+              <span class="product-index-num">03</span>
+              <span class="product-index-en">Save</span>
+              <span class="product-index-sub">何を選んだか</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#download">
+              <span class="product-index-num">04</span>
+              <span class="product-index-en">Download</span>
+              <span class="product-index-sub">素材を取得する</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#work">
+              <span class="product-index-num">05</span>
+              <span class="product-index-en">Work</span>
+              <span class="product-index-sub">何を作ったか</span>
+            </a>
+          </li>
+        </ol>
+      </nav>
+
+      <section class="product-flow" id="upload" aria-labelledby="heading-upload">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">01</span>
+              <span class="product-flow-stage">Upload</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-upload">Upload｜素材を提供する</h2>
+            <p class="product-flow-lead">一次素材を劣化や無断流出から守りながら、次の発見と制作につながる正規のプレビューおよび撮影メタデータとしてネットワークへ提供します。</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-3">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">01.1</span>
+              <h3 class="product-step-title">端末からファイルを選択する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../assets/product/01-upload-select.png" alt="Adryのファイルアップロード画面。写真・動画またはファイルを選択し、IMG_1957.heicの名前確認、追加保存先Board（Vinyl Archive）、公開権利確認にチェックを入れた状態" width="416" height="880" loading="eager" decoding="async">
+              </div>
+              <figcaption class="product-caption">Feedまたはプロフィールの「ファイルをアップロード」から端末内の写真・動画・音源・文書・テキスト（計30形式）を選択。公開前のタイトル調整、追加保存先Boardの指定、権利確認を行います。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">01.2</span>
+              <h3 class="product-step-title">ファイルをアップロードし公開を確認する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../assets/product/01-upload-published.png" alt="アップロード完了後のFeed画面。IMG_1957.heicがFeedとMyBoardに保存され、公開プレビューが表示された状態" width="416" height="880" loading="eager" decoding="async">
+              </div>
+              <figcaption class="product-caption">検査完了ごとに1ファイル＝1Postとして本人のFeedとMyBoard（および選択したBoard）へ自動保存されます。ブラウザからの無断直リンク保存は遮断されたまま、Adry内で即座にプレビュー・再生できます。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">01.3</span>
+              <h3 class="product-step-title">Exifなどのメタデータを確認する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait is-paper">
+                <img src="../assets/product/01-upload-exif-ios.png" alt="iOSアプリのファイル詳細画面。右上のExifを展開し、カメラメーカーApple、iPhone 13 Pro Max、レンズ型番、焦点距離5.7mm、F1.5、1/60秒、ISO 200、解像度2820×3760、HEIF形式が表示された状態" width="860" height="1870" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">公開された写真詳細の右上「Exif」から撮影メタデータを確認できます。GPS位置情報・撮影日時・シリアル番号等の個人情報は自動除外され、光学・機材情報（最大13項目）のみが構造化されます。</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="discover" aria-labelledby="heading-discover">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">02</span>
+              <span class="product-flow-stage">Discover</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-discover">Discover｜素材を発見する</h2>
+            <p class="product-flow-lead">消費的なタイムラインではなく、カメラ・レンズ・露出といった「どの機材・条件で捉えられたか」の事実と、作り手のAccount Boardを起点に素材を発見できます。</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-2">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.1</span>
+              <h3 class="product-step-title">Feedから写真を選択する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../assets/product/02-discover-feed.png" alt="AdryのFeed画面。複数の写真ファイルPostがグリッド状に並び、IMG_1957.heicを選択する前の状態" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Feedに並ぶ写真やクリエイティブリソースから関心のあるファイルを選択し、詳細プレビューを開きます。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.2</span>
+              <h3 class="product-step-title">Exif情報を表示し、機材・光学属性を選択する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../assets/product/02-discover-exif.png" alt="写真詳細画面でExifテーブルを展開した状態。カメラメーカーApple、カメラ型番iPhone 13 Pro Max、レンズ型番、F1.5、ISO 200などの値に下線が付いている" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">詳細画面右上の「Exif」を開くと、カメラメーカー・型番・レンズ・焦点距離・F値・ISO感度などの値が下線付きリンクとして表示されます。任意の属性値を選択して横断探索へ進みます。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.3</span>
+              <h3 class="product-step-title">同じ属性を持つ写真の一覧を表示する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../assets/product/02-discover-list.png" alt="カメラメーカーAppleの属性で集約された公開写真Post一覧画面（5件・新しい順）" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">選択した属性値と一致する公開写真Postが新しい順にFeed形式で一覧表示されます。同じカメラやレンズ、同じISO感度で撮影された他の表現を横断して比較・発見できます。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.4</span>
+              <h3 class="product-step-title">作者のAccount Boardへ移動する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../assets/product/02-discover-account.png" alt="作者Kent Nakamura (@kent) のAccount Board画面。作者が公開・保存した写真リソースの一覧が表示されている" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">詳細画面左上の下線付き作者名を選択すると、その作者のAccount Boardへ移動します。1枚の写真から作り手本人の素材アーカイブやキュレーション全体へと文脈を辿れます。</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="save" aria-labelledby="heading-save">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">03</span>
+              <span class="product-flow-stage">Save</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-save">Save｜何を選んだか</h2>
+            <p class="product-flow-lead">何を制作したかと同じく、「何を選び、どう名付けて構成したか」もクリエイターの審美眼を示す重要な記録です。Boardへの保存が選択の文脈を可視化します。</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-3">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">03.1</span>
+              <h3 class="product-step-title">他者のファイルを選択する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../assets/product/03-save-select.png" alt="ファイル詳細画面。写真プレビューの下に下線付きの「保存」ボタンと「通報する」ボタンが表示された状態" width="416" height="920" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Feed・探索・詳細画面で他者のファイルPost（またはWork）を0.4秒長押しするか、詳細画面の「保存」を選択して保存モーダルを起動します。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">03.2</span>
+              <h3 class="product-step-title">Boardに保存する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../assets/product/03-save-modal.png" alt="保存モーダル画面。コマンド欄に { Vinyl Archive } rambler_session.public が入力され、公開範囲「公開」と保存先Board「Vinyl Archive」が選択された状態" width="416" height="920" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">1行の「コマンド」欄（{ Board名 } 保存名.public）と保存先リストから格納するBoard・保存名・公開範囲（公開／非公開）を指定して保存します。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">03.3</span>
+              <h3 class="product-step-title">保存したリソースをBoardで確認する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../assets/product/03-save-board.png" alt="Vinyl Archive (@vinyl_archive) Board画面。保存名 rambler_session が付与された状態でリソースが先頭に並んでいる" width="416" height="920" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">保存したリソースは指定したBoardおよび自身のAccount Board・Feedに反映され、独自に付与した保存名とともにリファレンス基盤として確認・共有できます。</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="download" aria-labelledby="heading-download">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">04</span>
+              <span class="product-flow-stage">Download</span>
+            </div>
+            <span class="product-flow-surface">Web Desktop</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-download">Download｜素材を取得する</h2>
+            <p class="product-flow-lead">閲覧面での無断スクレイピングを遮断しつつ、実制作の場面では保存コマンドで形式を指定するだけで、再圧縮のない原本ファイルを制作環境へ直接取得できます。</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-3">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">04.1</span>
+              <h3 class="product-step-title">取得したいファイルをWebで選択する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-desktop-tall">
+                <img src="../assets/product/04-download-select.png" alt="Webデスクトップ版のファイル詳細画面。左サイドバーとIMG_1957.heicの高解像度プレビューおよび下部の「保存」ボタンが表示された状態" width="1010" height="896" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Web版デスクトップ画面で取得したいファイルPostを選択し、Exifの解像度やファイル形式を確認のうえ「保存」を開きます。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">04.2</span>
+              <h3 class="product-step-title">保存コマンドでファイル形式を指定する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-desktop-tall">
+                <img src="../assets/product/04-download-command.png" alt="Webデスクトップ版の保存モーダル。コマンド欄に拡張子を明示した { Vinyl Archive } rambler_sleeve_master.heic.public が入力された状態" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">保存モーダルの「コマンド」欄に元のファイル拡張子（.heic / .jpg / .png / .wav / .mp4 / .pdf 等30形式）を明示して保存を実行します。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">04.3</span>
+              <h3 class="product-step-title">原本ファイルを端末に取得し制作ソフトで利用する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-desktop-tall">
+                <img src="../assets/product/04-download-complete.png" alt="保存確定後のWebデスクトップ版 Vinyl Archive Board画面。「Feedに保存しました」の通知とともに、rambler_sleeve_master.heic が保存・端末出力された状態" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Boardへの保存確定と同時に、プレビュー変換データではない原本ファイル（原形式・原バイト）が端末へダウンロードされ、現像・デザイン・映像編集・DAW等の制作ソフトウェアでそのまま利用できます。</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="work" aria-labelledby="heading-work">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">05</span>
+              <span class="product-flow-stage">Work</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-work">Work｜何を作ったか</h2>
+            <p class="product-flow-lead">素材と着想から生まれた完成作品を、単一フォーマットの投稿ではなく複合表現の「Work」として編成・公開し、次の発見と保存の循環へと送り出します。</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-2">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.1</span>
+              <h3 class="product-step-title">ARCHIVE STUDIOでWorkを作成する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../assets/product/05-work-studio.png" alt="ARCHIVE STUDIOの作品編集画面。作品名「THE AWAKENING — VINYL &amp; MONOLITH」と、形式（音楽・写真・ZINE・服の複数選択）、右側のLIVE SUMMARYが表示された状態" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">プロフィールの「Work」からARCHIVE STUDIOを開き、作品名と表現形式（文章・音楽・映像・写真・ZINE／服・イベントの6形式から複数選択可）、カバー画像、各形式のメディアや仕様を構成します。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.2</span>
+              <h3 class="product-step-title">制作したWorkを公開する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../assets/product/05-work-publish.png" alt="ARCHIVE STUDIO下部の公開設定画面。ZINE仕様、一言メモ、公開状態「公開」が黒塗りで選択され、赤色の「変更を保存する」ボタンが表示された状態" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">仕様・一言メモ・Feedでの見え方（カード／Grid）・素材の端末保存許可を設定し、「04 / 公開状態」を「公開」にして保存すると、Public Catalogおよび作品固有の公開URLへ公開されます。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.3</span>
+              <h3 class="product-step-title">公開カタログと形式別ギャラリーでの閲覧</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../assets/product/05-work-gallery.png" alt="公開されたWorkの写真鑑賞ギャラリー画面（ARCHIVE A—04 PHOTOGRAPHY / SLEEVE &amp; GROOVE 01）と下部のWORK DETAILSリンク" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">公開されたWorkはPublic Catalogに索引化され、ログイン不要の公開URLから写真ギャラリー・音楽プレイヤー・映像・文章・ZINE仕様・イベント情報ごとの鑑賞画面と WORK DETAILS を閲覧できます。</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.4</span>
+              <h3 class="product-step-title">他者が閲覧・保存できる状態で循環する</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../assets/product/05-work-share-save.png" alt="公開WorkのSHARE / 共有モーダル。LINK CARDプレビューの下に「01 Feedに保存する」「02 URLをコピー」「03 その他の方法で共有」が表示された状態" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">閲覧者は公開カタログやFeed上のWorkカードの0.4秒長押し、または「SHARE / 共有」モーダルの「01 Feedに保存する」から保存モーダルを開き、自身のFeedや任意のBoardへ作品を保存できます。</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-specs" id="specifications" aria-labelledby="heading-specifications">
+        <div class="product-specs-head">
+          <h2 class="product-specs-title" id="heading-specifications">Platform Architecture &amp; Specifications</h2>
+          <p class="product-specs-note">Adryの現行本番環境および設計仕様に基づく製品概要です。</p>
+        </div>
+        <dl class="product-spec-list">
+          <div class="product-spec-row">
+            <dt class="product-spec-term">プロダクト名</dt>
+            <dd class="product-spec-desc">Adry（アドリー）</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">事業カテゴリー</dt>
+            <dd class="product-spec-desc">Creative Infrastructure Platform</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">コアワークフロー</dt>
+            <dd class="product-spec-desc">01. Upload（素材提供） / 02. Discover（Exif・作者探索） / 03. Save（Boardキュレーション） / 04. Download（原本ファイル取得） / 05. Work（作品制作・公開カタログ）</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">提供プラットフォーム</dt>
+            <dd class="product-spec-desc">Webアプリケーション（<a href="https://adry-jp.com/" target="_blank" rel="noopener noreferrer">https://adry-jp.com/</a>） / iOSアプリ（<a href="https://apps.apple.com/app/adry/id1618734040" target="_blank" rel="noopener noreferrer">App Store</a>）</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">対応ファイル形式（30形式）</dt>
+            <dd class="product-spec-desc">画像（JPG, JPEG, PNG, WebP, GIF, HEIC, HEIF） / 映像（MP4, MOV, WebM, M4V） / 音源（MP3, M4A, WAV, FLAC, AAC, AIFF, OGG） / 文書・テキスト（PDF, TXT, DOC, DOCX, XLS, XLSX, PPT, PPTX, Pages, Numbers, Keynote）</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">メタデータ・原本保護</dt>
+            <dd class="product-spec-desc">許可リスト方式による撮影Exif抽出（最大13項目・GPS位置情報やシリアル番号等の個人情報は自動除外）。通常閲覧時はCanvas描画・チャンク配信により無断保存を遮断し、Web保存コマンドでの明示的な形式指定時（および作者が許可したWork素材）のみ原バイトで端末出力を実行。</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">Work対応表現形式（6形式）</dt>
+            <dd class="product-spec-desc">文章（Essay） / 音楽（Music） / 映像（Video） / 写真（Photography） / ZINE・服（Object） / イベント（Event） — ARCHIVE STUDIOにて複数形式の統合編成およびPublic Catalog公開に対応。</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">データとAIの取り扱い</dt>
+            <dd class="product-spec-desc">ユーザーが投稿・提供した素材および作品を、当社または外部AI事業者の基盤モデルの学習データとして利用することはありません（詳細：<a href="/data-ai/">データの取り扱いとAIについて</a>）。</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">運営会社</dt>
+            <dd class="product-spec-desc">Ａｕｄｒｅｙ合同会社（Audrey LLC） / 設立：2024年4月17日 / 代表：中村研斗 / 所在地：大阪府吹田市山手町3−9−13-207</dd>
+          </div>
+        </dl>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a class="footer-logo" href="/">
+          <span class="chop-logo" aria-label="Adry"></span>
+        </a>
+        <div class="lang-switcher">
+          <a class="lang-btn is-active" href="/product/" data-lang-target="ja" hreflang="ja">日本語</a>
+          <a class="lang-btn" href="/en/product/" data-lang-target="en" hreflang="en">English</a>
+          <a class="lang-btn" href="/ko/product/" data-lang-target="ko" hreflang="ko">한국어</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link" href="/product/" data-i18n="navProduct">プロダクト</a>
+        <a class="footer-link" href="/terms/" data-i18n="navTerms">利用規約</a>
+        <a class="footer-link" href="/guidelines/" data-i18n="navGuidelines">ガイドライン</a>
+        <a class="footer-link" href="/privacy/" data-i18n="navPrivacy">プライバシーポリシー</a>
+        <a class="footer-link" href="/data-ai/" data-i18n="navDataAi">データ・AI</a>
+        <a class="footer-link" href="/support/" data-i18n="navSupport">問い合わせ</a>
+        <a class="footer-link" href="/commerce/" data-i18n="navCommerce">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-bottom" data-i18n="footerCopyright">© 2025 Ａｕｄｒｅｙ合同会社. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/i18n.js"></script>
+</body>
+</html>

@@ -1,0 +1,620 @@
+<!-- 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md -->
+<!-- 🛡️ AI・検索エンジン・JS無効クローラーが直接取得できるよう、全本文とJSON-LDをこのHTMLに静的出力する。架空UIや廃止済み操作（Board貼り付け等）を追加しないこと。 -->
+<!DOCTYPE html>
+<html lang="en" data-static-locale="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adry — Creative Infrastructure Platform | Audrey LLC</title>
+  <meta name="description" content="Adry is a Creative Infrastructure Platform connecting primary asset publishing (Upload), optical Exif metadata discovery (Discover), visible curation on Boards (Save), lossless original file retrieval (Download), and multi-format Work publishing (Work)." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#17181C" id="theme-color" />
+  <meta name="apple-itunes-app" content="app-id=1618734040" />
+
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="canonical" href="https://adry.jp/en/product/" />
+  <link rel="alternate" hreflang="ja" href="https://adry.jp/product/" />
+  <link rel="alternate" hreflang="en" href="https://adry.jp/en/product/" />
+  <link rel="alternate" hreflang="ko" href="https://adry.jp/ko/product/" />
+  <link rel="alternate" hreflang="x-default" href="https://adry.jp/product/" />
+
+  <meta property="og:title" content="Adry — Creative Infrastructure Platform | Audrey LLC" />
+  <meta property="og:description" content="Adry is a Creative Infrastructure Platform connecting primary asset publishing (Upload), optical Exif metadata discovery (Discover), visible curation on Boards (Save), lossless original file retrieval (Download), and multi-format Work publishing (Work)." />
+  <meta property="og:image" content="https://adry.jp/assets/product/02-discover-list.png" />
+  <meta property="og:url" content="https://adry.jp/en/product/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Adry" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Adry — Creative Infrastructure Platform | Audrey LLC" />
+  <meta name="twitter:description" content="Adry is a Creative Infrastructure Platform connecting primary asset publishing (Upload), optical Exif metadata discovery (Discover), visible curation on Boards (Save), lossless original file retrieval (Download), and multi-format Work publishing (Work)." />
+  <meta name="twitter:image" content="https://adry.jp/assets/product/02-discover-list.png" />
+
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adry.jp/#organization",
+      "name": "Audrey LLC",
+      "alternateName": "Ａｕｄｒｅｙ合同会社",
+      "legalName": "Ａｕｄｒｅｙ合同会社",
+      "url": "https://adry.jp/",
+      "logo": "https://adry.jp/assets/ogp.png",
+      "foundingDate": "2024-04-17",
+      "founder": {
+        "@type": "Person",
+        "name": "Kento Nakamura"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "JP",
+        "postalCode": "565-0845",
+        "addressRegion": "Osaka",
+        "addressLocality": "Suita-shi",
+        "streetAddress": "3-9-13-207 Yamate-cho"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": "https://adry.jp/support/",
+        "email": "support@adry.jp",
+        "availableLanguage": [
+          "ja",
+          "en",
+          "ko"
+        ]
+      },
+      "sameAs": [
+        "https://adry-jp.com/",
+        "https://apps.apple.com/app/adry/id1618734040"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://adry.jp/#website",
+      "url": "https://adry.jp/",
+      "name": "Adry Corporate Site",
+      "publisher": {
+        "@id": "https://adry.jp/#organization"
+      },
+      "inLanguage": [
+        "ja",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://adry.jp/product/#adry",
+      "name": "Adry",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Creative Infrastructure Platform",
+      "operatingSystem": "Web, iOS",
+      "url": "https://adry-jp.com/",
+      "downloadUrl": "https://apps.apple.com/app/adry/id1618734040",
+      "installUrl": "https://apps.apple.com/app/adry/id1618734040",
+      "description": "Creative Infrastructure Platform uniting primary asset publishing (Upload), optical Exif metadata discovery (Discover), visible Board curation (Save), lossless original file retrieval (Download), and multi-format Work publishing (Work).",
+      "inLanguage": [
+        "ja",
+        "en",
+        "ko"
+      ],
+      "publisher": {
+        "@id": "https://adry.jp/#organization"
+      },
+      "creator": {
+        "@id": "https://adry.jp/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "JPY"
+      },
+      "featureList": [
+        "01. Upload: 30-format creative asset upload with protected in-app preview and privacy-safe 13-field optical Exif indexing",
+        "02. Discover: Attribute-based visual discovery across camera make, model, lens, and ISO values plus direct navigation to creator Account Boards",
+        "03. Save: One-line save command and Board curation making creative selection and naming visible across Boards and Account Boards",
+        "04. Download: Byte-exact original file download via explicit format extension commands on Web for seamless use in external production software",
+        "05. Work: Multi-format Work composition in ARCHIVE STUDIO across Text, Music, Video, Photography, ZINE/Garments, and Events, published to the Public Catalog and savable by others"
+      ],
+      "screenshot": [
+        "https://adry.jp/assets/product/01-upload-select.png",
+        "https://adry.jp/assets/product/02-discover-exif.png",
+        "https://adry.jp/assets/product/03-save-modal.png",
+        "https://adry.jp/assets/product/04-download-command.png",
+        "https://adry.jp/assets/product/05-work-studio.png"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://adry.jp/en/product/#webpage",
+      "url": "https://adry.jp/en/product/",
+      "name": "Adry — Creative Infrastructure Platform | Audrey LLC",
+      "description": "Adry is a Creative Infrastructure Platform connecting primary asset publishing (Upload), optical Exif metadata discovery (Discover), visible curation on Boards (Save), lossless original file retrieval (Download), and multi-format Work publishing (Work).",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://adry.jp/#website"
+      },
+      "about": {
+        "@id": "https://adry.jp/product/#adry"
+      },
+      "breadcrumb": {
+        "@id": "https://adry.jp/en/product/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://adry.jp/en/product/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://adry.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Product",
+          "item": "https://adry.jp/en/product/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo-link" href="/">
+        <span class="chop-logo" aria-label="Adry"></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="/" data-i18n="navHome">Home</a>
+        <a class="nav-link" href="/?page=adry" data-i18n="navAdry">Adry</a>
+        <a class="nav-link" href="/en/product/" aria-current="page" data-i18n="navProduct">Product</a>
+        <a class="nav-link" href="/terms/" data-i18n="navTerms">Terms</a>
+        <a class="nav-link" href="/guidelines/" data-i18n="navGuidelines">Guidelines</a>
+        <a class="nav-link" href="/privacy/" data-i18n="navPrivacy">Privacy</a>
+        <a class="nav-link" href="/data-ai/" data-i18n="navDataAi">Data &amp; AI</a>
+        <a class="nav-link" href="/support/" data-i18n="navSupport">Support</a>
+        <div class="lang-switcher">
+          <a class="lang-btn" href="/product/" data-lang-target="ja" hreflang="ja">日本語</a>
+          <a class="lang-btn is-active" href="/en/product/" data-lang-target="en" hreflang="en">English</a>
+          <a class="lang-btn" href="/ko/product/" data-lang-target="ko" hreflang="ko">한국어</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="product-main">
+    <article class="product-article">
+      <header class="product-hero">
+        <div>
+          <p class="product-category">Creative Infrastructure Platform</p>
+          <h1 class="product-title">Adry</h1>
+          <div class="product-access">
+            <a class="product-access-link" href="https://adry-jp.com/" target="_blank" rel="noopener noreferrer">Open Web Application (adry-jp.com) ↗</a>
+            <a class="product-access-link" href="https://apps.apple.com/app/adry/id1618734040" target="_blank" rel="noopener noreferrer">View iOS App on the App Store ↗</a>
+          </div>
+        </div>
+        <div>
+          <p class="product-statement">One continuous infrastructure where raw materials are shared, discovered, curated, retrieved intact, and shaped into new works.</p>
+          <p class="product-summary">Adry is a Creative Infrastructure Platform supporting the full lifecycle of creative production — from providing primary photography, video, audio, and document assets, to discovering materials through optical Exif metadata, recording curation on Boards, retrieving byte-exact original files for production software, and publishing finished multi-format Works across Web and iOS.</p>
+        </div>
+      </header>
+
+      <nav class="product-index-nav" aria-label="Five Core Product Flows">
+        <ol class="product-index-list">
+          <li class="product-index-item">
+            <a class="product-index-link" href="#upload">
+              <span class="product-index-num">01</span>
+              <span class="product-index-en">Upload</span>
+              <span class="product-index-sub">Provide Materials</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#discover">
+              <span class="product-index-num">02</span>
+              <span class="product-index-en">Discover</span>
+              <span class="product-index-sub">Discover Materials</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#save">
+              <span class="product-index-num">03</span>
+              <span class="product-index-en">Save</span>
+              <span class="product-index-sub">What You Chose</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#download">
+              <span class="product-index-num">04</span>
+              <span class="product-index-en">Download</span>
+              <span class="product-index-sub">Retrieve Originals</span>
+            </a>
+          </li>
+          <li class="product-index-item">
+            <a class="product-index-link" href="#work">
+              <span class="product-index-num">05</span>
+              <span class="product-index-en">Work</span>
+              <span class="product-index-sub">What You Built</span>
+            </a>
+          </li>
+        </ol>
+      </nav>
+
+      <section class="product-flow" id="upload" aria-labelledby="heading-upload">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">01</span>
+              <span class="product-flow-stage">Upload</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-upload">Upload | Provide Creative Materials</h2>
+            <p class="product-flow-lead">Primary creative files enter the network protected against casual scraping while surfacing verified previews and clean optical metadata for discovery.</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-3">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">01.1</span>
+              <h3 class="product-step-title">Select files from your device</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../../assets/product/01-upload-select.png" alt="Adry upload modal showing photo/video and file pickers, selected file IMG_1957.heic, destination Board Vinyl Archive checked, and publishing rights confirmation checked" width="416" height="880" loading="eager" decoding="async">
+              </div>
+              <figcaption class="product-caption">Open &quot;Upload files&quot; from Feed or Profile to select photos, videos, audio, documents, or text (30 supported formats). Adjust the title before upload, assign additional destination Boards, and confirm publishing rights.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">01.2</span>
+              <h3 class="product-step-title">Upload and verify the published file</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../../assets/product/01-upload-published.png" alt="Adry Feed after upload completion showing IMG_1957.heic automatically saved to Feed and MyBoard with protected canvas preview" width="416" height="880" loading="eager" decoding="async">
+              </div>
+              <figcaption class="product-caption">Upon validation, each file is published as an individual Post and automatically saved to the creator’s Feed, MyBoard, and selected Boards. Unauthorized direct browser downloads are blocked while native in-app preview remains instant.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">01.3</span>
+              <h3 class="product-step-title">Inspect Exif and technical metadata</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait is-paper">
+                <img src="../../assets/product/01-upload-exif-ios.png" alt="Adry iOS file detail view with Exif expanded, displaying Apple, iPhone 13 Pro Max, lens model, 5.7mm focal length, F1.5, 1/60s, ISO 200, 2820x3760 resolution, and HEIF format" width="860" height="1870" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Open &quot;Exif&quot; at the top right of a published photograph to verify camera and optical parameters. Private data such as GPS coordinates, timestamps, and serial numbers are stripped automatically, retaining up to 13 allowlisted optical fields.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="discover" aria-labelledby="heading-discover">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">02</span>
+              <span class="product-flow-stage">Discover</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-discover">Discover | Explore by Optical Craft &amp; Creator</h2>
+            <p class="product-flow-lead">Move beyond opaque algorithmic feeds by exploring how an image was physically captured — pivoting across camera bodies, lenses, and exposure values directly to the creator’s Account Board.</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-2">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.1</span>
+              <h3 class="product-step-title">Select a photograph from the Feed</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../../assets/product/02-discover-feed.png" alt="Adry Feed displaying photography File Posts arranged in a clean masonry grid" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Browse photography and creative materials in the Feed and select a Post to open its dedicated detail viewer.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.2</span>
+              <h3 class="product-step-title">Display Exif metadata and select an attribute value</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../../assets/product/02-discover-exif.png" alt="File Post detail view with Exif table expanded, showing underlined clickable values for Camera Make (Apple), Camera Model (iPhone 13 Pro Max), Lens, Aperture, and ISO" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Expand &quot;Exif&quot; to reveal underlined interactive values for camera make, model, lens, focal length, aperture, shutter speed, ISO, and resolution. Select any value to pivot across matching photography.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.3</span>
+              <h3 class="product-step-title">Browse all photographs sharing that attribute</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../../assets/product/02-discover-list.png" alt="Exif attribute feed listing 5 public photo Posts captured with Camera Make: Apple ordered newest first" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Adry renders a chronological Feed of public photo Posts matching that exact Exif value — enabling creators to study how different photographers work with the same camera, lens, or sensitivity.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">02.4</span>
+              <h3 class="product-step-title">Navigate to the creator’s Account Board</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape">
+                <img src="../../assets/product/02-discover-account.png" alt="Account Board of creator Kent Nakamura (@kent) showing published and curated photography resources" width="1010" height="688" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Select the underlined author name at the top left of the detail view to visit the creator’s Account Board and explore the broader body of materials they have provided and curated.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="save" aria-labelledby="heading-save">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">03</span>
+              <span class="product-flow-stage">Save</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-save">Save | Record What You Chose</h2>
+            <p class="product-flow-lead">Aesthetic judgment is visible in selection as much as in creation. Saving materials onto Boards records what a creator chose, how they named it, and how resources relate.</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-3">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">03.1</span>
+              <h3 class="product-step-title">Select another creator’s file</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../../assets/product/03-save-select.png" alt="File Post detail view showing the photograph and underlined Save and Report action buttons" width="416" height="920" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Long-press any cell for 0.4 seconds in Feed or Explore, or press &quot;Save&quot; on the file detail screen to invoke the unified Save modal.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">03.2</span>
+              <h3 class="product-step-title">Save to a Board with name and visibility</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../../assets/product/03-save-modal.png" alt="Save modal with one-line command { Vinyl Archive } rambler_session.public, Public visibility active, and Vinyl Archive Board selected" width="416" height="920" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Use the one-line Command input ({ Board } name.public) and destination checkboxes to assign a custom save name, public or private visibility, and target Boards.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">03.3</span>
+              <h3 class="product-step-title">Verify curated resources on the Board</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-portrait">
+                <img src="../../assets/product/03-save-board.png" alt="Vinyl Archive (@vinyl_archive) Board displaying the saved resource under its curated name rambler_session" width="416" height="920" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">The saved file appears immediately on the chosen Board, the user’s Account Board, and Feed — building an organized, attributed reference collection.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="download" aria-labelledby="heading-download">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">04</span>
+              <span class="product-flow-stage">Download</span>
+            </div>
+            <span class="product-flow-surface">Web Desktop</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-download">Download | Retrieve Lossless Originals for Production</h2>
+            <p class="product-flow-lead">While casual browser scraping is blocked on previews, creators on Web can specify a file extension in the save command to download the exact original bytes directly into external creative software.</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-3">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">04.1</span>
+              <h3 class="product-step-title">Select a file on Web Desktop</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-desktop-tall">
+                <img src="../../assets/product/04-download-select.png" alt="Adry Web desktop detail screen showing left sidebar navigation, high-resolution preview of IMG_1957.heic, and Save button" width="1010" height="896" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Open the target File Post on Adry Web, verify its resolution and native format via Exif, and press &quot;Save&quot;.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">04.2</span>
+              <h3 class="product-step-title">Specify the file format in the save command</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-desktop-tall">
+                <img src="../../assets/product/04-download-command.png" alt="Adry Web desktop Save modal with explicit extension command { Vinyl Archive } rambler_sleeve_master.heic.public" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Specify the native file extension (.heic, .jpg, .png, .wav, .mp4, .pdf, and all 30 supported upload formats) directly in the one-line Command field and confirm.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">04.3</span>
+              <h3 class="product-step-title">Download the original file for external creative tools</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-desktop-tall">
+                <img src="../../assets/product/04-download-complete.png" alt="Adry Web desktop Vinyl Archive Board after saving and downloading the byte-exact original file rambler_sleeve_master.heic" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Alongside recording the Board save, Adry streams and downloads the uncompressed, byte-exact original file to your computer — ready for immediate import into photo development, design, video editing, or DAW software.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-flow" id="work" aria-labelledby="heading-work">
+        <div class="product-flow-head">
+          <div>
+            <div class="product-flow-kicker">
+              <span class="product-flow-number">05</span>
+              <span class="product-flow-stage">Work</span>
+            </div>
+            <span class="product-flow-surface">Web · iOS</span>
+          </div>
+          <div>
+            <h2 class="product-flow-title" id="heading-work">Work | Publish What You Built</h2>
+            <p class="product-flow-lead">Finished creations are structured in ARCHIVE STUDIO as multi-format Works, indexed in the Public Catalog, and circulated back into Feeds and Boards for others to experience and save.</p>
+          </div>
+        </div>
+        <ol class="product-steps product-steps-2">
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.1</span>
+              <h3 class="product-step-title">Compose a multi-format Work in ARCHIVE STUDIO</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../../assets/product/05-work-studio.png" alt="ARCHIVE STUDIO Edit Work interface showing title THE AWAKENING — VINYL &amp; MONOLITH, selected formats Music, Photography, and ZINE/Garments, and Live Summary" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Open ARCHIVE STUDIO from Profile (&quot;Work&quot;) to set the title, combine up to six formats (Text, Music, Video, Photography, ZINE / Garments, Events), and assemble cover art, media blocks, and specifications.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.2</span>
+              <h3 class="product-step-title">Configure permissions and publish the Work</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../../assets/product/05-work-publish.png" alt="ARCHIVE STUDIO bottom form showing object specifications, one-line note, Visibility set to Published, and red Save Changes button" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Set Feed display presentation (Card or Grid), optional per-media device export permissions, and a one-line note, then switch Visibility (&quot;04 / Status&quot;) to &quot;Published&quot; and save.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.3</span>
+              <h3 class="product-step-title">Present in Public Catalog and format-specific galleries</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../../assets/product/05-work-gallery.png" alt="Published Work photography gallery screen (ARCHIVE A—04 PHOTOGRAPHY / SLEEVE &amp; GROOVE 01) with WORK DETAILS navigation" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Published Works appear in the Public Catalog with dedicated, login-free URLs featuring editorial format views for photography, audio tracks, video, essays, ZINE/garment specs, events, and WORK DETAILS.</figcaption>
+            </figure>
+          </li>
+          <li class="product-step">
+            <div class="product-step-head">
+              <span class="product-step-num">05.4</span>
+              <h3 class="product-step-title">Viewed and saved onto Feeds &amp; Boards by others</h3>
+            </div>
+            <figure class="product-figure">
+              <div class="product-frame is-landscape is-paper">
+                <img src="../../assets/product/05-work-share-save.png" alt="SHARE modal on a published Work displaying the 38.2/61.8 LINK CARD preview and option 01 Save to Feed, 02 Copy URL, and 03 Share via device" width="1010" height="720" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="product-caption">Other users can long-press a Work card for 0.4 seconds or open the SHARE menu (&quot;01 Save to Feed&quot;) to launch the Save modal and curate the Work onto their own Feed and Boards.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <section class="product-specs" id="specifications" aria-labelledby="heading-specifications">
+        <div class="product-specs-head">
+          <h2 class="product-specs-title" id="heading-specifications">Platform Architecture &amp; Specifications</h2>
+          <p class="product-specs-note">Factual technical and product summary of the live Adry platform.</p>
+        </div>
+        <dl class="product-spec-list">
+          <div class="product-spec-row">
+            <dt class="product-spec-term">Product Name</dt>
+            <dd class="product-spec-desc">Adry</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">Business Category</dt>
+            <dd class="product-spec-desc">Creative Infrastructure Platform</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">Core Operational Loop</dt>
+            <dd class="product-spec-desc">01. Upload (Provide Materials) / 02. Discover (Optical Exif & Creator Exploration) / 03. Save (Board Curation) / 04. Download (Byte-Exact Original Retrieval) / 05. Work (Multi-Format Publishing & Public Catalog)</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">Supported Platforms</dt>
+            <dd class="product-spec-desc">Web Application (<a href="https://adry-jp.com/" target="_blank" rel="noopener noreferrer">https://adry-jp.com/</a>) / iOS Application (<a href="https://apps.apple.com/app/adry/id1618734040" target="_blank" rel="noopener noreferrer">App Store</a>)</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">Supported File Formats (30)</dt>
+            <dd class="product-spec-desc">Images (JPG, JPEG, PNG, WebP, GIF, HEIC, HEIF) / Video (MP4, MOV, WebM, M4V) / Audio (MP3, M4A, WAV, FLAC, AAC, AIFF, OGG) / Documents & Text (PDF, TXT, DOC, DOCX, XLS, XLSX, PPT, PPTX, Pages, Numbers, Keynote)</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">Metadata &amp; Asset Integrity</dt>
+            <dd class="product-spec-desc">Allowlisted 13-field photographic Exif extraction (automatically stripping GPS location, timestamps, serial numbers, and device identifiers). Canvas & chunked delivery prevents unauthorized scraping during browsing, while authenticated Web save commands (and creator-authorized Work media) deliver original bytes intact.</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">Work Expression Formats (6)</dt>
+            <dd class="product-spec-desc">Text (Essay) / Music (Audio) / Video / Photography / ZINE & Garments (Object) / Events — authored in ARCHIVE STUDIO and indexed in the Public Catalog.</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">AI &amp; Foundation Model Policy</dt>
+            <dd class="product-spec-desc">User-uploaded materials and Works are never used by Audrey LLC or external AI providers to train foundation models (Details: <a href="/data-ai/">Data Handling & AI Policy</a>).</dd>
+          </div>
+          <div class="product-spec-row">
+            <dt class="product-spec-term">Operating Company</dt>
+            <dd class="product-spec-desc">Audrey LLC (Ａｕｄｒｅｙ合同会社) / Founded: April 17, 2024 / Representative: Kento Nakamura / Location: 3-9-13-207 Yamate-cho, Suita-shi, Osaka, Japan</dd>
+          </div>
+        </dl>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a class="footer-logo" href="/">
+          <span class="chop-logo" aria-label="Adry"></span>
+        </a>
+        <div class="lang-switcher">
+          <a class="lang-btn" href="/product/" data-lang-target="ja" hreflang="ja">日本語</a>
+          <a class="lang-btn is-active" href="/en/product/" data-lang-target="en" hreflang="en">English</a>
+          <a class="lang-btn" href="/ko/product/" data-lang-target="ko" hreflang="ko">한국어</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link" href="/en/product/" data-i18n="navProduct">Product</a>
+        <a class="footer-link" href="/terms/" data-i18n="navTerms">Terms</a>
+        <a class="footer-link" href="/guidelines/" data-i18n="navGuidelines">Guidelines</a>
+        <a class="footer-link" href="/privacy/" data-i18n="navPrivacy">Privacy</a>
+        <a class="footer-link" href="/data-ai/" data-i18n="navDataAi">Data &amp; AI</a>
+        <a class="footer-link" href="/support/" data-i18n="navSupport">Support</a>
+        <a class="footer-link" href="/commerce/" data-i18n="navCommerce">Legal Notice</a>
+      </div>
+      <div class="footer-bottom" data-i18n="footerCopyright">© 2025 Audrey LLC. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/i18n.js"></script>
+</body>
+</html>
