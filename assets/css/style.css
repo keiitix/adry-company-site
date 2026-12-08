@@ -1023,3 +1023,16 @@ textarea:focus {
     gap: 10px;
   }
 }
+
+/* 📘 アンカー補正設計: /Users/kent/Adry_Project/adry-company-site/assets/css/style_usage_design.md
+   🔗 固定ナビの下に操作見出しを残す。静的HTMLのアンカーを正本とし、JS依存のスクロール処理は追加しない。
+   🛡️ 390pxの日韓ナビは最大約170px。既存ページのナビ・スクロール位置には適用しない。 */
+.product-flow {
+  scroll-margin-top: 88px;
+}
+
+@media (max-width: 768px) {
+  .product-flow {
+    scroll-margin-top: 184px;
+  }
+}
