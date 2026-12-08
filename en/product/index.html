@@ -1,5 +1,5 @@
-<!-- 📘 配信キャッシュ設計: /Users/kent/Adry_Project/adry-company-site/en/product/product_usage_design.md -->
 <!-- 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md -->
+<!-- 📘 ロケール別設計: /Users/kent/Adry_Project/adry-company-site/en/product/product_usage_design.md -->
 <!-- 🛡️ AI・検索エンジン・JS無効クローラーが直接取得できるよう、全本文とJSON-LDをこのHTMLに静的出力する。架空UIや廃止済み操作（Board貼り付け等）を追加しないこと。 -->
 <!DOCTYPE html>
 <html lang="en" data-static-locale="en">
@@ -7,7 +7,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Adry — Creative Infrastructure Platform | Audrey LLC</title>
-  <meta name="description" content="Adry is a Creative Infrastructure Platform connecting primary asset publishing (Upload), optical Exif metadata discovery (Discover), visible curation on Boards (Save), lossless original file retrieval (Download), and multi-format Work publishing (Work)." />
+  <meta name="description" content="Twelve features, shown with real screens, from sharing materials to publishing creative work. Photo uploads / EXIF extraction and discovery / Audio uploads and playback / Video uploads and playback / Document uploads and viewing / Logic Pro production details and music / Xcode production details and dependencies / Published destination URLs / Updated upload interface / Save to Boards / Publish Works / Public Catalog" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#17181C" id="theme-color" />
   <meta name="apple-itunes-app" content="app-id=1618734040" />
@@ -20,7 +20,7 @@
   <link rel="alternate" hreflang="x-default" href="https://adry.jp/product/" />
 
   <meta property="og:title" content="Adry — Creative Infrastructure Platform | Audrey LLC" />
-  <meta property="og:description" content="Adry is a Creative Infrastructure Platform connecting primary asset publishing (Upload), optical Exif metadata discovery (Discover), visible curation on Boards (Save), lossless original file retrieval (Download), and multi-format Work publishing (Work)." />
+  <meta property="og:description" content="Twelve features, shown with real screens, from sharing materials to publishing creative work. Photo uploads / EXIF extraction and discovery / Audio uploads and playback / Video uploads and playback / Document uploads and viewing / Logic Pro production details and music / Xcode production details and dependencies / Published destination URLs / Updated upload interface / Save to Boards / Publish Works / Public Catalog" />
   <meta property="og:image" content="https://adry.jp/assets/product/02-discover-list.png" />
   <meta property="og:url" content="https://adry.jp/en/product/" />
   <meta property="og:type" content="website" />
@@ -28,10 +28,10 @@
   <meta property="og:locale" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Adry — Creative Infrastructure Platform | Audrey LLC" />
-  <meta name="twitter:description" content="Adry is a Creative Infrastructure Platform connecting primary asset publishing (Upload), optical Exif metadata discovery (Discover), visible curation on Boards (Save), lossless original file retrieval (Download), and multi-format Work publishing (Work)." />
+  <meta name="twitter:description" content="Twelve features, shown with real screens, from sharing materials to publishing creative work. Photo uploads / EXIF extraction and discovery / Audio uploads and playback / Video uploads and playback / Document uploads and viewing / Logic Pro production details and music / Xcode production details and dependencies / Published destination URLs / Updated upload interface / Save to Boards / Publish Works / Public Catalog" />
   <meta name="twitter:image" content="https://adry.jp/assets/product/02-discover-list.png" />
 
-  <link rel="stylesheet" href="../../assets/css/style.css?v=b571b753e80d47a6" />
+  <link rel="stylesheet" href="../../assets/css/style.css?v=51012bf07d880eeb" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -97,7 +97,7 @@
       "url": "https://adry-jp.com/",
       "downloadUrl": "https://apps.apple.com/app/adry/id1618734040",
       "installUrl": "https://apps.apple.com/app/adry/id1618734040",
-      "description": "Creative Infrastructure Platform uniting primary asset publishing (Upload), optical Exif metadata discovery (Discover), visible Board curation (Save), lossless original file retrieval (Download), and multi-format Work publishing (Work).",
+      "description": "Twelve features, shown with real screens, from sharing materials to publishing creative work. Photo uploads / EXIF extraction and discovery / Audio uploads and playback / Video uploads and playback / Document uploads and viewing / Logic Pro production details and music / Xcode production details and dependencies / Published destination URLs / Updated upload interface / Save to Boards / Publish Works / Public Catalog",
       "inLanguage": [
         "ja",
         "en",
@@ -115,18 +115,31 @@
         "priceCurrency": "JPY"
       },
       "featureList": [
-        "01. Upload: 30-format creative asset upload with protected in-app preview and privacy-safe 13-field optical Exif indexing",
-        "02. Discover: Attribute-based visual discovery across camera make, model, lens, and ISO values plus direct navigation to creator Account Boards",
-        "03. Save: One-line save command and Board curation making creative selection and naming visible across Boards and Account Boards",
-        "04. Download: Byte-exact original file download via explicit format extension commands on Web for seamless use in external production software",
-        "05. Work: Multi-format Work composition in ARCHIVE STUDIO across Text, Music, Video, Photography, ZINE/Garments, and Events, published to the Public Catalog and savable by others"
+        "Photo uploads: Choose photos, confirm your right to publish, and upload. Published files appear in Feed, MyBoard, and any additional Board you select.",
+        "EXIF extraction and discovery: View camera, lens, aperture, ISO, and other photographic Exif values. Follow an underlined value to discover photographs made with the same equipment or settings.",
+        "Audio uploads and playback: Upload audio and listen inside Adry, with play, pause, and seeking controls.",
+        "Video uploads and playback: Select and upload video alongside photos, then preview and play it inside Adry.",
+        "Document uploads and viewing: Upload PDF, Office, iWork, and other supported documents. Read rendered pages inside Adry and move between pages.",
+        "Logic Pro production details and music: Read tempo, key, time signature, and track count from a Logic Pro project. Listen to the required finished audio attachment alongside its production details. Project files are not uploaded.",
+        "Xcode production details and dependencies: Explore Xcode production details, languages, supported operating systems, and direct dependencies through linked values. Dependency versions and transitive dependencies are optional to publish. Source code is not uploaded.",
+        "Published destination URLs: Add an HTTPS destination URL to a project post. Visitors can open the App Store or your published website from its production details.",
+        "Updated upload interface: Add items using the photo/video and file selectors. Expand format and size details when needed, choose additional Boards, confirm publication rights, and upload.",
+        "Save to Boards: Save files or Works to a Board through the save dialog. Choose a name and visibility to build a reference collection.",
+        "Publish Works: Compose media, formats, and specifications in ARCHIVE STUDIO, choose a publication state, and publish your Work.",
+        "Public Catalog: Discover published Works across creators and formats. Continue to a Work presentation or a creator’s public page."
       ],
       "screenshot": [
-        "https://adry.jp/assets/product/01-upload-select.png",
+        "https://adry.jp/assets/product/01-upload-published.png",
         "https://adry.jp/assets/product/02-discover-exif.png",
-        "https://adry.jp/assets/product/03-save-modal.png",
-        "https://adry.jp/assets/product/04-download-command.png",
-        "https://adry.jp/assets/product/05-work-studio.png"
+        "https://adry.jp/assets/product/09-audio-playback.jpg",
+        "https://adry.jp/assets/product/10-document-view.jpg",
+        "https://adry.jp/assets/product/06-logic-project.jpg",
+        "https://adry.jp/assets/product/07-xcode-metadata.jpg",
+        "https://adry.jp/assets/product/11-published-link.jpg",
+        "https://adry.jp/assets/product/08-upload-current.jpg",
+        "https://adry.jp/assets/product/03-save-board.png",
+        "https://adry.jp/assets/product/05-work-publish.png",
+        "https://adry.jp/assets/product/12-public-catalog.jpg"
       ]
     },
     {
@@ -134,7 +147,7 @@
       "@id": "https://adry.jp/en/product/#webpage",
       "url": "https://adry.jp/en/product/",
       "name": "Adry — Creative Infrastructure Platform | Audrey LLC",
-      "description": "Adry is a Creative Infrastructure Platform connecting primary asset publishing (Upload), optical Exif metadata discovery (Discover), visible curation on Boards (Save), lossless original file retrieval (Download), and multi-format Work publishing (Work).",
+      "description": "Twelve features, shown with real screens, from sharing materials to publishing creative work. Photo uploads / EXIF extraction and discovery / Audio uploads and playback / Video uploads and playback / Document uploads and viewing / Logic Pro production details and music / Xcode production details and dependencies / Published destination URLs / Updated upload interface / Save to Boards / Publish Works / Public Catalog",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://adry.jp/#website"
@@ -199,6 +212,8 @@
         <div>
           <p class="product-category">Creative Infrastructure Platform</p>
           <h1 class="product-title">Adry</h1>
+          <p class="product-name-reading">Adry — pronounced “Ad-ree”</p>
+          <a class="product-access-link" href="#features">Explore features</a>
           <div class="product-access">
             <a class="product-access-link" href="https://adry-jp.com/" target="_blank" rel="noopener noreferrer">Open Web Application (adry-jp.com) ↗</a>
             <a class="product-access-link" href="https://apps.apple.com/app/adry/id1618734040" target="_blank" rel="noopener noreferrer">View iOS App on the App Store ↗</a>
@@ -250,6 +265,83 @@
         </ol>
       </nav>
 
+<section class="product-features" id="features" aria-labelledby="heading-features">
+    <h2 class="product-flow-title" id="heading-features">What you can do with Adry</h2>
+    <p class="product-summary">Twelve features, shown with real screens, from sharing materials to publishing creative work.</p>
+    <table class="product-feature-table"><thead><tr><th scope="col">Feature</th><th scope="col">Included in this release</th></tr></thead><tbody><tr><th scope="row"><a href="#feature-photo">Photo uploads</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-exif">EXIF extraction and discovery</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-audio">Audio uploads and playback</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-video">Video uploads and playback</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-documents">Document uploads and viewing</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-logic">Logic Pro production details and music</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-xcode">Xcode production details and dependencies</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-published-url">Published destination URLs</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-upload-ui">Updated upload interface</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-board-save">Save to Boards</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-work-publish">Publish Works</a></th><td>○</td></tr>
+<tr><th scope="row"><a href="#feature-catalog">Public Catalog</a></th><td>○</td></tr></tbody></table>
+    <div class="product-feature-grid"><section class="product-feature" id="feature-photo" aria-labelledby="feature-title-photo">
+    <h3 id="feature-title-photo" class="product-step-title">Photo uploads</h3>
+    <p class="product-caption">Choose photos, confirm your right to publish, and upload. Published files appear in Feed, MyBoard, and any additional Board you select.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/01-upload-published.png" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/01-upload-published.png" alt="Feed after publishing a photo file" width="416" height="880" loading="lazy" decoding="async"></a><figcaption class="product-caption">Feed after publishing a photo file <a href="../../assets/product/01-upload-published.png" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section>
+<section class="product-feature" id="feature-exif" aria-labelledby="feature-title-exif">
+    <h3 id="feature-title-exif" class="product-step-title">EXIF extraction and discovery</h3>
+    <p class="product-caption">View camera, lens, aperture, ISO, and other photographic Exif values. Follow an underlined value to discover photographs made with the same equipment or settings.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/02-discover-exif.png" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/02-discover-exif.png" alt="Photograph details showing camera and lens Exif values" width="1010" height="688" loading="lazy" decoding="async"></a><figcaption class="product-caption">Photograph details showing camera and lens Exif values <a href="../../assets/product/02-discover-exif.png" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section>
+<section class="product-feature" id="feature-audio" aria-labelledby="feature-title-audio">
+    <h3 id="feature-title-audio" class="product-step-title">Audio uploads and playback</h3>
+    <p class="product-caption">Upload audio and listen inside Adry, with play, pause, and seeking controls.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/09-audio-playback.jpg" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/09-audio-playback.jpg" alt="An actual MP3 post playing with elapsed time and a seek bar" width="600" height="345" loading="lazy" decoding="async"></a><figcaption class="product-caption">An actual MP3 post playing with elapsed time and a seek bar <a href="../../assets/product/09-audio-playback.jpg" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section>
+<section class="product-feature" id="feature-video" aria-labelledby="feature-title-video">
+    <h3 id="feature-title-video" class="product-step-title">Video uploads and playback</h3>
+    <p class="product-caption">Select and upload video alongside photos, then preview and play it inside Adry.</p>
+
+  </section>
+<section class="product-feature" id="feature-documents" aria-labelledby="feature-title-documents">
+    <h3 id="feature-title-documents" class="product-step-title">Document uploads and viewing</h3>
+    <p class="product-caption">Upload PDF, Office, iWork, and other supported documents. Read rendered pages inside Adry and move between pages.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/10-document-view.jpg" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/10-document-view.jpg" alt="Page one of an eight-page Pages document with page controls" width="600" height="1179" loading="lazy" decoding="async"></a><figcaption class="product-caption">Page one of an eight-page Pages document with page controls <a href="../../assets/product/10-document-view.jpg" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section>
+<section class="product-feature" id="feature-logic" aria-labelledby="feature-title-logic">
+    <h3 id="feature-title-logic" class="product-step-title">Logic Pro production details and music</h3>
+    <p class="product-caption">Read tempo, key, time signature, and track count from a Logic Pro project. Listen to the required finished audio attachment alongside its production details. Project files are not uploaded.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/06-logic-project.jpg" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/06-logic-project.jpg" alt="Logic Pro production metadata and the attached music player" width="600" height="1600" loading="lazy" decoding="async"></a><figcaption class="product-caption">Logic Pro production metadata and the attached music player <a href="../../assets/product/06-logic-project.jpg" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section>
+<section class="product-feature" id="feature-xcode" aria-labelledby="feature-title-xcode">
+    <h3 id="feature-title-xcode" class="product-step-title">Xcode production details and dependencies</h3>
+    <p class="product-caption">Explore Xcode production details, languages, supported operating systems, and direct dependencies through linked values. Dependency versions and transitive dependencies are optional to publish. Source code is not uploaded.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/07-xcode-metadata.jpg" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/07-xcode-metadata.jpg" alt="Adry.xcodeproj production details and its 28 direct dependencies" width="600" height="1480" loading="lazy" decoding="async"></a><figcaption class="product-caption">Adry.xcodeproj production details and its 28 direct dependencies <a href="../../assets/product/07-xcode-metadata.jpg" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section>
+<section class="product-feature" id="feature-published-url" aria-labelledby="feature-title-published-url">
+    <h3 id="feature-title-published-url" class="product-step-title">Published destination URLs</h3>
+    <p class="product-caption">Add an HTTPS destination URL to a project post. Visitors can open the App Store or your published website from its production details.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/11-published-link.jpg" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/11-published-link.jpg" alt="An App Store destination link on an actual Xcode post" width="600" height="816" loading="lazy" decoding="async"></a><figcaption class="product-caption">An App Store destination link on an actual Xcode post <a href="../../assets/product/11-published-link.jpg" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section>
+<section class="product-feature" id="feature-upload-ui" aria-labelledby="feature-title-upload-ui">
+    <h3 id="feature-title-upload-ui" class="product-step-title">Updated upload interface</h3>
+    <p class="product-caption">Add items using the photo/video and file selectors. Expand format and size details when needed, choose additional Boards, confirm publication rights, and upload.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/08-upload-current.jpg" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/08-upload-current.jpg" alt="The updated upload interface with underlined selectors and a final Upload button" width="520" height="463" loading="lazy" decoding="async"></a><figcaption class="product-caption">The updated upload interface with underlined selectors and a final Upload button <a href="../../assets/product/08-upload-current.jpg" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section>
+<section class="product-feature" id="feature-board-save" aria-labelledby="feature-title-board-save">
+    <h3 id="feature-title-board-save" class="product-step-title">Save to Boards</h3>
+    <p class="product-caption">Save files or Works to a Board through the save dialog. Choose a name and visibility to build a reference collection.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/03-save-board.png" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/03-save-board.png" alt="A saved resource displayed on the Vinyl Archive Board" width="416" height="920" loading="lazy" decoding="async"></a><figcaption class="product-caption">A saved resource displayed on the Vinyl Archive Board <a href="../../assets/product/03-save-board.png" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section>
+<section class="product-feature" id="feature-work-publish" aria-labelledby="feature-title-work-publish">
+    <h3 id="feature-title-work-publish" class="product-step-title">Publish Works</h3>
+    <p class="product-caption">Compose media, formats, and specifications in ARCHIVE STUDIO, choose a publication state, and publish your Work.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/05-work-publish.png" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/05-work-publish.png" alt="Publication settings for a Work in ARCHIVE STUDIO" width="1010" height="720" loading="lazy" decoding="async"></a><figcaption class="product-caption">Publication settings for a Work in ARCHIVE STUDIO <a href="../../assets/product/05-work-publish.png" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section>
+<section class="product-feature" id="feature-catalog" aria-labelledby="feature-title-catalog">
+    <h3 id="feature-title-catalog" class="product-step-title">Public Catalog</h3>
+    <p class="product-caption">Discover published Works across creators and formats. Continue to a Work presentation or a creator’s public page.</p>
+    <figure><a class="product-feature-image" href="../../assets/product/12-public-catalog.jpg" target="_blank" rel="noopener noreferrer"><img src="../../assets/product/12-public-catalog.jpg" alt="Public Catalog format filters and the published Work index" width="1269" height="1050" loading="lazy" decoding="async"></a><figcaption class="product-caption">Public Catalog format filters and the published Work index <a href="../../assets/product/12-public-catalog.jpg" target="_blank" rel="noopener noreferrer">Enlarge screenshot ↗</a></figcaption></figure>
+  </section></div>
+  </section>
+
       <section class="product-flow" id="upload" aria-labelledby="heading-upload">
         <div class="product-flow-head">
           <div>
@@ -271,10 +363,10 @@
               <h3 class="product-step-title">Select files from your device</h3>
             </div>
             <figure class="product-figure">
-              <div class="product-frame is-portrait">
-                <img src="../../assets/product/01-upload-select.png" alt="Adry upload modal showing photo/video and file pickers, selected file IMG_1957.heic, destination Board Vinyl Archive checked, and publishing rights confirmation checked" width="416" height="880" loading="eager" decoding="async">
+              <div class="product-frame is-landscape">
+                <img src="../../assets/product/08-upload-current.jpg" alt="The updated upload interface with underlined selectors and a final Upload button" width="520" height="463" loading="eager" decoding="async">
               </div>
-              <figcaption class="product-caption">Open &quot;Upload files&quot; from Feed or Profile to select photos, videos, audio, documents, or text (30 supported formats). Adjust the title before upload, assign additional destination Boards, and confirm publishing rights.</figcaption>
+              <figcaption class="product-caption">Add items using the photo/video and file selectors. Expand format and size details when needed, choose additional Boards, confirm publication rights, and upload.</figcaption>
             </figure>
           </li>
           <li class="product-step">

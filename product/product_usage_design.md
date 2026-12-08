@@ -16,3 +16,24 @@
 
 
 実装担当AI: Codex / 日付時間: 2026-12-08 JST / 変更箇所: 同階層HTMLのCSS・多言語JS参照 / 変更理由: 公開HTMLに旧CloudflareキャッシュのCSS/JSが組み合わされProduct表示が崩れた / 変更内容: CSS・JSの内容SHA-256先頭16桁をvクエリへ付与。本文・17画像・デザイン・規約・フォーム・保存データは変更なし / 補足: 詳細と再生成手順は /Users/kent/Adry_Project/adry-company-site/asset_cache_usage_design.md。静的Read/Write、Functions/Rules、バックフィル、常駐再起動不要。ローカル確認済み、本番再公開は本人承認待ち。
+
+
+## 2026-12-08 12機能の紹介と製品名の読み
+
+実装担当AI: Codex / 日付時間: 2026-12-08 JST / 変更箇所: Product日英韓HTML・features_content.json・generate_product_pages.js・Product CSS・実画面7枚・sitemap、およびCSSハッシュ参照の既知11HTML / 変更理由: 本人の製品名読み訂正と12機能の画面付き紹介依頼 / 変更内容: 全言語の英字はAdry、日本語の読みはオードリー、英語はAd-ree、韓国語はAdryを維持。12機能の○一覧と静的説明を追加し、動画以外の11機能に実画像・拡大リンクを配置。旧17PNGは全バイト保持、新JPG7枚を追加。Uploadフローの最初の画像だけは新UIの画面を参照 / 補足: 詳細・検証・反映方法は /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md の同日「12機能」節。本番公開は本人確認待ち。
+
+### 12機能の仕様と原稿
+- 写真アップロード／EXIF取得・横断探索／音源アップロード・再生／動画アップロード・再生／文書アップロード・閲覧／Logic Pro制作情報・楽曲再生／Xcode制作情報・依存ライブラリ／公開先URL設定／アップロードUI刷新／Board保存／Work公開／Public Catalog。すべて本人提示のリリース対象○として一覧化。「全OSの全機能が一般配布済み」という表示は追加しない。
+- 動画は本人回答「動画はなくていい」により新スクショなし、機能説明と○は保持。他11機能は既存画像と追加7画像を使用。UIの架空生成・fixture画像は使わない。画面内の言語は撮影した実物の日本語、見出し・本文・alt・拡大リンク・JSON-LDは日英韓。
+- features_content.jsonが12機能の3言語原稿。表と本文とJSON-LD featureListは同じ配列から生成し、項目漏れを防ぐ。値の公開境界はWeb lib/works/works_usage_design.md、FilePostMedia、projectMeta、CF file_postsの現行実装を確認。Logicは完成音源必須、制作ファイル本体は送らない。Xcodeは直接依存の名前を基本とし、版と間接依存は任意公開、ソースコードを送らない。
+- 新しいgenerate_product_pages.jsは、前担当の外部scratch生成元をそのまま引き継いだリポジトリ内の正本。外部scratchの旧ファイルは保持するが、今後そちらを直接実行して上書きしない。既存5フローは保持し、その手前に12機能を配置。会社名Audrey LLCは変更しない。
+- `node generate_product_pages.js` で3HTMLを静的生成し、最後にversion_assets.js --writeを自動実行する。`node version_assets.js` で参照整合を検査。CSS更新時は全11HTMLのCSSクエリが変わる。法務本文・JS実装は変更しない。
+- 実画像はcontainで表示し寸法をHTMLに明示。細部は「画面を拡大」で原画像を開く。新機能のアンカーも88px/184pxの余白を持ち、固定ナビとの衝突を避ける。
+
+### 検証と公開前の境界
+- 原PNG17枚のSHA-256全一致。3言語すべて12表行・12説明・11機能画像、JSON-LD 12featureList、画像alt/寸法・ローカル参照を検査。JSON-LDと本文はJS不要。sitemapのProduct3URL lastmodを12/8へ更新、canonical/hreflang/robotsとApp Store ID1618734040は維持。
+- Chromeで3言語×明暗の390pxを実測し、横はみ出しなし、1列、追加説明と実画像をスクショ目視。PCは2列を確認。機能目次→Logic、画像拡大別タブ、既存terms→Product復帰を確認。公開先URLは入力操作ではなく、実投稿の詳細リンクを撮影。ファイル公開・新規保存は行わない。
+- JS遮断検証: 一時ローカルNodeサーバー4174からCSP script-src 'none'を付けて同じ最終HTMLを配信し、Chromeでja/en/koすべて12本文・12表行・11画像altを読めること、theme属性が付かないことを確認。サーバーは180秒の自動終了で、既存4173やPython常駐へ変更なし。
+- ブラウザの接続／背景タブでのviewport適用不良があり、その測定は成功扱いにしない。検証タブを前面へ戻してinnerWidth=390で再確認。実機Safari、公開後の新HTML/CSSハッシュ一致、検索エンジン登録は未検証。
+- この静的サイトにはpackage.json/型コンパイラがないためnpm型検査・本番ビルド対象なし。代わりに静的生成、node構文、生成再実行の同一性、HTML/JSON/画像参照、最終ブラウザ検証を行う。
+- プレビュー: http://localhost:4173/product/#features、/en/product/#features、/ko/product/#features。既存サーバーの再起動不要。反映には承認後の会社サイト配備と再読込が必要。push・本番公開・Functions/Rules/バックフィルは実施しない。スクショ元アプリは通常表示を利用し、Firestoreへの管理用直接クエリ／書込みなし。アプリ自身の既存読込・計測は通常動作。

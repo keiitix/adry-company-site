@@ -23,3 +23,8 @@
 - push/再公開は未実施。公開中サイトの復旧は再公開後の確認まで未完了。ユーザー「本番公開前に確認」に従い承認待ち。
 
 - 同期スクリプトの限定検証: 一時コピーでCSS変更を検出してexit 1、検査中のHTML書込み0、--writeで11HTML同期、再実行変更0を確認。変更前との正規化比較で11HTML本文・構造・画像が不変。
+
+
+## 2026-12-08 12機能の紹介と製品名の読み
+
+実装担当AI: Codex / 日付時間: 2026-12-08 JST / 変更箇所: Product日英韓HTML・features_content.json・generate_product_pages.js・Product CSS・実画面7枚・sitemap、およびCSSハッシュ参照の既知11HTML / 変更理由: 本人の製品名読み訂正と12機能の画面付き紹介依頼 / 変更内容: 全言語の英字はAdry、日本語の読みはオードリー、英語はAd-ree、韓国語はAdryを維持。12機能の○一覧と静的説明を追加し、動画以外の11機能に実画像・拡大リンクを配置。旧17PNGは全バイト保持、新JPG7枚を追加。Uploadフローの最初の画像だけは新UIの画面を参照 / 補足: 詳細・検証・反映方法は /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md の同日「12機能」節。本番公開は本人確認待ち。

@@ -1470,3 +1470,28 @@ textarea:focus {
     padding: 14px 0;
   }
 }
+
+/* 📘 12機能の静的紹介（同階層style_usage_design.md参照）
+   🛡️ 実画面は加工・切り抜きで内容を隠さずcontainで表示。拡大リンクは同じ原画像へ。
+   🔗 JavaScriptに依存しない表・本文・画像と標準アンカーを維持する。 */
+.product-name-reading { color: var(--color-text-muted); margin: -12px 0 20px; }
+.product-features { padding: 56px 0; border-bottom: 1px solid var(--color-border-strong); }
+.product-features, .product-feature { scroll-margin-top: 88px; }
+.product-feature-table { width: 100%; border-collapse: collapse; margin: 28px 0 40px; font-size: 0.9rem; }
+.product-feature-table th, .product-feature-table td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--color-border); font-weight: 400; }
+.product-feature-table th:last-child, .product-feature-table td:last-child { width: 8rem; text-align: center; }
+.product-feature-table a { text-decoration: underline; text-underline-offset: 4px; }
+.product-feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 28px; }
+.product-feature { min-width: 0; border-top: 1px solid var(--color-border-strong); padding-top: 16px; }
+.product-feature > p { margin: 14px 0 20px; }
+.product-feature-image { display: block; border: 1px solid var(--color-border-strong); background: #141519; }
+.product-feature-image img { display: block; width: 100%; height: 440px; object-fit: contain; }
+.product-feature figcaption { margin-top: 12px; }
+@media (max-width: 768px) {
+  .product-features, .product-feature { scroll-margin-top: 184px; }
+  .product-feature-grid { grid-template-columns: minmax(0, 1fr); }
+  .product-feature-table th:last-child, .product-feature-table td:last-child { width: 7.5rem; }
+  .product-feature-image img { height: auto; max-height: 620px; }
+}
+
+.product-feature figcaption a { text-decoration: underline; text-underline-offset: 4px; }

@@ -1,0 +1,287 @@
+{
+  "ja": {
+    "heading": "Adryでできること",
+    "intro": "紹介する12の機能。実際の画面とともに、素材から作品までの使い方を紹介します。",
+    "featureLabel": "機能",
+    "releaseLabel": "リリース対象",
+    "linkLabel": "機能を見る",
+    "name": "Adry（オードリー）",
+    "items": [
+      {
+        "id": "photo",
+        "title": "写真アップロード",
+        "description": "写真を選び、公開する権利を確認してアップロード。公開後はFeed・MyBoardと選択したBoardで確認できます。",
+        "image": "01-upload-published.png",
+        "alt": "写真ファイルを公開した後のFeed"
+      },
+      {
+        "id": "exif",
+        "title": "EXIF取得・横断探索",
+        "description": "写真のExifからカメラ・レンズ・F値・ISOなどを表示。下線付きの値から同じ機材や条件の写真を横断して探せます。",
+        "image": "02-discover-exif.png",
+        "alt": "写真詳細でカメラやレンズのExif情報を表示した画面"
+      },
+      {
+        "id": "audio",
+        "title": "音源アップロード・再生",
+        "description": "音源をアップロードし、Adry内で再生・一時停止・再生位置の変更ができます。",
+        "image": "09-audio-playback.jpg",
+        "alt": "実際のMP3投稿を再生し、経過時間とシークバーを表示した画面"
+      },
+      {
+        "id": "video",
+        "title": "動画アップロード・再生",
+        "description": "写真・動画の選択から映像をアップロードし、Adry内でプレビュー・再生できます。",
+        "image": null,
+        "alt": null
+      },
+      {
+        "id": "documents",
+        "title": "文書アップロード・閲覧",
+        "description": "PDFやOffice・iWork文書などをアップロード。Adry内で紙面を表示し、ページを送りながら閲覧できます。",
+        "image": "10-document-view.jpg",
+        "alt": "Pages文書の1ページ目と全8ページのページ送り"
+      },
+      {
+        "id": "logic",
+        "title": "Logic Pro制作情報・楽曲再生",
+        "description": "Logic Proのプロジェクトからテンポ・キー・拍子・トラック数などを取得。必須で添付する完成音源を、制作情報と一緒に聴けます。プロジェクトのファイルはアップロードされません。",
+        "image": "06-logic-project.jpg",
+        "alt": "Logic ProのBPM・キー・拍子・トラック数と添付楽曲プレイヤー"
+      },
+      {
+        "id": "xcode",
+        "title": "Xcode制作情報・依存ライブラリ",
+        "description": "Xcodeの制作情報、使用言語、対応OS、直接依存ライブラリを確認し、値から横断探索できます。ライブラリのバージョンと間接依存は任意公開。ソースコードはアップロードされません。",
+        "image": "07-xcode-metadata.jpg",
+        "alt": "Adry.xcodeprojの制作情報と直接依存ライブラリ28件"
+      },
+      {
+        "id": "published-url",
+        "title": "公開先URLの設定",
+        "description": "制作ファイルの投稿にHTTPSの公開先URLを設定。App Storeや公開サイトへ、制作情報の詳細画面から移動できます。",
+        "image": "11-published-link.jpg",
+        "alt": "Xcode制作情報の詳細に表示されたApp Storeへの公開先リンク"
+      },
+      {
+        "id": "upload-ui",
+        "title": "アップロードUIの刷新",
+        "description": "「写真・動画を選択」と「ファイルを選択」から追加。対応形式と容量を必要なときに確認し、保存先と公開する権利を確認してアップロードします。",
+        "image": "08-upload-current.jpg",
+        "alt": "下線の選択ボタンと、最後に配置したアップロードボタンの新UI"
+      },
+      {
+        "id": "board-save",
+        "title": "Boardへの保存",
+        "description": "ファイルやWorkを保存モーダルから任意のBoardへ。保存名と公開範囲を選び、自分のリファレンスとして整理できます。",
+        "image": "03-save-board.png",
+        "alt": "保存したリソースがVinyl Archive Boardに反映された画面"
+      },
+      {
+        "id": "work-publish",
+        "title": "Workでの作品公開",
+        "description": "ARCHIVE STUDIOで作品の形式・メディア・仕様を構成し、公開状態を選んで作品を発行します。",
+        "image": "05-work-publish.png",
+        "alt": "ARCHIVE STUDIOで作品の公開状態を設定する画面"
+      },
+      {
+        "id": "catalog",
+        "title": "Public Catalog",
+        "description": "公開されたWorkを作者や表現形式を横断して探す索引。作品の鑑賞画面や作者の公開ページへ進めます。",
+        "image": "12-public-catalog.jpg",
+        "alt": "Public Catalogの形式フィルターと公開作品一覧"
+      }
+    ],
+    "enlargeLabel": "画面を拡大"
+  },
+  "en": {
+    "heading": "What you can do with Adry",
+    "intro": "Twelve features, shown with real screens, from sharing materials to publishing creative work.",
+    "featureLabel": "Feature",
+    "releaseLabel": "Included in this release",
+    "linkLabel": "Explore features",
+    "name": "Adry — pronounced “Ad-ree”",
+    "items": [
+      {
+        "id": "photo",
+        "title": "Photo uploads",
+        "description": "Choose photos, confirm your right to publish, and upload. Published files appear in Feed, MyBoard, and any additional Board you select.",
+        "image": "01-upload-published.png",
+        "alt": "Feed after publishing a photo file"
+      },
+      {
+        "id": "exif",
+        "title": "EXIF extraction and discovery",
+        "description": "View camera, lens, aperture, ISO, and other photographic Exif values. Follow an underlined value to discover photographs made with the same equipment or settings.",
+        "image": "02-discover-exif.png",
+        "alt": "Photograph details showing camera and lens Exif values"
+      },
+      {
+        "id": "audio",
+        "title": "Audio uploads and playback",
+        "description": "Upload audio and listen inside Adry, with play, pause, and seeking controls.",
+        "image": "09-audio-playback.jpg",
+        "alt": "An actual MP3 post playing with elapsed time and a seek bar"
+      },
+      {
+        "id": "video",
+        "title": "Video uploads and playback",
+        "description": "Select and upload video alongside photos, then preview and play it inside Adry.",
+        "image": null,
+        "alt": null
+      },
+      {
+        "id": "documents",
+        "title": "Document uploads and viewing",
+        "description": "Upload PDF, Office, iWork, and other supported documents. Read rendered pages inside Adry and move between pages.",
+        "image": "10-document-view.jpg",
+        "alt": "Page one of an eight-page Pages document with page controls"
+      },
+      {
+        "id": "logic",
+        "title": "Logic Pro production details and music",
+        "description": "Read tempo, key, time signature, and track count from a Logic Pro project. Listen to the required finished audio attachment alongside its production details. Project files are not uploaded.",
+        "image": "06-logic-project.jpg",
+        "alt": "Logic Pro production metadata and the attached music player"
+      },
+      {
+        "id": "xcode",
+        "title": "Xcode production details and dependencies",
+        "description": "Explore Xcode production details, languages, supported operating systems, and direct dependencies through linked values. Dependency versions and transitive dependencies are optional to publish. Source code is not uploaded.",
+        "image": "07-xcode-metadata.jpg",
+        "alt": "Adry.xcodeproj production details and its 28 direct dependencies"
+      },
+      {
+        "id": "published-url",
+        "title": "Published destination URLs",
+        "description": "Add an HTTPS destination URL to a project post. Visitors can open the App Store or your published website from its production details.",
+        "image": "11-published-link.jpg",
+        "alt": "An App Store destination link on an actual Xcode post"
+      },
+      {
+        "id": "upload-ui",
+        "title": "Updated upload interface",
+        "description": "Add items using the photo/video and file selectors. Expand format and size details when needed, choose additional Boards, confirm publication rights, and upload.",
+        "image": "08-upload-current.jpg",
+        "alt": "The updated upload interface with underlined selectors and a final Upload button"
+      },
+      {
+        "id": "board-save",
+        "title": "Save to Boards",
+        "description": "Save files or Works to a Board through the save dialog. Choose a name and visibility to build a reference collection.",
+        "image": "03-save-board.png",
+        "alt": "A saved resource displayed on the Vinyl Archive Board"
+      },
+      {
+        "id": "work-publish",
+        "title": "Publish Works",
+        "description": "Compose media, formats, and specifications in ARCHIVE STUDIO, choose a publication state, and publish your Work.",
+        "image": "05-work-publish.png",
+        "alt": "Publication settings for a Work in ARCHIVE STUDIO"
+      },
+      {
+        "id": "catalog",
+        "title": "Public Catalog",
+        "description": "Discover published Works across creators and formats. Continue to a Work presentation or a creator’s public page.",
+        "image": "12-public-catalog.jpg",
+        "alt": "Public Catalog format filters and the published Work index"
+      }
+    ],
+    "enlargeLabel": "Enlarge screenshot"
+  },
+  "ko": {
+    "heading": "Adry에서 할 수 있는 일",
+    "intro": "소재 공유부터 작품 공개까지, 실제 화면과 함께 소개하는 12가지 기능입니다.",
+    "featureLabel": "기능",
+    "releaseLabel": "출시 대상",
+    "linkLabel": "기능 보기",
+    "name": "Adry",
+    "items": [
+      {
+        "id": "photo",
+        "title": "사진 업로드",
+        "description": "사진을 선택하고 공개 권리를 확인해 업로드합니다. 공개된 파일은 Feed, MyBoard와 추가로 선택한 Board에 반영됩니다.",
+        "image": "01-upload-published.png",
+        "alt": "사진 파일이 공개된 뒤의 Feed 화면"
+      },
+      {
+        "id": "exif",
+        "title": "EXIF 추출과 교차 탐색",
+        "description": "카메라·렌즈·조리개·ISO 등의 Exif 값을 확인합니다. 밑줄이 있는 값을 선택해 같은 장비나 조건으로 촬영된 사진을 탐색할 수 있습니다.",
+        "image": "02-discover-exif.png",
+        "alt": "사진 상세에서 카메라와 렌즈의 Exif 정보를 펼친 화면"
+      },
+      {
+        "id": "audio",
+        "title": "음원 업로드와 재생",
+        "description": "음원을 업로드하고 Adry 안에서 재생·일시 정지하거나 재생 위치를 이동할 수 있습니다.",
+        "image": "09-audio-playback.jpg",
+        "alt": "실제 MP3 게시물의 재생 시간과 탐색 바"
+      },
+      {
+        "id": "video",
+        "title": "동영상 업로드와 재생",
+        "description": "사진·동영상 선택에서 영상을 업로드하고 Adry 안에서 미리보기와 재생을 할 수 있습니다.",
+        "image": null,
+        "alt": null
+      },
+      {
+        "id": "documents",
+        "title": "문서 업로드와 열람",
+        "description": "PDF, Office, iWork 등 지원 문서를 업로드합니다. Adry 안에서 문서 페이지를 열고 앞뒤로 넘기며 읽을 수 있습니다.",
+        "image": "10-document-view.jpg",
+        "alt": "8페이지 Pages 문서의 첫 페이지와 페이지 이동 버튼"
+      },
+      {
+        "id": "logic",
+        "title": "Logic Pro 제작 정보와 음악 재생",
+        "description": "Logic Pro 프로젝트에서 템포·키·박자·트랙 수 등을 읽습니다. 필수로 첨부한 완성 음원을 제작 정보와 함께 들을 수 있습니다. 프로젝트 파일은 업로드되지 않습니다.",
+        "image": "06-logic-project.jpg",
+        "alt": "Logic Pro의 제작 정보와 첨부 음원 플레이어"
+      },
+      {
+        "id": "xcode",
+        "title": "Xcode 제작 정보와 의존 라이브러리",
+        "description": "Xcode 제작 정보, 사용 언어, 지원 OS, 직접 의존 라이브러리를 확인하고 값을 눌러 교차 탐색합니다. 라이브러리 버전과 간접 의존은 선택적으로 공개하며 소스 코드는 업로드하지 않습니다.",
+        "image": "07-xcode-metadata.jpg",
+        "alt": "Adry.xcodeproj 제작 정보와 직접 의존 라이브러리 28개"
+      },
+      {
+        "id": "published-url",
+        "title": "공개 주소 URL 설정",
+        "description": "프로젝트 게시물에 HTTPS 공개 주소를 설정합니다. 제작 정보 상세에서 App Store나 공개 웹사이트로 이동할 수 있습니다.",
+        "image": "11-published-link.jpg",
+        "alt": "Xcode 게시물 상세의 App Store 공개 주소 링크"
+      },
+      {
+        "id": "upload-ui",
+        "title": "새로워진 업로드 UI",
+        "description": "사진·동영상과 파일 선택으로 항목을 추가합니다. 필요할 때 지원 형식과 용량을 펼쳐 보고 추가 Board와 공개 권리를 확인한 뒤 업로드합니다.",
+        "image": "08-upload-current.jpg",
+        "alt": "밑줄 선택 버튼과 마지막 업로드 버튼으로 구성된 새 UI"
+      },
+      {
+        "id": "board-save",
+        "title": "Board에 저장",
+        "description": "저장 모달에서 파일이나 Work를 원하는 Board에 저장합니다. 저장 이름과 공개 범위를 선택해 자신의 자료를 정리할 수 있습니다.",
+        "image": "03-save-board.png",
+        "alt": "저장한 리소스가 Vinyl Archive Board에 반영된 화면"
+      },
+      {
+        "id": "work-publish",
+        "title": "Work로 작품 공개",
+        "description": "ARCHIVE STUDIO에서 작품의 형식·미디어·사양을 구성하고 공개 상태를 선택해 작품을 발행합니다.",
+        "image": "05-work-publish.png",
+        "alt": "ARCHIVE STUDIO의 작품 공개 상태 설정"
+      },
+      {
+        "id": "catalog",
+        "title": "Public Catalog",
+        "description": "여러 작가와 표현 형식을 아우르는 공개 Work의 색인입니다. 작품 감상 화면과 작가의 공개 페이지로 이동할 수 있습니다.",
+        "image": "12-public-catalog.jpg",
+        "alt": "Public Catalog의 형식 필터와 공개 작품 목록"
+      }
+    ],
+    "enlargeLabel": "화면 확대"
+  }
+}
