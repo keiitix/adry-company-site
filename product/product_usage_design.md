@@ -13,3 +13,6 @@
 - 構文・ビルド: i18n.jsと生成スクリプトのnode --check、git diff --check成功。package.jsonやコンパイラを持たない静的サイトのため、npm型検査・本番ビルドの対象なし。代わりに生成一致検査と最終配信物のHTTP・ブラウザ検証を実施。CSS補正がブラウザへ読み込まれたことはcomputed scroll-margin-top=184pxで確認。
 - プレビュー: http://localhost:4173/product/ 、http://localhost:4173/en/product/ 、http://localhost:4173/ko/product/ 。既存PID51985（12/7 19:15起動）の http.server --bind 127.0.0.1 --directory /Users/kent/Adry_Project/adry-company-site をそのまま使用。停止・再起動・二重起動なし。localhostはこのMac内だけから閲覧可能。
 - 本番の公開後表示、検索エンジンの登録・リッチリザルト認定、App Storeへの外部遷移先、フォーム送信は未検証。push・公開・本番データRead/Write、Rules/Functions/バックフィル不要かつ未実施。再起動不要。CSS更新が見えない場合はブラウザのキャッシュを消して再読込。
+
+
+実装担当AI: Codex / 日付時間: 2026-12-08 JST / 変更箇所: 同階層HTMLのCSS・多言語JS参照 / 変更理由: 公開HTMLに旧CloudflareキャッシュのCSS/JSが組み合わされProduct表示が崩れた / 変更内容: CSS・JSの内容SHA-256先頭16桁をvクエリへ付与。本文・17画像・デザイン・規約・フォーム・保存データは変更なし / 補足: 詳細と再生成手順は /Users/kent/Adry_Project/adry-company-site/asset_cache_usage_design.md。静的Read/Write、Functions/Rules、バックフィル、常駐再起動不要。ローカル確認済み、本番再公開は本人承認待ち。

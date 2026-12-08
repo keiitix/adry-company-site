@@ -27,3 +27,6 @@
 ## 2026-11-18 Worksの利用規約・三掲載面同期
 
 実装担当AI: Codex / 日付時間: 2026-11-18 15:50 JST / 変更箇所: terms/index.html・../update_legal.js termsHtml / 変更理由: 会社原稿の旧説明とアプリ/Webの差を解消 / 変更内容: 現行日本語12条を同期、Works条項追加、改定日11/18。生成元を一時ディレクトリで実行してtermsだけ反映 / 補足: privacy/data-ai/guidelinesは再生成しない。会社規約は日本語。正本 /Users/kent/Adry_Project/adry-web-app/app/terms/terms_usage_design.md。
+
+
+実装担当AI: Codex / 日付時間: 2026-12-08 JST / 変更箇所: 同階層HTMLのCSS・多言語JS参照 / 変更理由: 公開HTMLに旧CloudflareキャッシュのCSS/JSが組み合わされProduct表示が崩れた / 変更内容: CSS・JSの内容SHA-256先頭16桁をvクエリへ付与。本文・17画像・デザイン・規約・フォーム・保存データは変更なし / 補足: 詳細と再生成手順は /Users/kent/Adry_Project/adry-company-site/asset_cache_usage_design.md。静的Read/Write、Functions/Rules、バックフィル、常駐再起動不要。ローカル確認済み、本番再公開は本人承認待ち。
