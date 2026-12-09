@@ -8,6 +8,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const siteRoot = __dirname;
+// 📘 公開情報の正本: /Users/kent/Adry_Project/adry-company-site/public_information_usage_design.md
+const profile = require('./product-profile.json');
 const featureContent = require('./product/features_content.json');
 
 const LOCALES = {
@@ -908,7 +910,11 @@ for (const d of Object.values(LOCALES)) {
   // 📷 更新された入口を既存Uploadフローにも反映。元のPNG17枚は保持する。
   Object.assign(d.flows[0].steps[0], { img: '08-upload-current.jpg', w: 520, h: 463, frameClass: 'is-landscape', alt: featureContent[d.lang].items[8].alt, caption: featureContent[d.lang].items[8].description });
   d.jsonLd.features = featureContent[d.lang].items.map(f => f.title + ': ' + f.description);
-  d.metaDescription = featureContent[d.lang].intro + ' ' + featureContent[d.lang].items.map(f => f.title).join(' / ');
+  // 🛡️ 機能詳細は本文に残す。検索説明へ全機能名を詰め込まず正本の定義を使う。
+  d.pageTitle = profile.locales[d.lang].title;
+  d.canonical = profile.locales[d.lang].url;
+  d.metaDescription = profile.locales[d.lang].description;
+  d.hero.summary = profile.locales[d.lang].definition;
   d.jsonLd.appDescription = d.metaDescription;
 }
 
@@ -992,12 +998,15 @@ function buildJsonLd(d) {
       },
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://adry.jp/product/#adry',
-        name: 'Adry',
+        '@id': profile.softwareId,
+        name: profile.name,
+        alternateName: profile.alternateName,
+        sameAs: [profile.appStoreUrl],
+        hasPart: [{ '@id': profile.softwareId + '-web' }, { '@id': profile.softwareId + '-ios' }],
         applicationCategory: 'DesignApplication',
         applicationSubCategory: 'Creative Infrastructure Platform',
         operatingSystem: 'Web, iOS',
-        url: 'https://adry-jp.com/',
+        url: profile.locales.ja.url,
         downloadUrl: 'https://apps.apple.com/app/adry/id1618734040',
         installUrl: 'https://apps.apple.com/app/adry/id1618734040',
         description: d.jsonLd.appDescription,
@@ -1011,6 +1020,17 @@ function buildJsonLd(d) {
         },
         featureList: d.jsonLd.features,
         screenshot: featureContent[d.lang].items.filter(i => i.image).map(i => 'https://adry.jp/assets/product/' + i.image),
+      },
+      {
+        '@type': 'WebApplication', '@id': profile.softwareId + '-web',
+        name: profile.name, url: profile.webUrl, operatingSystem: 'Web',
+        isPartOf: { '@id': profile.softwareId }, publisher: { '@id': profile.organization.id },
+      },
+      {
+        '@type': 'MobileApplication', '@id': profile.softwareId + '-ios',
+        name: profile.name, url: profile.appStoreUrl, operatingSystem: 'iOS',
+        installUrl: profile.appStoreUrl,
+        isPartOf: { '@id': profile.softwareId }, publisher: { '@id': profile.organization.id },
       },
       {
         '@type': 'WebPage',
@@ -1109,7 +1129,7 @@ ${stepsHtml}
           </div>`).join('\n');
 
   return `<!-- 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md -->
-<!-- 📘 ロケール別設計: ${path.join(siteRoot, path.dirname(d.outRel), "product_usage_design.md")} -->
+<!-- 📘 ロケール別設計: ${path.join("/Users/kent/Adry_Project/adry-company-site", path.dirname(d.outRel), "product_usage_design.md")} -->
 <!-- 🛡️ AI・検索エンジン・JS無効クローラーが直接取得できるよう、全本文とJSON-LDをこのHTMLに静的出力する。架空UIや廃止済み操作（Board貼り付け等）を追加しないこと。 -->
 <!DOCTYPE html>
 <html lang="${d.lang}" data-static-locale="${d.lang}">
@@ -1118,7 +1138,7 @@ ${stepsHtml}
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escapeHtml(d.pageTitle)}</title>
   <meta name="description" content="${escapeHtml(d.metaDescription)}" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="robots" content="${escapeHtml(profile.robots)}" />
   <meta name="theme-color" content="#17181C" id="theme-color" />
   <meta name="apple-itunes-app" content="app-id=1618734040" />
 
@@ -1238,10 +1258,17 @@ ${specRowsHtml}
 for (const key of Object.keys(LOCALES)) {
   const d = LOCALES[key];
   const fullPath = path.join(siteRoot, d.outRel);
+  const output = renderPage(d).replace(/[ \t]+$/gm, '');
+  if (process.argv.includes('--check')) {
+    // 🛡️ キャッシュ版クエリだけ除いて比較。本文の手編集・原稿との不一致をCIで拒否する。
+    const normalize = value => value.replace(/\?v=[a-f0-9]{16}/g, '');
+    require('node:assert/strict').equal(normalize(fs.readFileSync(fullPath, 'utf8')), normalize(output), '❌ Product再生成が必要: ' + d.outRel);
+    continue;
+  }
   fs.mkdirSync(path.dirname(fullPath), { recursive: true });
-  fs.writeFileSync(fullPath, renderPage(d).replace(/[ \t]+$/gm, ''), 'utf8');
+  fs.writeFileSync(fullPath, output, 'utf8');
   console.log(`✅ Generated ${fullPath} (${fs.statSync(fullPath).size} bytes)`);
 }
 
 // 🔗 生成後もCDNの旧CSS/JSを参照しない。既知11HTMLの参照URLだけを同期。
-require('node:child_process').execFileSync(process.execPath, [path.join(siteRoot, 'version_assets.js'), '--write'], { stdio: 'inherit' });
+require('node:child_process').execFileSync(process.execPath, [path.join(siteRoot, 'version_assets.js'), ...(process.argv.includes('--check') ? [] : ['--write'])], { stdio: 'inherit' });

@@ -37,3 +37,6 @@
 - ブラウザの接続／背景タブでのviewport適用不良があり、その測定は成功扱いにしない。検証タブを前面へ戻してinnerWidth=390で再確認。実機Safari、公開後の新HTML/CSSハッシュ一致、検索エンジン登録は未検証。
 - この静的サイトにはpackage.json/型コンパイラがないためnpm型検査・本番ビルド対象なし。代わりに静的生成、node構文、生成再実行の同一性、HTML/JSON/画像参照、最終ブラウザ検証を行う。
 - プレビュー: http://localhost:4173/product/#features、/en/product/#features、/ko/product/#features。既存サーバーの再起動不要。反映には承認後の会社サイト配備と再読込が必要。push・本番公開・Functions/Rules/バックフィルは実施しない。スクショ元アプリは通常表示を利用し、Firestoreへの管理用直接クエリ／書込みなし。アプリ自身の既存読込・計測は通常動作。
+
+
+実装担当AI: Codex / 日付時間: 2026-12-09 JST / 変更箇所: 公開情報同期 / 変更理由: 公式Productへの情報集約 / 変更内容: 3言語の固有メタデータ/事業定義/製品とWeb・iOSのJSON-LD関係を公開情報正本から生成。既存12機能/5フロー/画像を保持。 / 補足: 正本・検証・公開手順は /Users/kent/Adry_Project/adry-company-site/public_information_usage_design.md。通常配備が必要、常駐再起動/Rules/Functions/バックフィル不要。

@@ -6,9 +6,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adry — Creative Infrastructure Platform | Audrey LLC</title>
-  <meta name="description" content="Twelve features, shown with real screens, from sharing materials to publishing creative work. Photo uploads / EXIF extraction and discovery / Audio uploads and playback / Video uploads and playback / Document uploads and viewing / Logic Pro production details and music / Xcode production details and dependencies / Published destination URLs / Updated upload interface / Save to Boards / Publish Works / Public Catalog" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <title>Adry | Creative Infrastructure Platform</title>
+  <meta name="description" content="Adry is a creative platform for Web and iOS to discover, save and obtain photos, videos, audio and documents, and publish creative works." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
   <meta name="theme-color" content="#17181C" id="theme-color" />
   <meta name="apple-itunes-app" content="app-id=1618734040" />
 
@@ -19,16 +19,16 @@
   <link rel="alternate" hreflang="ko" href="https://adry.jp/ko/product/" />
   <link rel="alternate" hreflang="x-default" href="https://adry.jp/product/" />
 
-  <meta property="og:title" content="Adry — Creative Infrastructure Platform | Audrey LLC" />
-  <meta property="og:description" content="Twelve features, shown with real screens, from sharing materials to publishing creative work. Photo uploads / EXIF extraction and discovery / Audio uploads and playback / Video uploads and playback / Document uploads and viewing / Logic Pro production details and music / Xcode production details and dependencies / Published destination URLs / Updated upload interface / Save to Boards / Publish Works / Public Catalog" />
+  <meta property="og:title" content="Adry | Creative Infrastructure Platform" />
+  <meta property="og:description" content="Adry is a creative platform for Web and iOS to discover, save and obtain photos, videos, audio and documents, and publish creative works." />
   <meta property="og:image" content="https://adry.jp/assets/product/02-discover-list.png" />
   <meta property="og:url" content="https://adry.jp/en/product/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Adry" />
   <meta property="og:locale" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Adry — Creative Infrastructure Platform | Audrey LLC" />
-  <meta name="twitter:description" content="Twelve features, shown with real screens, from sharing materials to publishing creative work. Photo uploads / EXIF extraction and discovery / Audio uploads and playback / Video uploads and playback / Document uploads and viewing / Logic Pro production details and music / Xcode production details and dependencies / Published destination URLs / Updated upload interface / Save to Boards / Publish Works / Public Catalog" />
+  <meta name="twitter:title" content="Adry | Creative Infrastructure Platform" />
+  <meta name="twitter:description" content="Adry is a creative platform for Web and iOS to discover, save and obtain photos, videos, audio and documents, and publish creative works." />
   <meta name="twitter:image" content="https://adry.jp/assets/product/02-discover-list.png" />
 
   <link rel="stylesheet" href="../../assets/css/style.css?v=51012bf07d880eeb" />
@@ -91,13 +91,25 @@
       "@type": "SoftwareApplication",
       "@id": "https://adry.jp/product/#adry",
       "name": "Adry",
+      "alternateName": "オードリー",
+      "sameAs": [
+        "https://apps.apple.com/jp/app/adry/id1618734040"
+      ],
+      "hasPart": [
+        {
+          "@id": "https://adry.jp/product/#adry-web"
+        },
+        {
+          "@id": "https://adry.jp/product/#adry-ios"
+        }
+      ],
       "applicationCategory": "DesignApplication",
       "applicationSubCategory": "Creative Infrastructure Platform",
       "operatingSystem": "Web, iOS",
-      "url": "https://adry-jp.com/",
+      "url": "https://adry.jp/product/",
       "downloadUrl": "https://apps.apple.com/app/adry/id1618734040",
       "installUrl": "https://apps.apple.com/app/adry/id1618734040",
-      "description": "Twelve features, shown with real screens, from sharing materials to publishing creative work. Photo uploads / EXIF extraction and discovery / Audio uploads and playback / Video uploads and playback / Document uploads and viewing / Logic Pro production details and music / Xcode production details and dependencies / Published destination URLs / Updated upload interface / Save to Boards / Publish Works / Public Catalog",
+      "description": "Adry is a creative platform for Web and iOS to discover, save and obtain photos, videos, audio and documents, and publish creative works.",
       "inLanguage": [
         "ja",
         "en",
@@ -143,11 +155,38 @@
       ]
     },
     {
+      "@type": "WebApplication",
+      "@id": "https://adry.jp/product/#adry-web",
+      "name": "Adry",
+      "url": "https://adry-jp.com/",
+      "operatingSystem": "Web",
+      "isPartOf": {
+        "@id": "https://adry.jp/product/#adry"
+      },
+      "publisher": {
+        "@id": "https://adry.jp/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adry.jp/product/#adry-ios",
+      "name": "Adry",
+      "url": "https://apps.apple.com/jp/app/adry/id1618734040",
+      "operatingSystem": "iOS",
+      "installUrl": "https://apps.apple.com/jp/app/adry/id1618734040",
+      "isPartOf": {
+        "@id": "https://adry.jp/product/#adry"
+      },
+      "publisher": {
+        "@id": "https://adry.jp/#organization"
+      }
+    },
+    {
       "@type": "WebPage",
       "@id": "https://adry.jp/en/product/#webpage",
       "url": "https://adry.jp/en/product/",
-      "name": "Adry — Creative Infrastructure Platform | Audrey LLC",
-      "description": "Twelve features, shown with real screens, from sharing materials to publishing creative work. Photo uploads / EXIF extraction and discovery / Audio uploads and playback / Video uploads and playback / Document uploads and viewing / Logic Pro production details and music / Xcode production details and dependencies / Published destination URLs / Updated upload interface / Save to Boards / Publish Works / Public Catalog",
+      "name": "Adry | Creative Infrastructure Platform",
+      "description": "Adry is a creative platform for Web and iOS to discover, save and obtain photos, videos, audio and documents, and publish creative works.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://adry.jp/#website"
@@ -221,7 +260,7 @@
         </div>
         <div>
           <p class="product-statement">One continuous infrastructure where raw materials are shared, discovered, curated, retrieved intact, and shaped into new works.</p>
-          <p class="product-summary">Adry is a Creative Infrastructure Platform supporting the full lifecycle of creative production — from providing primary photography, video, audio, and document assets, to discovering materials through optical Exif metadata, recording curation on Boards, retrieving byte-exact original files for production software, and publishing finished multi-format Works across Web and iOS.</p>
+          <p class="product-summary">Adry is a platform that supports discovering, saving and obtaining creative resources, as well as creating and publishing works.</p>
         </div>
       </header>
 
@@ -708,6 +747,6 @@
     </div>
   </footer>
 
-  <script src="../../assets/js/i18n.js?v=1af5c9b2beb7d5df"></script>
+  <script src="../../assets/js/i18n.js?v=684ef5a25dcb6ca6"></script>
 </body>
 </html>

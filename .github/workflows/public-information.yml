@@ -1,0 +1,16 @@
+# 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/.github/workflows/public_information_usage_design.md
+name: Public information consistency
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node public_information.js
+      - run: node --test public_information.test.js
+      - run: python3 inspect_search.py --dry-run

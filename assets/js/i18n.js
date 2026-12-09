@@ -1,3 +1,4 @@
+/* 📘 公開情報: /Users/kent/Adry_Project/adry-company-site/assets/js/public_information_usage_design.md */
 /* 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/commerce/commerce_usage_design.md */
 /* 📘 プロダクトページ多言語連携設計: /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md */
 (function () {
@@ -5,6 +6,8 @@
 
   var translations = {
     ja: {
+      productDefinition: "Adryは、クリエイティブ素材の発見・保存・取得から、作品の制作と公開までを支えるプラットフォームです。",
+      productOfficialLink: "Adryの機能と使い方",
       siteTitleSuffix: " | Ａｕｄｒｅｙ合同会社",
       navHome: "ホーム",
       navAdry: "Adry",
@@ -90,6 +93,8 @@
     },
 
     en: {
+      productDefinition: "Adry is a platform that supports discovering, saving and obtaining creative resources, as well as creating and publishing works.",
+      productOfficialLink: "Adry features and how to use them",
       siteTitleSuffix: " | Audrey LLC",
       navHome: "Home",
       navAdry: "Adry",
@@ -175,6 +180,8 @@
     },
 
     ko: {
+      productDefinition: "Adry는 창작 소재의 발견·저장·획득부터 작품의 제작과 공개까지 지원하는 플랫폼입니다.",
+      productOfficialLink: "Adry 기능과 사용 방법",
       siteTitleSuffix: " | 오드리 합동회사",
       navHome: "홈",
       navAdry: "Adry",
@@ -331,7 +338,7 @@
       en: '/en/product/',
       ko: '/ko/product/'
     };
-    var productLinks = document.querySelectorAll('a[data-i18n="navProduct"]');
+    var productLinks = document.querySelectorAll('a[data-i18n="navProduct"], a[data-i18n="productOfficialLink"]');
     for (var p = 0; p < productLinks.length; p++) {
       if (productPathByLang[lang]) {
         productLinks[p].setAttribute('href', productPathByLang[lang]);

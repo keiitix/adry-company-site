@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-09",
+  "name": "Adry",
+  "alternateName": "オードリー",
+  "category": "Creative Infrastructure Platform",
+  "organization": {
+    "id": "https://adry.jp/#organization",
+    "name": "Ａｕｄｒｅｙ合同会社",
+    "url": "https://adry.jp/"
+  },
+  "webUrl": "https://adry-jp.com/",
+  "appStoreUrl": "https://apps.apple.com/jp/app/adry/id1618734040",
+  "softwareId": "https://adry.jp/product/#adry",
+  "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+  "locales": {
+    "ja": {
+      "url": "https://adry.jp/product/",
+      "title": "Adry | Creative Infrastructure Platform",
+      "definition": "Adryは、クリエイティブ素材の発見・保存・取得から、作品の制作と公開までを支えるプラットフォームです。",
+      "description": "Adryは写真・映像・音源・文書などの素材の発見・保存・取得と、作品の公開を支えるWeb・iOS対応のクリエイティブプラットフォームです。",
+      "linkLabel": "Adryの機能と使い方"
+    },
+    "en": {
+      "url": "https://adry.jp/en/product/",
+      "title": "Adry | Creative Infrastructure Platform",
+      "definition": "Adry is a platform that supports discovering, saving and obtaining creative resources, as well as creating and publishing works.",
+      "description": "Adry is a creative platform for Web and iOS to discover, save and obtain photos, videos, audio and documents, and publish creative works.",
+      "linkLabel": "Adry features and how to use them"
+    },
+    "ko": {
+      "url": "https://adry.jp/ko/product/",
+      "title": "Adry | Creative Infrastructure Platform",
+      "definition": "Adry는 창작 소재의 발견·저장·획득부터 작품의 제작과 공개까지 지원하는 플랫폼입니다.",
+      "description": "Adry는 사진·영상·음원·문서 소재의 발견·저장·획득과 작품 공개를 지원하는 Web·iOS 크리에이티브 플랫폼입니다.",
+      "linkLabel": "Adry 기능과 사용 방법"
+    }
+  },
+  "measurement": {
+    "queries": [
+      "Adry",
+      "Adry アプリ",
+      "Adryとは",
+      "Adry 使い方",
+      "Adry Creative Infrastructure Platform",
+      "Adry Board"
+    ],
+    "minimumSessionsPerQuery": 3,
+    "targets": {
+      "indexedRate": 1,
+      "currentDefinitionRate": 1,
+      "officialCitationRate": 0.8,
+      "obsoleteClaims": 0
+    }
+  },
+  "_design": "/Users/kent/Adry_Project/adry-company-site/public_information_usage_design.md"
+}
