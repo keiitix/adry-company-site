@@ -77,8 +77,15 @@ const policyFile=path.join(root,'data-ai/index.html');
 let policy=fs.readFileSync(policyFile,'utf8');
 if(!policy.includes('name="description"')) policy=policy.replace('<title>',`<meta name="description" content="${require('./product/current_content.json').ja.policyDescription}">\n<link rel="canonical" href="https://adry.jp/data-ai/">\n<title>`);
 policy=policy.replace(/(<meta property="og:url" content=")[^"]+/, '$1https://adry.jp/data-ai/').replace(/(<meta property="og:title" content=")[^"]+/, '$1Adry データ・AI方針').replace(/(<meta property="og:description" content=")[^"]+/, '$1'+require('./product/current_content.json').ja.policyDescription);
-if(!policy.includes('id="policy-purpose"')) policy=policy.replace(/(<main[^>]*>)/,`$1\n<section id="policy-purpose" class="container"><p data-i18n="policyNote">${require('./product/current_content.json').ja.policyNote}</p><a class="product-access-link" href="${ja.url}" data-i18n="productOfficialLink">${ja.linkLabel}</a></section>`);
+const policyNote=`<section id="policy-purpose" class="container"><p data-i18n="policyNote">${require('./product/current_content.json').ja.policyNote}</p><a class="product-access-link" href="${ja.url}" data-i18n="productOfficialLink">${ja.linkLabel}</a></section>`;
+policy=policy.includes('id="policy-purpose"') ? policy.replace(/<section id="policy-purpose"[\s\S]*?<\/section>/,policyNote) : policy.replace(/(<main[^>]*>)/,`$1\n${policyNote}`);
+policy=policy.replace(/(<meta name="description" content=")[^"]*/, '$1'+require('./product/current_content.json').ja.policyDescription);
 sync(policyFile,policy);
+// 🔗 旧SPAへの初期HTMLリンクを残さず、JSなしでも現行説明へ到達させる。
+for(const file of ['terms/index.html','guidelines/index.html','privacy/index.html','data-ai/index.html','commerce/index.html','support/index.html','support/thanks.html']) {
+ const target=path.join(root,file);
+ sync(target,fs.readFileSync(target,'utf8').replace(/href="\/\?page=adry"/g,'href="/product/"'));
+}
 let copy='# Adry 外部公開用原稿（生成物・未送信）\n\n正本: product-profile.json。公開前に現行配布版との一致を確認してください。\n';
 for(const [lang,c] of Object.entries(profile.locales)) copy+=`\n## ${lang}\n\nApp StoreマーケティングURL: ${c.url}\n\n説明文:\n${c.description}\n\n${c.definition}\nUpload → Discover → Save → Download → Work\n\n機能と使い方: ${c.url}\n\nnote・公式SNSプロフィール:\nAdry — ${profile.category}\n${c.definition}\n${c.url}\n\n`;
 for(const [lang,c] of Object.entries(profile.exif.locales)) copy+=`\n## EXIF / ${lang}\n${require('./product/current_content.json')[lang].exifIntro}\n${c.url}\n${require('./product/current_content.json')[lang].storeNote}\n`;

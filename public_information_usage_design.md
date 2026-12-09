@@ -50,3 +50,5 @@
 
 
 実装担当AI: Codex / 日付時間: 2026-12-09 JST EXIF公式説明 / 変更箇所: Product/EXIF日英韓HTML、profile・current_content・features_content、生成/検査スクリプト / 変更理由: EXIF非対応という誤認と過去の更新履歴との混同を防ぎ、許諾済み写真の既存検索へ接続する / 変更内容: 現行仕様確認日/レビュー世代、Upload・Save・Download中心の説明、4.5.0更新文で確認した廃止6項目を別セクション化。EXIFの自動取得/表示/同値検索、許可13項目、欠損/単一条件/件数上限、公開範囲と原本のプライバシーを明記。詳細正本は product/exif/exif_usage_design.md / 補足: 既存アクセス制御・検索・元PNG17枚・既存デザイン維持。静的配信とWeb通常配備が必要。Functions/Rules/バックフィル/iOS編集/常駐再起動なし。Googleの索引・要約は別確認。
+
+実装担当AI: Codex / 日付時間: 2026-12-09 JST 生成境界補正 / 変更箇所: public_information.js・法務/サポートの既存ナビ / 変更理由: JS無効時にも旧SPAへ戻さず、方針案内の将来更新を正本と同期する / 変更内容: 既知7HTMLのnavAdryを初期値からProductへ変更。data-ai用途案内とdescriptionを毎回正本から同期 / 補足: 法務本文と既存デザイン不変。再生成差分0・会社3テスト・diffチェック成功。静的サイトのみ再配備、Web再ビルド不要。
