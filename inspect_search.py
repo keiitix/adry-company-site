@@ -1,5 +1,5 @@
 # 📘 使用設計: /Users/kent/Adry_Project/adry-company-site/public_information_usage_design.md
-"""Search Console URL Inspection APIを最大4 URLだけ読み取る。登録要求・設定更新なし。"""
+"""Search Console URL Inspection APIを最大7 URLだけ読み取る。登録要求・設定更新なし。"""
 import argparse
 import json
 import os
@@ -19,7 +19,7 @@ def main():
     parser.add_argument('--dry-run', action='store_true')
     args = parser.parse_args()
     profile = json.loads((ROOT / 'product-profile.json').read_text())
-    urls = [profile['organization']['url']] + [v['url'] for v in profile['locales'].values()]
+    urls = [profile['organization']['url']] + [v['url'] for v in profile['locales'].values()] + [v['url'] for v in profile['exif']['locales'].values()]
     deployed = datetime.fromisoformat(args.deployed_at.replace('Z', '+00:00')) if args.deployed_at else None
     if deployed and deployed.tzinfo is None:
         parser.error('--deployed-atはタイムゾーン必須')

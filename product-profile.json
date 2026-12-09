@@ -17,22 +17,22 @@
     "ja": {
       "url": "https://adry.jp/product/",
       "title": "Adry | Creative Infrastructure Platform",
-      "definition": "Adryは、クリエイティブ素材の発見・保存・取得から、作品の制作と公開までを支えるプラットフォームです。",
-      "description": "Adryは写真・映像・音源・文書などの素材の発見・保存・取得と、作品の公開を支えるWeb・iOS対応のクリエイティブプラットフォームです。",
+      "definition": "Adryは、Upload（素材の提供）・Save（選択と保存）・Download（取得）を中心に、素材の発見から作品の制作・公開までを支えるプラットフォームです。",
+      "description": "写真・動画・音源・文書のUpload、Save、Downloadを中心に、EXIFによる写真の発見と作品公開を支えるWeb・iOSのクリエイティブプラットフォーム、Adry。",
       "linkLabel": "Adryの機能と使い方"
     },
     "en": {
       "url": "https://adry.jp/en/product/",
       "title": "Adry | Creative Infrastructure Platform",
-      "definition": "Adry is a platform that supports discovering, saving and obtaining creative resources, as well as creating and publishing works.",
-      "description": "Adry is a creative platform for Web and iOS to discover, save and obtain photos, videos, audio and documents, and publish creative works.",
+      "definition": "Adry is a creative platform centered on Upload, Save and Download, connecting creative resources with discovery, creation and published works.",
+      "description": "Adry is a Web and iOS creative platform centered on Upload, Save and Download, with EXIF photo discovery and publishing tools for creative works.",
       "linkLabel": "Adry features and how to use them"
     },
     "ko": {
       "url": "https://adry.jp/ko/product/",
       "title": "Adry | Creative Infrastructure Platform",
-      "definition": "Adry는 창작 소재의 발견·저장·획득부터 작품의 제작과 공개까지 지원하는 플랫폼입니다.",
-      "description": "Adry는 사진·영상·음원·문서 소재의 발견·저장·획득과 작품 공개를 지원하는 Web·iOS 크리에이티브 플랫폼입니다.",
+      "definition": "Adry는 Upload(소재 제공)·Save(선택과 저장)·Download(획득)를 중심으로 소재 발견부터 작품 제작·공개까지 지원하는 플랫폼입니다.",
+      "description": "Adry는 사진·영상·음원·문서의 Upload, Save, Download를 중심으로 EXIF 사진 탐색과 작품 공개를 지원하는 Web·iOS 크리에이티브 플랫폼입니다.",
       "linkLabel": "Adry 기능과 사용 방법"
     }
   },
@@ -53,5 +53,246 @@
       "obsoleteClaims": 0
     }
   },
-  "_design": "/Users/kent/Adry_Project/adry-company-site/public_information_usage_design.md"
+  "_design": "/Users/kent/Adry_Project/adry-company-site/public_information_usage_design.md",
+  "specification": {
+    "revision": "2026-12-09.2",
+    "verifiedAt": "2026-12-09",
+    "reviewedFeatureHash": "c10b24010cdccad2ff3201dff5437395a982194d9e7e3b15ae76a72fa051766a",
+    "coreActions": [
+      "upload",
+      "save",
+      "download"
+    ],
+    "retiredFeatures": [
+      {
+        "id": "highlight",
+        "status": "retired",
+        "removedIn": "4.5.0",
+        "labels": {
+          "ja": "Highlight（ハイライト）",
+          "en": "Highlight",
+          "ko": "Highlight(하이라이트)"
+        }
+      },
+      {
+        "id": "memo",
+        "status": "retired",
+        "removedIn": "4.5.0",
+        "labels": {
+          "ja": "memo in memo",
+          "en": "memo in memo",
+          "ko": "memo in memo"
+        }
+      },
+      {
+        "id": "stock",
+        "status": "retired",
+        "removedIn": "4.5.0",
+        "labels": {
+          "ja": "ストック",
+          "en": "Stocks",
+          "ko": "스톡"
+        }
+      },
+      {
+        "id": "comments",
+        "status": "retired",
+        "removedIn": "4.5.0",
+        "labels": {
+          "ja": "コメント機能",
+          "en": "Comments",
+          "ko": "댓글 기능"
+        }
+      },
+      {
+        "id": "likes",
+        "status": "retired",
+        "removedIn": "4.5.0",
+        "labels": {
+          "ja": "プロフィールの「いいね」タブ",
+          "en": "Profile Likes tab",
+          "ko": "프로필의 좋아요 탭"
+        }
+      },
+      {
+        "id": "board_attachment",
+        "status": "retired",
+        "removedIn": "4.5.0",
+        "labels": {
+          "ja": "作品をBoardに貼り付けて投稿する操作",
+          "en": "Attaching a Work to a Board Post",
+          "ko": "작품을 Board 게시물에 첨부하는 작업"
+        }
+      }
+    ],
+    "storeSnapshot": {
+      "country": "jp",
+      "version": "4.5.0",
+      "checkedAt": "2026-12-09",
+      "releaseDate": "2026-11-25",
+      "url": "https://apps.apple.com/jp/app/adry/id1618734040"
+    }
+  },
+  "exif": {
+    "fields": [
+      {
+        "key": "make",
+        "labels": {
+          "ja": "メーカー",
+          "en": "Manufacturer",
+          "ko": "제조사"
+        }
+      },
+      {
+        "key": "model",
+        "labels": {
+          "ja": "カメラ",
+          "en": "Camera model",
+          "ko": "카메라"
+        }
+      },
+      {
+        "key": "lensModel",
+        "labels": {
+          "ja": "レンズ",
+          "en": "Lens model",
+          "ko": "렌즈"
+        }
+      },
+      {
+        "key": "focalLength",
+        "labels": {
+          "ja": "焦点距離",
+          "en": "Focal length",
+          "ko": "초점 거리"
+        }
+      },
+      {
+        "key": "fNumber",
+        "labels": {
+          "ja": "F値",
+          "en": "Aperture",
+          "ko": "조리개"
+        }
+      },
+      {
+        "key": "exposureTime",
+        "labels": {
+          "ja": "シャッター速度",
+          "en": "Exposure time",
+          "ko": "셔터 속도"
+        }
+      },
+      {
+        "key": "iso",
+        "labels": {
+          "ja": "ISO感度",
+          "en": "ISO",
+          "ko": "ISO 감도"
+        }
+      },
+      {
+        "key": "exposureBias",
+        "labels": {
+          "ja": "露出補正",
+          "en": "Exposure compensation",
+          "ko": "노출 보정"
+        }
+      },
+      {
+        "key": "whiteBalance",
+        "labels": {
+          "ja": "ホワイトバランス",
+          "en": "White balance",
+          "ko": "화이트 밸런스"
+        }
+      },
+      {
+        "key": "flash",
+        "labels": {
+          "ja": "フラッシュ",
+          "en": "Flash",
+          "ko": "플래시"
+        }
+      },
+      {
+        "key": "resolution",
+        "labels": {
+          "ja": "解像度",
+          "en": "Resolution",
+          "ko": "해상도"
+        }
+      },
+      {
+        "key": "format",
+        "labels": {
+          "ja": "画像形式",
+          "en": "Image format",
+          "ko": "이미지 형식"
+        }
+      },
+      {
+        "key": "colorSpace",
+        "labels": {
+          "ja": "色空間",
+          "en": "Color space",
+          "ko": "색 공간"
+        }
+      }
+    ],
+    "excludedFields": [
+      "GPS",
+      "captureDate",
+      "serialNumber",
+      "ownerName",
+      "userComment",
+      "MakerNote",
+      "deviceIdentifier"
+    ],
+    "demoPhotos": [
+      {
+        "id": "fp_b513cb75407741ac9f2810f14f957514",
+        "url": "https://adry-jp.com/file-posts/fp_b513cb75407741ac9f2810f14f957514",
+        "consent": "user_designated_public_photo",
+        "approvedAt": "2026-12-09",
+        "metadata": {
+          "make": "Canon",
+          "model": "Canon EOS R50",
+          "lensModel": "RF-S18-45mm F4.5-6.3 IS STM",
+          "focalLength": 18,
+          "fNumber": 5,
+          "exposureTime": 0.008,
+          "iso": 1600,
+          "exposureBias": 0,
+          "whiteBalance": "auto",
+          "flash": "off",
+          "colorSpace": "sRGB",
+          "width": 2400,
+          "height": 1600,
+          "format": "JPEG"
+        },
+        "screenshot": "13-exif-canon-r50.jpg"
+      }
+    ],
+    "locales": {
+      "ja": {
+        "url": "https://adry.jp/product/exif/",
+        "title": "EXIFの自動取得・表示・写真検索 | Adry",
+        "description": "AdryでEXIFを自動取得し、カメラ・レンズ・撮影条件を表示。同じ値の公開写真を探す方法と、Canon EOS R50の許諾済み写真で体験できる公式ガイド。",
+        "linkLabel": "EXIFの自動取得・写真検索について"
+      },
+      "en": {
+        "url": "https://adry.jp/en/product/exif/",
+        "title": "Automatic EXIF and photo search by camera and lens | Adry",
+        "description": "Learn how Adry extracts and displays EXIF and finds public photos by camera, lens and settings. Try it with an authorized Canon EOS R50 photo.",
+        "linkLabel": "About automatic EXIF and photo search"
+      },
+      "ko": {
+        "url": "https://adry.jp/ko/product/exif/",
+        "title": "EXIF 자동 추출·표시와 카메라·렌즈 사진 검색 | Adry",
+        "description": "Adry의 EXIF 자동 추출·표시와 카메라·렌즈·촬영 조건으로 공개 사진을 찾는 방법. 사용 허락을 받은 Canon EOS R50 사진으로 체험하는 공식 가이드.",
+        "linkLabel": "EXIF 자동 추출·사진 검색 안내"
+      }
+    }
+  }
 }

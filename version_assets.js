@@ -6,6 +6,7 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const root = __dirname;
 const files = ['index.html', 'product/index.html', 'en/product/index.html', 'ko/product/index.html', 'terms/index.html', 'guidelines/index.html', 'privacy/index.html', 'data-ai/index.html', 'commerce/index.html', 'support/index.html', 'support/thanks.html'];
+files.push('product/exif/index.html', 'en/product/exif/index.html', 'ko/product/exif/index.html');
 const assets = ['assets/css/style.css', 'assets/js/i18n.js'];
 const versions = assets.map(asset => crypto.createHash('sha256').update(fs.readFileSync(path.join(root, asset))).digest('hex').slice(0, 16));
 let changed = 0;

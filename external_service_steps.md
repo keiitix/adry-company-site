@@ -68,3 +68,17 @@ App Store Connect → Apps → Adry → 編集できるiOSバージョンを開�
 完了条件: 送信受付を確認し、検索語・日付・旧回答・引用元・送信状況を記録する。送信だけで回答訂正完了とは扱わない。
 
 `product-profile.json`の6検索を各3回、新しいセッションで測る。回答が生成されない場合も未観測を勝手に成功へ置き換えず記録する。観測JSON形式/集計コマンドはpublic_information_usage_design.md参照。ブランド回答KPIと、追加の顧客獲得KPI（../adry-web-app/docs/search_acquisition_plan.md）は分けて評価する。
+
+## 2026-12-09 EXIF・情報の新旧の追加操作
+
+実装担当AI: Codex / 日付時間: 2026-12-09 JST / 変更箇所: 本節 / 変更理由: EXIF説明と過去履歴の混同防止を外部管理にも反映 / 変更内容: 以下 / 補足: 外部サービスの編集は本人が担当。サイト実装と検索/AIの採用結果は別。
+
+| 対象URL | 操作と入力内容 | 完了条件 |
+|---|---|---|
+| https://search.google.com/search-console/ | adry.jpプロパティで https://adry.jp/product/exif/ 、https://adry.jp/en/product/exif/ 、https://adry.jp/ko/product/exif/ をURL検査→公開URLテスト→登録リクエスト。Product3言語も再確認。Sitemapは既存 https://adry.jp/sitemap.xml を確認 | 200、各言語自身のcanonical、初期HTMLにEXIF対応/許諾写真/機材検索リンク、index/snippet可、Google最終クロールが今回配備以降。API実検査は7URLまで |
+| https://appstoreconnect.apple.com/ | アプリAdry（1618734040）→各言語の説明・マーケティングURL。external_public_copy.mdの言語別Product原稿とEXIF節を使用。配布版に未搭載の機能を搭載済みと記載しない。過去更新履歴を現行機能一覧へ転記しない | 公開説明と配布版が一致しProduct/EXIFへ到達。履歴のHighlight等を現在機能と紹介しない |
+| https://note.com/ | 本人プロフィール/現行紹介にProductとEXIF URL。過去記事冒頭には「この記事は執筆当時の記録。現行仕様は公式Productへ」の生成原稿 | 未ログインで区別とリンクを確認。記事の日付と当時の本文を保持 |
+| 本人の公式SNS管理画面 | 各プロフィールに言語別の新定義＋Product URL、EXIF紹介には該当言語の公式EXIF URL。具体的プロフィールURLは未指定のため推定しない | 未ログインで反映と公式リンクを確認 |
+| https://dash.cloudflare.com/ → adry.jp → Rules → Redirect Rules | 旧URLのHTTP301が必要な場合、hostname=adry.jp、path=/、queryのpage=adryに限定。lang=enなら https://adry.jp/en/product/ 、lang=koなら https://adry.jp/ko/product/ 、その他 https://adry.jp/product/ に301。言語条件を優先。クエリを引き継がない。実在の旧/adry と/adry/も同じ移動先。Product/法務/data-aiは対象外 | curl -I 'https://adry.jp/?page=adry&lang=en' で301/Location=en Product、日韓/旧pathも一致。root・Product・data-aiが200。現在のコード側location.replaceは301ではなく、管理画面設定は未実施 |
+
+公開写真の体験URL: https://adry-jp.com/file-posts/fp_b513cb75407741ac9f2810f14f957514 。カメラ値検索: https://adry-jp.com/file-posts/exif?field=model&value=Canon+EOS+R50 。任意条件の検索結果はnoindex,followを維持し、内容のある公式EXIFガイドを検索の入口とする。Googleへの訂正フィードバックには実際に誤回答が出たセッションから「EXIFの自動取得・表示・値検索に対応、公式説明 https://adry.jp/product/exif/」を記載する。回答が変わったことは再計測で判断する。

@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://adry.jp/data-ai/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://adry.jp/terms/</loc>
@@ -53,4 +53,9 @@
     <loc>https://adry.jp/commerce/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
+  <!-- exif:start -->
+  <url><loc>https://adry.jp/product/exif/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="ja" href="https://adry.jp/product/exif/" /><xhtml:link rel="alternate" hreflang="en" href="https://adry.jp/en/product/exif/" /><xhtml:link rel="alternate" hreflang="ko" href="https://adry.jp/ko/product/exif/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://adry.jp/product/exif/" /></url>
+  <url><loc>https://adry.jp/en/product/exif/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="ja" href="https://adry.jp/product/exif/" /><xhtml:link rel="alternate" hreflang="en" href="https://adry.jp/en/product/exif/" /><xhtml:link rel="alternate" hreflang="ko" href="https://adry.jp/ko/product/exif/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://adry.jp/product/exif/" /></url>
+  <url><loc>https://adry.jp/ko/product/exif/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="ja" href="https://adry.jp/product/exif/" /><xhtml:link rel="alternate" hreflang="en" href="https://adry.jp/en/product/exif/" /><xhtml:link rel="alternate" hreflang="ko" href="https://adry.jp/ko/product/exif/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://adry.jp/product/exif/" /></url>
+  <!-- exif:end -->
 </urlset>

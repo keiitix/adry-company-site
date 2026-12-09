@@ -15,6 +15,9 @@ test('CI別パスで成功、原稿・canonical・hreflang・robotsの破損を�
    ['en/product/index.html','hreflang="ja"','hreflang="invalid"'],
    ['ko/product/index.html','rel="canonical"','rel="invalid"'],
    ['robots.txt','Allow: /','Disallow: /'],
+   ['en/product/exif/index.html','rel="canonical"','rel="invalid"'],
+   ['product/features_content.json','EXIF','STALE'],
+   ['product-profile.json','user_designated_public_photo','missing_consent'],
   ]) {
    const f=path.join(root,file),before=fs.readFileSync(f,'utf8');
    fs.writeFileSync(f,before.replace(from,to));assert.notEqual(check(),0,file);fs.writeFileSync(f,before);

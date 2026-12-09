@@ -11,6 +11,7 @@ const siteRoot = __dirname;
 // 📘 公開情報の正本: /Users/kent/Adry_Project/adry-company-site/public_information_usage_design.md
 const profile = require('./product-profile.json');
 const featureContent = require('./product/features_content.json');
+const currentContent = require('./product/current_content.json');
 
 const LOCALES = {
   ja: {
@@ -933,6 +934,7 @@ function renderFeatures(d) {
   const cards = f.items.map(i => `<section class="product-feature" id="feature-${i.id}" aria-labelledby="feature-title-${i.id}">
     <h3 id="feature-title-${i.id}" class="product-step-title">${escapeHtml(i.title)}</h3>
     <p class="product-caption">${escapeHtml(i.description)}</p>
+    ${i.id === 'exif' ? `<a class="product-access-link" href="${profile.exif.locales[d.lang].url}">${escapeHtml(profile.exif.locales[d.lang].linkLabel)}</a>` : ''}
     ${i.image ? `<figure><a class="product-feature-image" href="${d.assetPrefix}/product/${i.image}" target="_blank" rel="noopener noreferrer"><img src="${d.assetPrefix}/product/${i.image}" alt="${escapeHtml(i.alt)}" width="${featureImageSize(d,i.image)[0]}" height="${featureImageSize(d,i.image)[1]}" loading="lazy" decoding="async"></a><figcaption class="product-caption">${escapeHtml(i.alt)} <a href="${d.assetPrefix}/product/${i.image}" target="_blank" rel="noopener noreferrer">${escapeHtml(f.enlargeLabel)} ↗</a></figcaption></figure>` : ''}
   </section>`).join('\n');
   return `<section class="product-features" id="features" aria-labelledby="heading-features">
@@ -1039,6 +1041,8 @@ function buildJsonLd(d) {
         name: d.pageTitle,
         description: d.metaDescription,
         inLanguage: d.lang,
+        dateModified: profile.updatedAt,
+        version: profile.specification.revision,
         isPartOf: { '@id': 'https://adry.jp/#website' },
         about: { '@id': 'https://adry.jp/product/#adry' },
         breadcrumb: { '@id': `${d.canonical}#breadcrumb` },
@@ -1078,6 +1082,7 @@ ${langs.map((l) => `          <a class="lang-btn${l.code === activeLang ? ' is-a
 }
 
 function renderPage(d) {
+  const c = currentContent[d.lang];
   const indexItemsHtml = d.flows.map((f) => `          <li class="product-index-item">
             <a class="product-index-link" href="#${f.id}">
               <span class="product-index-num">${f.num}</span>
@@ -1175,7 +1180,7 @@ ${buildJsonLd(d)}
       </a>
       <nav class="site-nav" aria-label="Primary">
         <a class="nav-link" href="/" data-i18n="navHome">${escapeHtml(d.nav.home)}</a>
-        <a class="nav-link" href="/?page=adry" data-i18n="navAdry">${escapeHtml(d.nav.adry)}</a>
+        <a class="nav-link" href="${d.canonical}" data-i18n="navAdry">${escapeHtml(d.nav.adry)}</a>
         <a class="nav-link" href="${d.lang === 'ja' ? '/product/' : `/${d.lang}/product/`}" aria-current="page" data-i18n="navProduct">${escapeHtml(d.nav.product)}</a>
         <a class="nav-link" href="/terms/" data-i18n="navTerms">${escapeHtml(d.nav.terms)}</a>
         <a class="nav-link" href="/guidelines/" data-i18n="navGuidelines">${escapeHtml(d.nav.guidelines)}</a>
@@ -1206,6 +1211,12 @@ ${buildJsonLd(d)}
         </div>
       </header>
 
+      <section class="product-specs" id="current-specification">
+        <h2 class="product-flow-title">${escapeHtml(c.specHeading)}</h2>
+        <p>${escapeHtml(c.verified)}: <time datetime="${profile.specification.verifiedAt}">${profile.specification.verifiedAt}</time> · ${profile.specification.revision}</p>
+        <p>${escapeHtml(c.specText)}</p>
+        <a class="product-access-link" href="${profile.exif.locales[d.lang].url}">${escapeHtml(profile.exif.locales[d.lang].linkLabel)}</a>
+      </section>
       <nav class="product-index-nav" aria-label="${escapeHtml(d.indexLabel)}">
         <ol class="product-index-list">
 ${indexItemsHtml}
@@ -1216,6 +1227,13 @@ ${renderFeatures(d)}
 
 ${flowsHtml}
 
+      <section class="product-specs" id="feature-history">
+        <h2 class="product-flow-title">${escapeHtml(c.historyHeading)}</h2>
+        <p>${escapeHtml(c.historyIntro)}</p>
+        <ul>${profile.specification.retiredFeatures.map(f => `<li>${escapeHtml(f.labels[d.lang])} — ${escapeHtml(c.retired)}</li>`).join('')}</ul>
+        <p>${escapeHtml(c.storeNote)}</p>
+        <p>${escapeHtml(c.storeChecked)}: <a href="${profile.appStoreUrl}">${profile.specification.storeSnapshot.version}</a> (${profile.specification.storeSnapshot.checkedAt})</p>
+      </section>
       <section class="product-specs" id="specifications" aria-labelledby="heading-specifications">
         <div class="product-specs-head">
           <h2 class="product-specs-title" id="heading-specifications">${escapeHtml(d.specs.heading)}</h2>
@@ -1269,6 +1287,8 @@ for (const key of Object.keys(LOCALES)) {
   fs.writeFileSync(fullPath, output, 'utf8');
   console.log(`✅ Generated ${fullPath} (${fs.statSync(fullPath).size} bytes)`);
 }
+
+require('node:child_process').execFileSync(process.execPath, [path.join(siteRoot, 'generate_exif_pages.js'), ...(process.argv.includes('--check') ? ['--check'] : [])], { stdio: 'inherit' });
 
 // 🔗 生成後もCDNの旧CSS/JSを参照しない。既知11HTMLの参照URLだけを同期。
 require('node:child_process').execFileSync(process.execPath, [path.join(siteRoot, 'version_assets.js'), ...(process.argv.includes('--check') ? [] : ['--write'])], { stdio: 'inherit' });

@@ -47,3 +47,6 @@
 
 ## 2026-12-09 本番配備と第2段階の確認
 実装担当AI: Codex / 日付時間: 2026-12-09 JST / 変更箇所: 公開・CI・運用記録 / 変更理由: 本人の本番配備と第2段階実装指示 / 変更内容: 会社bf57d0bをmainへpush、Pages配備と公開情報CI成功、6GET audit pass:true。Webは第1段階と第2段階をorigin/mainへ反映。3f419d8補正後に公開Catalog/Workの通常HTML本文とJSON-LD/index/自己canonical、本番Sitemap8公開Work、非公開対象と不正GPS検索のnoindexを確認 / 補足: 使用設計正本は隔離worktree /Users/kent/Adry_Project/.codex-worktrees/search-acquisition-stage2/docs/search_acquisition_plan.md。Web元mainの未コミット5ファイルは保持。SCは対象プロパティ未表示とアカウント切替400、App Store Connectは管理画面エラー。SC再クロール/ストア/note/SNS更新/Google回答改善/GA本番着信は未実施・未検証。管理画面の手順と原稿はexternal_service_steps.md/external_public_copy.mdを継続利用する。公開済み部分を再公開する必要はない。今回追加workflowだけActions参照を公式v4の完全SHAへ固定（本体HTML不変）。
+
+
+実装担当AI: Codex / 日付時間: 2026-12-09 JST EXIF公式説明 / 変更箇所: Product/EXIF日英韓HTML、profile・current_content・features_content、生成/検査スクリプト / 変更理由: EXIF非対応という誤認と過去の更新履歴との混同を防ぎ、許諾済み写真の既存検索へ接続する / 変更内容: 現行仕様確認日/レビュー世代、Upload・Save・Download中心の説明、4.5.0更新文で確認した廃止6項目を別セクション化。EXIFの自動取得/表示/同値検索、許可13項目、欠損/単一条件/件数上限、公開範囲と原本のプライバシーを明記。詳細正本は product/exif/exif_usage_design.md / 補足: 既存アクセス制御・検索・元PNG17枚・既存デザイン維持。静的配信とWeb通常配備が必要。Functions/Rules/バックフィル/iOS編集/常駐再起動なし。Googleの索引・要約は別確認。

@@ -22,15 +22,17 @@ function googlebotAllowed(text) {
  return !matching.length||matching[0].key==='allow';
 }
 (async()=>{
- const paths=['/','/product/','/en/product/','/ko/product/','/robots.txt','/sitemap.xml'];
+ const paths=['/','/product/','/en/product/','/ko/product/',...Object.values(profile.exif.locales).map(c=>new URL(c.url).pathname),'/robots.txt','/sitemap.xml'];
  const results=[];
  for(const pathname of paths) {
   try {
    const response=await fetch(new URL(pathname,origin),{signal:AbortSignal.timeout(20000),headers:{'User-Agent':'Adry-Public-Information-Audit/1.0'}});
    const body=await response.text();
    const c=Object.values(profile.locales).find(x=>new URL(x.url).pathname===pathname);
+   const guide=Object.values(profile.exif.locales).find(x=>new URL(x.url).pathname===pathname);
    const checks={http200:response.status===200,noHeaderExclusion:!/(?:noindex|nosnippet|none)/i.test(response.headers.get('x-robots-tag')||'')};
    if(c) Object.assign(checks,{canonical:body.includes(`rel="canonical" href="${c.url}"`),description:body.includes(c.description),definition:body.includes(c.definition),snippet:body.includes(profile.robots)});
+   else if(guide) Object.assign(checks,{canonical:body.includes(`rel="canonical" href="${guide.url}"`),description:body.includes(guide.description),demo:body.includes(profile.exif.demoPhotos[0].url),snippet:body.includes(profile.robots)});
    else if(pathname==='/') checks.definition=body.includes(profile.locales.ja.definition);
    else if(pathname==='/robots.txt') {checks.allow=googlebotAllowed(body);checks.sitemap=body.includes('https://adry.jp/sitemap.xml');}
    else checks.lastmod=body.includes(`<lastmod>${profile.updatedAt}</lastmod>`);

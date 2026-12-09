@@ -1495,3 +1495,9 @@ textarea:focus {
 }
 
 .product-feature figcaption a { text-decoration: underline; text-underline-offset: 4px; }
+
+/* 📘 EXIF使用設計: /Users/kent/Adry_Project/adry-company-site/product/exif/exif_usage_design.md */
+.exif-guide section { margin-block: 3rem; }
+.exif-guide img { display: block; max-width: 100%; height: auto; }
+.exif-guide li { margin-block: .6rem; overflow-wrap: anywhere; }
+.exif-guide h1, .exif-guide a { overflow-wrap: anywhere; }

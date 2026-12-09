@@ -22,7 +22,7 @@
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=51012bf07d880eeb">
+  <link rel="stylesheet" href="assets/css/style.css?v=4f569700dde2d1df">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -92,7 +92,7 @@
         "@id": "https://adry.jp/#organization"
       },
       "alternateName": "オードリー",
-      "description": "Adryは写真・映像・音源・文書などの素材の発見・保存・取得と、作品の公開を支えるWeb・iOS対応のクリエイティブプラットフォームです。",
+      "description": "写真・動画・音源・文書のUpload、Save、Downloadを中心に、EXIFによる写真の発見と作品公開を支えるWeb・iOSのクリエイティブプラットフォーム、Adry。",
       "sameAs": [
         "https://apps.apple.com/jp/app/adry/id1618734040"
       ]
@@ -172,7 +172,7 @@
     <section class="section" aria-labelledby="adry-product">
       <div class="container">
         <h2 class="section-title" id="adry-product">Adry — Creative Infrastructure Platform</h2>
-        <p data-i18n="productDefinition">Adryは、クリエイティブ素材の発見・保存・取得から、作品の制作と公開までを支えるプラットフォームです。</p>
+        <p data-i18n="productDefinition">Adryは、Upload（素材の提供）・Save（選択と保存）・Download（取得）を中心に、素材の発見から作品の制作・公開までを支えるプラットフォームです。</p>
         <a class="product-access-link" href="https://adry.jp/product/" data-i18n="productOfficialLink">Adryの機能と使い方</a>
       </div>
     </section>
@@ -223,7 +223,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/i18n.js?v=684ef5a25dcb6ca6"></script>
+  <script src="assets/js/i18n.js?v=219bfb43dad3e451"></script>
   <script>
     // 🚀 ページ定義
     const pages = {
@@ -286,7 +286,16 @@
             </div>
           </div>
         </section>
-      `,
+<!-- public-profile:start -->
+    <section class="section" aria-labelledby="adry-product">
+      <div class="container">
+        <h2 class="section-title" id="adry-product">Adry — Creative Infrastructure Platform</h2>
+        <p data-i18n="productDefinition">Adryは、Upload（素材の提供）・Save（選択と保存）・Download（取得）を中心に、素材の発見から作品の制作・公開までを支えるプラットフォームです。</p>
+        <a class="product-access-link" href="https://adry.jp/product/" data-i18n="productOfficialLink">Adryの機能と使い方</a>
+      </div>
+    </section>
+    <!-- public-profile:end -->
+`,
       adry: `
         <section class="adry-page">
           <a class="adry-home-button" href="/" onclick="navigateTo('home'); return false;" aria-label="ホームへ戻る">
@@ -420,6 +429,12 @@
     }
 
     function navigateTo(key, options = { updateUrl: true }) {
+      // 🧭 旧Product導線を現行ページへ集約。HTTP 301ではない。法務/方針ページは移動しない。
+      if (key === 'adry') {
+        const lang = new URLSearchParams(location.search).get('lang') || window.adryI18n?.getLanguage() || 'ja';
+        location.replace(({ja:'/product/',en:'/en/product/',ko:'/ko/product/'})[lang] || '/product/');
+        return;
+      }
       stopHeroSlider();
       stopAdryPage();
       const content = document.getElementById('content');

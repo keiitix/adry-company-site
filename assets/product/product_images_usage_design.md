@@ -12,3 +12,6 @@
 - 12-public-catalog.jpg: /catalog の公開作品一覧。公開作品の実データ。
 
 元PNG17枚は変更・再撮影なし。新JPGは実ブラウザの表示領域を撮影し、描き直し・架空UI・写真加工なし。動画の新画像は本人の指示により追加しない。UIの言語は実画面の日本語を保持し、3言語の本文とaltで説明する。画像の追加・差し替えは原稿JSONと生成スクリプトの寸法も同期すること。
+
+
+実装担当AI: Codex / 日付時間: 2026-12-09 JST / 変更箇所: 13-exif-canon-r50.jpg / 変更理由: 本人指定の公開写真のEXIF体験を示す / 変更内容: 許諾ID fp_b513cb75407741ac9f2810f14f957514 の公開詳細でExifを展開したChrome実画面。1024×1289、GPS表示なし。原本をダウンロードしない / 補足: 元PNG17枚不変。公開許諾・撤去・使用範囲の正本は /Users/kent/Adry_Project/adry-company-site/product/exif/exif_usage_design.md。

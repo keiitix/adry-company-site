@@ -16,8 +16,8 @@
       },
       {
         "id": "exif",
-        "title": "EXIF取得・横断探索",
-        "description": "写真のExifからカメラ・レンズ・F値・ISOなどを表示。下線付きの値から同じ機材や条件の写真を横断して探せます。",
+        "title": "EXIFの自動取得・表示・写真検索",
+        "description": "EXIFを含む対応画像の公開処理で、取得できたカメラ・レンズ・撮影条件を自動抽出。写真詳細のExifで表示し、下線付きの値から同じ機材や条件の公開写真を探せます。GPSなどの機微情報は表示・検索対象にしません。",
         "image": "02-discover-exif.png",
         "alt": "写真詳細でカメラやレンズのExif情報を表示した画面"
       },
@@ -111,8 +111,8 @@
       },
       {
         "id": "exif",
-        "title": "EXIF extraction and discovery",
-        "description": "View camera, lens, aperture, ISO, and other photographic Exif values. Follow an underlined value to discover photographs made with the same equipment or settings.",
+        "title": "Automatic EXIF extraction, display and photo search",
+        "description": "When a supported image contains EXIF, Adry automatically extracts available camera, lens and shooting settings during publication. Open Exif in photo details and follow an underlined value to find public photos with the same equipment or settings. Sensitive fields such as GPS are excluded.",
         "image": "02-discover-exif.png",
         "alt": "Photograph details showing camera and lens Exif values"
       },
@@ -206,8 +206,8 @@
       },
       {
         "id": "exif",
-        "title": "EXIF 추출과 교차 탐색",
-        "description": "카메라·렌즈·조리개·ISO 등의 Exif 값을 확인합니다. 밑줄이 있는 값을 선택해 같은 장비나 조건으로 촬영된 사진을 탐색할 수 있습니다.",
+        "title": "EXIF 자동 추출·표시·사진 검색",
+        "description": "EXIF가 있는 지원 이미지의 공개 처리에서 카메라·렌즈·촬영 설정을 자동 추출합니다. 사진 상세의 Exif에서 확인하고 밑줄 값을 선택해 같은 장비·조건의 공개 사진을 찾습니다. GPS 등 민감 정보는 표시·검색에서 제외합니다.",
         "image": "02-discover-exif.png",
         "alt": "사진 상세에서 카메라와 렌즈의 Exif 정보를 펼친 화면"
       },
