@@ -33,3 +33,7 @@
 
 ## 2026-12-09 最終ローカル検証
 実装担当AI: Codex / 日付時間: 2026-12-09 JST / 変更箇所: 本機能の生成物/相互リンク/限定テスト / 変更理由: 誤認修正と公開境界を実導線で確認 / 変更内容: 会社静的生成の再実行差分0、company3テスト（canonical/hreflang/EXIF/同意/世代破損を拒否）、audit_publicの9URL pass、URLInspection dry-run7URL Write0。Web本番build・型検査・限定11単体テスト・変更TSX/check.mjs ESLint成功。実Chromeで公式ガイド3言語×390px明暗、画像読込/検索リンク/横はみ出しなし、JS無効でもガイドと12現行機能/6廃止項目取得、旧SPA→韓国語Product・data-ai本文保持を確認。Web本番Server4189で許諾写真のExif/ガイドリンクを3言語明暗で確認し、Canon EOS R50値リンク→既存検索12件・許諾写真あり・noindex維持を確認 / 補足: /tmp/adry-exif-{company-test,web-build,typecheck,lint-final,ui,web-ui}.log、/tmp/adry-exif-static-audit.json。CJS既存testファイルへのESLintは既存requireルール13件の違反（今回追加した境界テストは既存loader使用、require追加なし）、新規TSX/check.mjsに違反なし。本番DB書込/Auth登録/Save/Download実行なし。取得は既存の限定public GETのみ、候補最大60とバッチ公開判定。Google索引/AI回答・外部管理更新は未検証。
+
+
+## 2026-12-09 15:35 JST 本番確認
+実装担当AI: Codex / 日付時間: 2026-12-09 15:35 JST / 変更箇所: 配備記録 / 変更理由: ローカル実装と実配信を区別 / 変更内容: 会社の実装01dff8f/補正6f462e0、Web実装007365fをorigin/mainへ反映。会社Pages/整合CI成功、本番9URL監査pass、版付きCSS 4f569700dde2d1df・JS 219bfb43dad3e451がローカルとバイト一致。data-aiは200/selfcanonical/用途案内/旧ナビ消去を確認。Web公開写真の通常HTMLで日英韓の公式EXIFリンク、英韓200、Canon EOS R50検索200・本人指定写真あり・公式説明リンク・noindexを確認。公開整合CIとGitleaks成功。Semgrepは既存35指摘でfailureだが前回pinned結果の指摘本文と完全一致し今回の追加なし / 補足: /tmp/adry-exif-production-{audit.json,web.json,photo.html}。今回起動した検証Server4189は停止済み、従来3000/4173と常駐Pythonは変更なし。再起動・Functions/Rules/バックフィル不要。Googleの索引/AI要約、GA実着信、外部サービス管理、Cloudflare HTTP301は未実施/未検証。本人操作は会社external_service_steps.md。以降の記録だけのコミットは配信コードを変えずWeb [skip-cd]で再ビルドを省略する。
