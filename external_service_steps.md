@@ -2,9 +2,14 @@
 
 実装担当AI: Codex / 日付時間: 2026-12-09 JST / 変更箇所: 本書 / 変更理由: 管理画面操作は本人が別途実施するとの指示 / 変更内容: 対象・操作・原稿・完了条件を以下に固定 / 補足: 実行順はサイト/Web配備→配信検査→外部原稿→Googleクロール確認。Googleの回答内容・順位を保証するものではない。
 
+## 現在の進捗（2026-12-09 第2段階後）
+
+会社サイトとWebの本番配備は完了。公開Catalog/Workの通常HTML本文・JSON-LD・index/自己canonical、限定Sitemap8Work、非公開対象/不正GPS条件のnoindexを確認済み。以下の「1」は今後のリリース手順として残す。
+Search Consoleの対象プロパティ/既存アカウント切替とApp Store Connectの画面に問題があり、再クロール申請/ストア編集は実行していない。note/SNSも本人担当で未実施。Google回答とGA実着信は未検証。管理画面で行う作業は「2」以降を進める。
+
 ## 1. 公式サイト・Webアプリを公開する
 
-対象: https://github.com/keiitix/adry-company-site と https://github.com/keiitix/adry-web-app 。今回はローカルコミットまで。会社サイトは従来の公開手順、Webは従来のAmplify配備を使う。無関係な作業ツリー差分は混ぜない。
+対象: https://github.com/keiitix/adry-company-site と https://github.com/keiitix/adry-web-app 。第2段階で通常配備済み。会社サイトは従来の公開手順、Webは従来のAmplify配備を使う。無関係な作業ツリー差分は混ぜない。
 
 会社サイトの反映対象はトップ、Product日英韓、sitemap、JSと既知HTMLのキャッシュv。WebはFooterと公開ファイルPostの検索メタデータ/EXIF検索結果のnoindex。通常のリリース手順で公開した日時（JSTとタイムゾーン付きISO8601）を記録する。
 

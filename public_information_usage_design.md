@@ -44,3 +44,6 @@
 - 本番の配備前ベースライン: トップ/Product3言語/robots/sitemapはすべてHTTP200。canonicalは各言語自己URL。Googlebot向けrobots許可を確認（Cloudflareの学習bot拒否とは別）。今回の新定義/メタデータ/lastmodは当然未反映なので全体auditは不合格。公開後の再auditを省略しない。レスポンス保存 /tmp/adry-public-production-baseline.json。
 - 未検証: Search Console内部の索引/最終クロール/生成AI掲載設定/レンダリング、App Store等の管理画面更新、Google AI回答KPI、実機Safari、本番新HTML/CSS/JS一致、追加戦略の許諾/SSR拡張/Sitemap拡張/帰属/匿名集計。外部サービス操作は本人担当、手順はexternal_service_steps.md。追加戦略はWeb docs/search_acquisition_plan.md。
 - 通常会社サイト/Web配備と再読込が必要。ローカルコミットのみ、push/配備/外部投稿なし。Read/Write/Listenerの追加0（既存ページが本来行う読取と通常buildの既存処理は別）。Rules/Functions/バックフィル/Xcode/常駐Python再起動不要。既存4173/Pythonプロセスは変更せず、一時Webプレビューだけ検証後停止する。
+
+## 2026-12-09 本番配備と第2段階の確認
+実装担当AI: Codex / 日付時間: 2026-12-09 JST / 変更箇所: 公開・CI・運用記録 / 変更理由: 本人の本番配備と第2段階実装指示 / 変更内容: 会社bf57d0bをmainへpush、Pages配備と公開情報CI成功、6GET audit pass:true。Webは第1段階と第2段階をorigin/mainへ反映。3f419d8補正後に公開Catalog/Workの通常HTML本文とJSON-LD/index/自己canonical、本番Sitemap8公開Work、非公開対象と不正GPS検索のnoindexを確認 / 補足: 使用設計正本は隔離worktree /Users/kent/Adry_Project/.codex-worktrees/search-acquisition-stage2/docs/search_acquisition_plan.md。Web元mainの未コミット5ファイルは保持。SCは対象プロパティ未表示とアカウント切替400、App Store Connectは管理画面エラー。SC再クロール/ストア/note/SNS更新/Google回答改善/GA本番着信は未実施・未検証。管理画面の手順と原稿はexternal_service_steps.md/external_public_copy.mdを継続利用する。公開済み部分を再公開する必要はない。今回追加workflowだけActions参照を公式v4の完全SHAへ固定（本体HTML不変）。
