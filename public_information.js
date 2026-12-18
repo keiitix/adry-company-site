@@ -21,6 +21,16 @@ for(const d of profile.exif.demoPhotos) {
  assert.equal(d.url, profile.webUrl+'file-posts/'+d.id);
  assert.ok(Object.keys(d.metadata).every(k=>[...profile.exif.fields.map(f=>f.key),'width','height'].includes(k)));
 }
+// 📷 本人提供のスクリーンショットは元画像のバイトと寸法を保持し、欠落・取り違えをCIで拒否する。
+const shots = require('./product/screenshots.json').images;
+for (const [file, shot] of Object.entries(shots)) {
+ const data = fs.readFileSync(path.join(root,'assets/product',file));
+ assert.equal(data.subarray(1,4).toString(),'PNG');
+ assert.equal(data.readUInt32BE(16),shot.width);
+ assert.equal(data.readUInt32BE(20),shot.height);
+ assert.equal(require('node:crypto').createHash('sha256').update(data).digest('hex'),shot.sha256);
+ assert.equal(shot.permission,'user_provided_for_product_page');
+}
 assert.match(profile.updatedAt, /^\d{4}-\d{2}-\d{2}$/);
 assert.ok(Date.parse(profile.updatedAt) <= Date.now(), '❌ 未来の更新日');
 assert.deepEqual(Object.keys(profile.locales), ['ja','en','ko']);

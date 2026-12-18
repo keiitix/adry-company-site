@@ -18,6 +18,8 @@ test('CI別パスで成功、原稿・canonical・hreflang・robotsの破損を�
    ['en/product/exif/index.html','rel="canonical"','rel="invalid"'],
    ['product/features_content.json','EXIF','STALE'],
    ['product-profile.json','user_designated_public_photo','missing_consent'],
+   ['product/screenshots.json','user_provided_for_product_page','missing_consent'],
+   ['product/screenshots.json','1284','1285'],
   ]) {
    const f=path.join(root,file),before=fs.readFileSync(f,'utf8');
    fs.writeFileSync(f,before.replace(from,to));assert.notEqual(check(),0,file);fs.writeFileSync(f,before);

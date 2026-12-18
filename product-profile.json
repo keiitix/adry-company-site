@@ -55,9 +55,9 @@
   },
   "_design": "/Users/kent/Adry_Project/adry-company-site/public_information_usage_design.md",
   "specification": {
-    "revision": "2026-12-18.1",
+    "revision": "2026-12-18.2",
     "verifiedAt": "2026-12-18",
-    "reviewedFeatureHash": "24803917fde6fd638c595cbc344716fab91f250653105d9c5750355275eedece",
+    "reviewedFeatureHash": "e07a35d8a2522b06bef3dfe7113c081c189931a09b3dec56368546b4e99508ba",
     "coreActions": [
       "discover",
       "save",

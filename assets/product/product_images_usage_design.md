@@ -15,3 +15,6 @@
 
 
 実装担当AI: Codex / 日付時間: 2026-12-09 JST / 変更箇所: 13-exif-canon-r50.jpg / 変更理由: 本人指定の公開写真のEXIF体験を示す / 変更内容: 許諾ID fp_b513cb75407741ac9f2810f14f957514 の公開詳細でExifを展開したChrome実画面。1024×1289、GPS表示なし。原本をダウンロードしない / 補足: 元PNG17枚不変。公開許諾・撤去・使用範囲の正本は /Users/kent/Adry_Project/adry-company-site/product/exif/exif_usage_design.md。
+
+
+実装担当AI: Codex / 日付時間: 2026-12-18 JST / 変更箇所: 14-upload-ios.png（IMG_2711）、15-exif-ios.png（2714）、16-exif-results-ios.png（2718）、17-save-ios.png（2719）、18-account-ios.png（2717）、19-exif-camera-settings-ios.png（2716）、20-feed-ios.png（2713）、21-exif-camera-preview-ios.png（2715） / 変更理由: 本人がProduct説明用に提供した現行実機8画面 / 変更内容: 元PNGの全バイトを保持してコピー。全点1284×2778、出典名/hash/提供用途はproduct/screenshots.json。公開説明と実画面/体験写真の対応を分けて記載 / 補足: 原画像の個人Account名等はそのまま。未提供の保存完了/EXIF Board操作画面を捏造しない。使用/検証/配備正本は /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md の本日「本人提供」節。旧17PNG/既存JPGは不変。

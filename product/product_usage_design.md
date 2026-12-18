@@ -63,3 +63,13 @@
 - Webは共有JSONコピーだけ変更。通常npm run buildとtsc --noEmit成功（詳細 /tmp/adry-product-1218-web-build.log、-tsc.log）。新機能/認証/アップロード/保存の実操作や本番DBアクセスは本作業では行わない。iOSコード変更なしのためXcodeビルド不要。
 - 既存node audit_public.jsのローカルfetchはこの実行環境で全URL接続失敗。これは製品判定成功として扱わず、curl --noproxy '*'と実ブラウザーでHTTP・本文を確認。公開配備後の本番確認は別記。
 - 反映は会社サイトの通常Pages配備と、Web公開原稿コピーの通常配備。Functions/Rules/バックフィル、常駐Python・Xcode再起動不要。本作業の一時Nodeプレビュー4190だけ終了時に停止。元4173/3000/常駐処理は操作しない。
+
+
+## 2026-12-18 本人提供スクリーンショット8枚の掲載
+実装担当AI: Codex / 日付時間: 2026-12-18 JST / 変更箇所: assets/product/14〜21のPNG、product/screenshots.json・features_content.json・workflow_content.json・current_content.json、Product/EXIF生成器・public_information.js、Product/EXIF日英韓HTML・profileのレビュー世代 / 変更理由: 本人が現行iOSの実画面8枚をProduct更新用に提供 / 変更内容: 機能カードと操作フローへ撮影EXIF付きJPEGのアップロード・EXIF詳細・Canon一覧・保存モーダル・Account・EXIFカメラ設定/プレビュー・Feedを配置。説明とaltは日英韓、画像内の英日UIは原文保持。仕様の注意を画像キャプションで上書きしないようcaption（操作説明）とimageCaption（実画面説明）を分離。EXIFガイドも提供画像へ変更し、画面内のIMG_3978と体験URLのIMG_3916が別写真であることを明示。ProductのOGはFeed画面、JSON-LDのscreenshotは重複除外した8枚 / 補足: 下記。
+
+- PNGはすべて1284×2778。加工・トリミング・再圧縮なし、元ファイルとSHA256完全一致。受領元/公開用途/寸法/hashをproduct/screenshots.jsonへ記録し、CIで欠落・寸法・バイト・許諾区分を照合する。ソースは /Users/kent/Downloads/IMG_{2711,2713,2714,2715,2716,2717,2718,2719}.PNG。撮影日の推測はせず提供日だけ記録。GPS IFD・位置情報タグは検出なし。提供画面に含まれるAccount名等は元画面どおり。
+- EXIF Boardの保存操作や端末出力の完了画面を提供されたと偽らない。Canon一覧は検索の例、Save画像のコマンドは.jpg指定前の例。カメラの元値と実適用値を一致したと扱わず、元仕様の対応範囲・完全再現不可の説明を保持。
+- 旧スクリーンショットのファイルは保持。元8枚の画像内文言は翻訳せず、日英韓の説明/altで補う。既存CSSのobject-fit:containと拡大リンクを再利用。CSS・アプリ挙動・権限・Cloudflare変更なし、新規/既存Accountのデータ影響とFirestore Read/Write/Listener追加0。
+- 生成ビルドと--writeなしの一致検査、会社3テスト、生成JS構文、git diff --check成功。8画像のローカルHTTP200と元バイト一致、3言語初期HTML全8画像/JSON-LD8点を確認。ブラウザーで3言語×390px明暗の6条件、13表示箇所/8種類、撮影3手順、横はみ出し0。Exif画像の実復号1284×2778/object-fit:contain/原寸リンク、EXIFガイドの写真違い注記、PC1280px2列/横はみ出し0を確認。viewportを復元。
+- Webは公開情報コピーのレビューhash/revisionだけ同期。node scripts/public-information/check.mjs成功。本文定義・アプリコードは前回と同じためWeb全体ビルドを反復しない。Webには既存未公開コミットがあるためpushしない。会社の通常Pages配備のみ。Functions/Rules/バックフィル・Xcode・常駐Python再起動不要。一時Node4190は完了時に停止。

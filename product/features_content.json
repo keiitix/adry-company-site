@@ -11,22 +11,22 @@
         "id": "photo-upload",
         "title": "撮影EXIF付きJPEGを公開",
         "description": "新規アップロードは撮影情報を含むJPEG（.jpg／.jpeg）に対応。公開する権利を確認し、保存先のBoardや受け取り可能なAccountを選べます。",
-        "image": null,
-        "alt": ""
+        "image": "14-upload-ios.png",
+        "alt": "撮影EXIF付きJPEGを選び、新しいBoardや追加の保存先を指定するiOSのアップロード画面。"
       },
       {
         "id": "exif",
         "title": "写真のEXIFを読む",
         "description": "カメラ・レンズ・焦点距離・F値・シャッター速度・ISOなどを自動取得。原本に含まれる取得可能な撮影情報を、写真詳細で確認できます。",
-        "image": "13-exif-canon-r50.jpg",
-        "alt": "2026年12月09日に許諾済み公開写真のEXIFを表示した実画面です。現在は追加の撮影情報などが表示される場合があります。画面内の言語は日本語です。"
+        "image": "15-exif-ios.png",
+        "alt": "Canon EOS R50で撮影した写真のEXIF詳細。基本項目、原本の総画素数、追加の撮影情報を表示しています。"
       },
       {
         "id": "photo-search",
         "title": "機材や撮影条件で探す",
         "description": "メーカー・カメラ・レンズなどのEXIFの値から同じ条件の公開写真へ。Webとログイン後のiOSの検索では、カメラ名などの文字でも写真を探せます。",
-        "image": null,
-        "alt": ""
+        "image": "16-exif-results-ios.png",
+        "alt": "カメラメーカー「Canon」の値から開いた公開写真一覧。件数は撮影時点の表示です。"
       },
       {
         "id": "exif-board",
@@ -39,22 +39,22 @@
         "id": "board-save",
         "title": "写真をBoardに保存",
         "description": "写真を長押しして保存先・名前・公開範囲を選択。既存のBoardに整理したり、対応する写真の保存・アップロードと同時に新しいBoardを作れます。",
-        "image": null,
-        "alt": ""
+        "image": "17-save-ios.png",
+        "alt": "iOSの保存モーダル。保存名、公開範囲、Boardと受け取り可能なAccountを選べます。端末への写真保存には、画面の案内に従って.jpgなどの拡張子を追加します。"
       },
       {
         "id": "account-save",
         "title": "Accountを♡で保存",
         "description": "関心のあるAccountを♡で保存。写真を相手のAccountへ保存する場合は、相手の受け取り設定に従います。",
-        "image": null,
-        "alt": ""
+        "image": "18-account-ios.png",
+        "alt": "♡で保存したAccountの画面。「Saved」と「Saved by other Accounts」を切り替えて写真を確認できます。"
       },
       {
         "id": "exif-camera",
         "title": "EXIFカメラで撮る（iOS）",
         "description": "保存した写真のEXIFを出発点に撮影。露出・色温度・画角・画素数などを端末の対応範囲で引き継ぎ、必要に応じて切り替えられます。",
-        "image": null,
-        "alt": ""
+        "image": "19-exif-camera-settings-ios.png",
+        "alt": "EXIFカメラの設定と比較画面。元写真の値と端末に適用した値を分け、対応できない項目や補正も表示します。"
       },
       {
         "id": "photo-view",
@@ -85,22 +85,22 @@
         "id": "photo-upload",
         "title": "Publish JPEG photos with capture EXIF",
         "description": "New uploads accept JPEG (.jpg / .jpeg) photographs with capture metadata. Confirm publication rights and choose Boards or eligible recipient Accounts.",
-        "image": null,
-        "alt": ""
+        "image": "14-upload-ios.png",
+        "alt": "iOS upload screen for choosing a JPEG with capture EXIF, an optional new Board and additional save destinations. The screen is in Japanese."
       },
       {
         "id": "exif",
         "title": "Read photographic EXIF",
         "description": "Camera, lens, focal length, aperture, shutter speed and ISO are extracted automatically. Open photo details to inspect supported capture information present in the original.",
-        "image": "13-exif-canon-r50.jpg",
-        "alt": "Actual EXIF view of the authorized public photo, captured on December 9, 2026. Current views may show additional capture metadata. The screen language is Japanese."
+        "image": "15-exif-ios.png",
+        "alt": "EXIF details of a Canon EOS R50 photograph, including basic fields, original pixel count and additional capture information."
       },
       {
         "id": "photo-search",
         "title": "Search by equipment and settings",
         "description": "Follow an underlined EXIF value to public photos with the same value. Web search and signed-in iOS search also find photos by text such as a camera name.",
-        "image": null,
-        "alt": ""
+        "image": "16-exif-results-ios.png",
+        "alt": "Public photo results opened from the Canon camera-make value. The count reflects the captured screen."
       },
       {
         "id": "exif-board",
@@ -113,22 +113,22 @@
         "id": "board-save",
         "title": "Save photos to Boards",
         "description": "Long-press a photo to choose its destination, name and visibility. Use an existing Board or create one alongside a supported photo save or upload.",
-        "image": null,
-        "alt": ""
+        "image": "17-save-ios.png",
+        "alt": "The iOS Save modal with save name, visibility, Boards and eligible recipient Accounts. Add an extension such as .jpg as instructed on screen to request device photo saving."
       },
       {
         "id": "account-save",
         "title": "Save Accounts with a heart",
         "description": "Use the heart to save an Account you are interested in. Saving photographs to another Account follows that recipient’s acceptance settings.",
-        "image": null,
-        "alt": ""
+        "image": "18-account-ios.png",
+        "alt": "A heart-saved Account with separate Saved and Saved by other Accounts views."
       },
       {
         "id": "exif-camera",
         "title": "Shoot with the EXIF camera (iOS)",
         "description": "Start from the EXIF of a saved photograph. Apply supported exposure, color temperature, field-of-view and pixel-count settings, adjusting the inheritance switches as needed.",
-        "image": null,
-        "alt": ""
+        "image": "19-exif-camera-settings-ios.png",
+        "alt": "EXIF camera settings compare the original values with those applied on the device, including unavailable settings and compensations."
       },
       {
         "id": "photo-view",
@@ -159,22 +159,22 @@
         "id": "photo-upload",
         "title": "촬영 EXIF가 있는 JPEG 공개",
         "description": "새 업로드는 촬영 정보가 포함된 JPEG(.jpg / .jpeg)를 지원합니다. 공개 권리를 확인하고 저장할 Board와 수신 가능한 Account를 선택할 수 있습니다.",
-        "image": null,
-        "alt": ""
+        "image": "14-upload-ios.png",
+        "alt": "촬영 EXIF가 있는 JPEG, 새 Board와 추가 저장 위치를 선택하는 iOS 업로드 화면입니다. 화면 언어는 일본어입니다."
       },
       {
         "id": "exif",
         "title": "사진의 EXIF 확인",
         "description": "카메라·렌즈·초점 거리·조리개·셔터 속도·ISO 등을 자동으로 가져옵니다. 사진 상세에서 원본에 있는 지원 촬영 정보를 확인합니다.",
-        "image": "13-exif-canon-r50.jpg",
-        "alt": "2026년 12월 9일 허가된 공개 사진의 EXIF를 표시한 실제 화면입니다. 현재는 추가 촬영 정보가 표시될 수 있습니다. 화면 언어는 일본어입니다."
+        "image": "15-exif-ios.png",
+        "alt": "Canon EOS R50 사진의 EXIF 상세 화면입니다. 기본 항목·원본 총화소 수·추가 촬영 정보를 표시합니다."
       },
       {
         "id": "photo-search",
         "title": "장비와 촬영 조건으로 탐색",
         "description": "EXIF의 밑줄 친 값에서 같은 조건의 공개 사진으로 이동합니다. Web과 로그인 후 iOS 검색에서는 카메라 이름 등의 문자로도 사진을 찾을 수 있습니다.",
-        "image": null,
-        "alt": ""
+        "image": "16-exif-results-ios.png",
+        "alt": "카메라 제조사 Canon 값에서 연 공개 사진 목록입니다. 건수는 화면 촬영 시점의 표시입니다."
       },
       {
         "id": "exif-board",
@@ -187,22 +187,22 @@
         "id": "board-save",
         "title": "사진을 Board에 저장",
         "description": "사진을 길게 눌러 저장 위치·이름·공개 범위를 선택합니다. 기존 Board를 사용하거나 지원 사진의 저장·업로드와 함께 새 Board를 만들 수 있습니다.",
-        "image": null,
-        "alt": ""
+        "image": "17-save-ios.png",
+        "alt": "저장 이름·공개 범위·Board·수신 가능한 Account를 선택하는 iOS 저장 모달입니다. 기기에 사진을 저장하려면 화면 안내에 따라 .jpg 등의 확장자를 추가합니다."
       },
       {
         "id": "account-save",
         "title": "♡로 Account 저장",
         "description": "관심 있는 Account를 ♡로 저장합니다. 다른 Account에 사진을 저장할 때는 상대방의 수신 설정을 따릅니다.",
-        "image": null,
-        "alt": ""
+        "image": "18-account-ios.png",
+        "alt": "♡로 저장한 Account 화면입니다. Saved와 Saved by other Accounts를 전환해 사진을 확인합니다."
       },
       {
         "id": "exif-camera",
         "title": "EXIF 카메라로 촬영(iOS)",
         "description": "저장한 사진의 EXIF를 출발점으로 촬영합니다. 노출·색온도·화각·화소 수 등을 기기가 지원하는 범위에서 반영하고 필요한 설정을 켜고 끌 수 있습니다.",
-        "image": null,
-        "alt": ""
+        "image": "19-exif-camera-settings-ios.png",
+        "alt": "EXIF 카메라 설정과 비교 화면입니다. 원본 값과 기기에 적용된 값을 구분하고 미지원 항목과 보정도 표시합니다."
       },
       {
         "id": "photo-view",

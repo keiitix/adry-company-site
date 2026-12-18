@@ -1,0 +1,69 @@
+{
+  "_design": "/Users/kent/Adry_Project/adry-company-site/assets/product/product_images_usage_design.md",
+  "images": {
+    "14-upload-ios.png": {
+      "sourceFile": "IMG_2711.PNG",
+      "width": 1284,
+      "height": 2778,
+      "sha256": "0364e82d0c05836cd1bc30f12d9c7dba45b7bb32c5ac74cd9204fcc89fe87ea1",
+      "permission": "user_provided_for_product_page",
+      "providedAt": "2026-12-18"
+    },
+    "15-exif-ios.png": {
+      "sourceFile": "IMG_2714.PNG",
+      "width": 1284,
+      "height": 2778,
+      "sha256": "9742ab8b77577c657f21f3960692481842a9ade87ad6bfb214da35722f881182",
+      "permission": "user_provided_for_product_page",
+      "providedAt": "2026-12-18"
+    },
+    "16-exif-results-ios.png": {
+      "sourceFile": "IMG_2718.PNG",
+      "width": 1284,
+      "height": 2778,
+      "sha256": "fe7266788b94007edb217e7c43a4d6138e7b6005a3417d7d882663d19e43d5ca",
+      "permission": "user_provided_for_product_page",
+      "providedAt": "2026-12-18"
+    },
+    "17-save-ios.png": {
+      "sourceFile": "IMG_2719.PNG",
+      "width": 1284,
+      "height": 2778,
+      "sha256": "d8b601280a0bb4aa82f720bea1a63429ddc95a9884e409a9a56e700696e38ed7",
+      "permission": "user_provided_for_product_page",
+      "providedAt": "2026-12-18"
+    },
+    "18-account-ios.png": {
+      "sourceFile": "IMG_2717.PNG",
+      "width": 1284,
+      "height": 2778,
+      "sha256": "7e870d7853ad38ccead79016d09ff0f9dd80c986a2eb4329d8b8e58b787ac04c",
+      "permission": "user_provided_for_product_page",
+      "providedAt": "2026-12-18"
+    },
+    "19-exif-camera-settings-ios.png": {
+      "sourceFile": "IMG_2716.PNG",
+      "width": 1284,
+      "height": 2778,
+      "sha256": "deaea58b550ba3a7b75dbadba0628be65693d1b17c242adb5af0360ae2168ce7",
+      "permission": "user_provided_for_product_page",
+      "providedAt": "2026-12-18"
+    },
+    "20-feed-ios.png": {
+      "sourceFile": "IMG_2713.PNG",
+      "width": 1284,
+      "height": 2778,
+      "sha256": "d27253915676d9d673d40f071618fc0e82ceede71e0a74a4beaf29695c523502",
+      "permission": "user_provided_for_product_page",
+      "providedAt": "2026-12-18"
+    },
+    "21-exif-camera-preview-ios.png": {
+      "sourceFile": "IMG_2715.PNG",
+      "width": 1284,
+      "height": 2778,
+      "sha256": "6ab554b3e8701cdb6f98483b421b804c68aff9f38264c59a49aa226dcfdb3ae6",
+      "permission": "user_provided_for_product_page",
+      "providedAt": "2026-12-18"
+    }
+  }
+}

@@ -12,6 +12,8 @@ const siteRoot = __dirname;
 const profile = require('./product-profile.json');
 const featureContent = require('./product/features_content.json');
 const currentContent = require('./product/current_content.json');
+// 📘 本人提供画像の出典/寸法: /Users/kent/Adry_Project/adry-company-site/assets/product/product_images_usage_design.md
+const screenshots = require('./product/screenshots.json').images;
 
 // 📘 現行写真仕様の原稿: /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md
 const LOCALES = require('./product/workflow_content.json');
@@ -29,6 +31,7 @@ for (const d of Object.values(LOCALES)) {
 
 // 📐 実画像のサイズをHTMLへ出し、遅延読込でも本文・アンカー位置を安定させる。
 function featureImageSize(d, file) {
+  if (screenshots[file]) return [screenshots[file].width, screenshots[file].height];
   const sizes = { '13-exif-canon-r50.jpg': [1024,1289], '06-logic-project.jpg': [600,1600], '07-xcode-metadata.jpg': [600,1480], '08-upload-current.jpg': [520,463], '09-audio-playback.jpg': [600,345], '10-document-view.jpg': [600,1179], '11-published-link.jpg': [600,816], '12-public-catalog.jpg': [1269,1050] };
   if (sizes[file]) return sizes[file];
   const step = d.flows.flatMap(f => f.steps).find(s => s.img === file);
@@ -129,7 +132,7 @@ function buildJsonLd(d) {
           priceCurrency: 'JPY',
         },
         featureList: d.jsonLd.features,
-        screenshot: featureContent[d.lang].items.filter(i => i.image).map(i => 'https://adry.jp/assets/product/' + i.image),
+        screenshot: [...new Set([...featureContent[d.lang].items.map(i => i.image), ...d.flows.flatMap(f => f.steps.map(s => s.img))].filter(Boolean))].map(file => 'https://adry.jp/assets/product/' + file),
       },
       {
         '@type': 'WebApplication', '@id': profile.softwareId + '-web',
@@ -207,11 +210,12 @@ function renderPage(d) {
               <span class="product-step-num">${escapeHtml(s.code)}</span>
               <h3 class="product-step-title">${escapeHtml(s.title)}</h3>
             </div>
+            ${s.img && s.imageCaption ? `<p class="product-caption">${escapeHtml(s.caption)}</p>` : ''}
             ${s.img ? `<figure class="product-figure">
               <div class="product-frame ${s.frameClass}">
                 <img src="${d.assetPrefix}/product/${s.img}" alt="${escapeHtml(s.alt)}" width="${s.w}" height="${s.h}" loading="${loadingAttr}" decoding="async">
               </div>
-              <figcaption class="product-caption">${escapeHtml(s.caption)}</figcaption>
+              <figcaption class="product-caption">${escapeHtml(s.imageCaption || s.caption)}</figcaption>
             </figure>` : `<p class="product-caption">${escapeHtml(s.caption)}</p>`}
           </li>`;
     }).join('\n');
@@ -264,7 +268,7 @@ ${stepsHtml}
 
   <meta property="og:title" content="${escapeHtml(d.pageTitle)}" />
   <meta property="og:description" content="${escapeHtml(d.metaDescription)}" />
-  <meta property="og:image" content="https://adry.jp/assets/product/13-exif-canon-r50.jpg" />
+  <meta property="og:image" content="https://adry.jp/assets/product/20-feed-ios.png" />
   <meta property="og:url" content="${d.canonical}" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Adry" />
@@ -272,7 +276,7 @@ ${stepsHtml}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escapeHtml(d.pageTitle)}" />
   <meta name="twitter:description" content="${escapeHtml(d.metaDescription)}" />
-  <meta name="twitter:image" content="https://adry.jp/assets/product/13-exif-canon-r50.jpg" />
+  <meta name="twitter:image" content="https://adry.jp/assets/product/20-feed-ios.png" />
 
   <link rel="stylesheet" href="${d.assetPrefix}/css/style.css" />
   <script type="application/ld+json">

@@ -40,13 +40,25 @@
         "steps": [
           {
             "code": "01.1",
-            "title": "カメラやレンズを入口にする",
-            "caption": "「探す」でカメラ名などを検索するか、写真詳細のEXIFで下線付きの値を選びます。"
+            "title": "Feedで写真を眺める",
+            "caption": "Feedの写真を眺め、気になる写真のEXIFや作者を確認します。カメラ名などを探す場合は「探す」の検索も利用できます。",
+            "img": "20-feed-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "写真を大きく表示するiOSのFeed。写真を入口にEXIFの確認や保存へ進みます。",
+            "imageCaption": "写真を大きく表示するiOSのFeed。写真を入口にEXIFの確認や保存へ進みます。"
           },
           {
             "code": "01.2",
             "title": "条件の合う写真を開く",
-            "caption": "公開写真を開いて撮影情報と作者を確認します。GPSなどの機微情報は公開検索に使用しません。"
+            "caption": "公開写真を開いて撮影情報と作者を確認します。GPSなどの機微情報は公開検索に使用しません。",
+            "img": "16-exif-results-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "カメラメーカー「Canon」の値から開いた公開写真一覧。件数は撮影時点の表示です。",
+            "imageCaption": "カメラメーカー「Canon」の値から開いた公開写真一覧。件数は撮影時点の表示です。"
           }
         ]
       },
@@ -63,7 +75,13 @@
           {
             "code": "02.1",
             "title": "写真を長押しして保存する",
-            "caption": "保存モーダルでAdry内の保存先、保存名、公開範囲を選びます。端末への出力を選ばない通常の保存は、Adry内での整理です。"
+            "caption": "保存モーダルでAdry内の保存先、保存名、公開範囲を選びます。端末への出力を選ばない通常の保存は、Adry内での整理です。",
+            "img": "17-save-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "iOSの保存モーダル。保存名、公開範囲、Boardと受け取り可能なAccountを選べます。端末への写真保存には、画面の案内に従って.jpgなどの拡張子を追加します。",
+            "imageCaption": "iOSの保存モーダル。保存名、公開範囲、Boardと受け取り可能なAccountを選べます。端末への写真保存には、画面の案内に従って.jpgなどの拡張子を追加します。"
           },
           {
             "code": "02.2",
@@ -85,12 +103,35 @@
           {
             "code": "03.1",
             "title": "保存した写真のEXIFを開く",
-            "caption": "iOSのカメラで保存した写真を選び、その撮影情報を出発点にします。カメラと写真ライブラリは必要な場面で権限を確認します。"
+            "caption": "iOSのカメラで保存した写真を選び、その撮影情報を出発点にします。カメラと写真ライブラリは必要な場面で権限を確認します。",
+            "img": "15-exif-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "Canon EOS R50で撮影した写真のEXIF詳細。基本項目、原本の総画素数、追加の撮影情報を表示しています。",
+            "imageCaption": "Canon EOS R50で撮影した写真のEXIF詳細。基本項目、原本の総画素数、追加の撮影情報を表示しています。"
           },
           {
             "code": "03.2",
             "title": "端末の対応範囲で撮影する",
-            "caption": "引き継ぐ設定を確認・切替して撮影します。機材、レンズ、光、端末の制約が異なるため、元の写真や数値の完全再現を保証するものではありません。"
+            "caption": "引き継ぐ設定を確認・切替して撮影します。機材、レンズ、光、端末の制約が異なるため、元の写真や数値の完全再現を保証するものではありません。",
+            "img": "21-exif-camera-preview-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "iOSのEXIFカメラのプレビューとシャッターボタン。表示されているのは本人提供の実機画面です。",
+            "imageCaption": "iOSのEXIFカメラのプレビューとシャッターボタン。表示されているのは本人提供の実機画面です。"
+          },
+          {
+            "code": "03.3",
+            "title": "元の設定と端末の設定を比較する",
+            "img": "19-exif-camera-settings-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "EXIFカメラの設定と比較画面。元写真の値と端末に適用した値を分け、対応できない項目や補正も表示します。",
+            "caption": "元の写真の撮影値と、端末に適用された値を確認します。対応できない値や機材の差による補正があるため、元の写真やすべての数値の完全再現を保証しません。",
+            "imageCaption": "EXIFカメラの設定と比較画面。元写真の値と端末に適用した値を分け、対応できない項目や補正も表示します。"
           }
         ]
       },
@@ -107,7 +148,13 @@
           {
             "code": "04.1",
             "title": "撮影情報のあるJPEGを選ぶ",
-            "caption": ".jpg／.jpegの写真を選択します。撮影EXIFのない画像や対応外形式は新規投稿の対象になりません。"
+            "caption": ".jpg／.jpegの写真を選択します。撮影EXIFのない画像や対応外形式は新規投稿の対象になりません。",
+            "img": "14-upload-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "撮影EXIF付きJPEGを選び、新しいBoardや追加の保存先を指定するiOSのアップロード画面。",
+            "imageCaption": "撮影EXIF付きJPEGを選び、新しいBoardや追加の保存先を指定するiOSのアップロード画面。"
           },
           {
             "code": "04.2",
@@ -226,13 +273,25 @@
         "steps": [
           {
             "code": "01.1",
-            "title": "Start with a camera or lens",
-            "caption": "Search for a camera name in Discover, or select an underlined EXIF value in photo details."
+            "title": "Browse photographs in the Feed",
+            "caption": "Browse the Feed and open a photograph to inspect its EXIF and creator. Use Discover search when looking for a camera name or similar term.",
+            "img": "20-feed-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "The iOS Feed displays photographs as the starting point for inspecting EXIF and saving.",
+            "imageCaption": "The iOS Feed displays photographs as the starting point for inspecting EXIF and saving."
           },
           {
             "code": "01.2",
             "title": "Open matching photographs",
-            "caption": "Inspect the public photo, its capture information and its creator. GPS and other sensitive information are excluded from public search."
+            "caption": "Inspect the public photo, its capture information and its creator. GPS and other sensitive information are excluded from public search.",
+            "img": "16-exif-results-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "Public photo results opened from the Canon camera-make value. The count reflects the captured screen.",
+            "imageCaption": "Public photo results opened from the Canon camera-make value. The count reflects the captured screen."
           }
         ]
       },
@@ -249,7 +308,13 @@
           {
             "code": "02.1",
             "title": "Long-press to save a photo",
-            "caption": "Choose an Adry destination, save name and visibility. An ordinary save without device export organizes the photograph inside Adry."
+            "caption": "Choose an Adry destination, save name and visibility. An ordinary save without device export organizes the photograph inside Adry.",
+            "img": "17-save-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "The iOS Save modal with save name, visibility, Boards and eligible recipient Accounts. Add an extension such as .jpg as instructed on screen to request device photo saving.",
+            "imageCaption": "The iOS Save modal with save name, visibility, Boards and eligible recipient Accounts. Add an extension such as .jpg as instructed on screen to request device photo saving."
           },
           {
             "code": "02.2",
@@ -271,12 +336,35 @@
           {
             "code": "03.1",
             "title": "Select a saved photograph",
-            "caption": "In the iOS camera, use a saved photograph’s EXIF as a starting point. Camera and photo-library permissions are requested when needed."
+            "caption": "In the iOS camera, use a saved photograph’s EXIF as a starting point. Camera and photo-library permissions are requested when needed.",
+            "img": "15-exif-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "EXIF details of a Canon EOS R50 photograph, including basic fields, original pixel count and additional capture information.",
+            "imageCaption": "EXIF details of a Canon EOS R50 photograph, including basic fields, original pixel count and additional capture information."
           },
           {
             "code": "03.2",
             "title": "Shoot within your device’s capabilities",
-            "caption": "Review and switch the settings you inherit. Different equipment, optics, lighting and device limits mean an identical photograph or every numeric value cannot be guaranteed."
+            "caption": "Review and switch the settings you inherit. Different equipment, optics, lighting and device limits mean an identical photograph or every numeric value cannot be guaranteed.",
+            "img": "21-exif-camera-preview-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "The iOS EXIF camera preview and shutter button, shown in an actual device screenshot provided by the owner.",
+            "imageCaption": "The iOS EXIF camera preview and shutter button, shown in an actual device screenshot provided by the owner."
+          },
+          {
+            "code": "03.3",
+            "title": "Compare the original and device settings",
+            "img": "19-exif-camera-settings-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "EXIF camera settings compare the original values with those applied on the device, including unavailable settings and compensations.",
+            "caption": "Compare the source capture values with the applied device values. Unsupported settings and equipment differences mean that the original photograph and every numeric value cannot be reproduced exactly.",
+            "imageCaption": "EXIF camera settings compare the original values with those applied on the device, including unavailable settings and compensations."
           }
         ]
       },
@@ -293,7 +381,13 @@
           {
             "code": "04.1",
             "title": "Choose a JPEG with capture metadata",
-            "caption": "Select a .jpg / .jpeg photograph. Images without capture EXIF and unsupported file types are not accepted as new posts."
+            "caption": "Select a .jpg / .jpeg photograph. Images without capture EXIF and unsupported file types are not accepted as new posts.",
+            "img": "14-upload-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "iOS upload screen for choosing a JPEG with capture EXIF, an optional new Board and additional save destinations. The screen is in Japanese.",
+            "imageCaption": "iOS upload screen for choosing a JPEG with capture EXIF, an optional new Board and additional save destinations. The screen is in Japanese."
           },
           {
             "code": "04.2",
@@ -412,13 +506,25 @@
         "steps": [
           {
             "code": "01.1",
-            "title": "카메라나 렌즈에서 시작",
-            "caption": "탐색에서 카메라 이름을 검색하거나 사진 상세의 밑줄 친 EXIF 값을 선택합니다."
+            "title": "Feed에서 사진 보기",
+            "caption": "Feed의 사진에서 관심 있는 사진의 EXIF와 작가를 확인합니다. 카메라 이름 등을 찾으려면 탐색 검색도 사용할 수 있습니다.",
+            "img": "20-feed-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "사진을 크게 표시하는 iOS Feed입니다. 사진에서 EXIF 확인이나 저장으로 이동합니다.",
+            "imageCaption": "사진을 크게 표시하는 iOS Feed입니다. 사진에서 EXIF 확인이나 저장으로 이동합니다."
           },
           {
             "code": "01.2",
             "title": "조건에 맞는 사진 열기",
-            "caption": "공개 사진과 촬영 정보, 작가를 확인합니다. GPS 등 민감한 정보는 공개 검색에 사용하지 않습니다."
+            "caption": "공개 사진과 촬영 정보, 작가를 확인합니다. GPS 등 민감한 정보는 공개 검색에 사용하지 않습니다.",
+            "img": "16-exif-results-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "카메라 제조사 Canon 값에서 연 공개 사진 목록입니다. 건수는 화면 촬영 시점의 표시입니다.",
+            "imageCaption": "카메라 제조사 Canon 값에서 연 공개 사진 목록입니다. 건수는 화면 촬영 시점의 표시입니다."
           }
         ]
       },
@@ -435,7 +541,13 @@
           {
             "code": "02.1",
             "title": "사진을 길게 눌러 저장",
-            "caption": "저장 모달에서 Adry 내 위치·이름·공개 범위를 선택합니다. 기기 출력을 선택하지 않은 일반 저장은 Adry 안에서 정리하는 동작입니다."
+            "caption": "저장 모달에서 Adry 내 위치·이름·공개 범위를 선택합니다. 기기 출력을 선택하지 않은 일반 저장은 Adry 안에서 정리하는 동작입니다.",
+            "img": "17-save-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "저장 이름·공개 범위·Board·수신 가능한 Account를 선택하는 iOS 저장 모달입니다. 기기에 사진을 저장하려면 화면 안내에 따라 .jpg 등의 확장자를 추가합니다.",
+            "imageCaption": "저장 이름·공개 범위·Board·수신 가능한 Account를 선택하는 iOS 저장 모달입니다. 기기에 사진을 저장하려면 화면 안내에 따라 .jpg 등의 확장자를 추가합니다."
           },
           {
             "code": "02.2",
@@ -457,12 +569,35 @@
           {
             "code": "03.1",
             "title": "저장한 사진 선택",
-            "caption": "iOS 카메라에서 저장한 사진을 선택하고 EXIF를 출발점으로 삼습니다. 카메라·사진 보관함 권한은 필요한 때 확인합니다."
+            "caption": "iOS 카메라에서 저장한 사진을 선택하고 EXIF를 출발점으로 삼습니다. 카메라·사진 보관함 권한은 필요한 때 확인합니다.",
+            "img": "15-exif-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "Canon EOS R50 사진의 EXIF 상세 화면입니다. 기본 항목·원본 총화소 수·추가 촬영 정보를 표시합니다.",
+            "imageCaption": "Canon EOS R50 사진의 EXIF 상세 화면입니다. 기본 항목·원본 총화소 수·추가 촬영 정보를 표시합니다."
           },
           {
             "code": "03.2",
             "title": "기기 지원 범위에서 촬영",
-            "caption": "반영할 설정을 확인하고 전환해 촬영합니다. 장비·렌즈·빛·기기 제약이 달라 원본 사진이나 모든 수치의 완전한 재현을 보장하지 않습니다."
+            "caption": "반영할 설정을 확인하고 전환해 촬영합니다. 장비·렌즈·빛·기기 제약이 달라 원본 사진이나 모든 수치의 완전한 재현을 보장하지 않습니다.",
+            "img": "21-exif-camera-preview-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "iOS EXIF 카메라 미리보기와 셔터 버튼입니다. 사용자가 제공한 실제 기기 화면입니다.",
+            "imageCaption": "iOS EXIF 카메라 미리보기와 셔터 버튼입니다. 사용자가 제공한 실제 기기 화면입니다."
+          },
+          {
+            "code": "03.3",
+            "title": "원본과 기기 설정 비교",
+            "img": "19-exif-camera-settings-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "EXIF 카메라 설정과 비교 화면입니다. 원본 값과 기기에 적용된 값을 구분하고 미지원 항목과 보정도 표시합니다.",
+            "caption": "원본 촬영 값과 기기에 적용된 값을 확인합니다. 미지원 값과 장비 차이에 따른 보정이 있어 원본 사진이나 모든 수치의 완전한 재현을 보장하지 않습니다.",
+            "imageCaption": "EXIF 카메라 설정과 비교 화면입니다. 원본 값과 기기에 적용된 값을 구분하고 미지원 항목과 보정도 표시합니다."
           }
         ]
       },
@@ -479,7 +614,13 @@
           {
             "code": "04.1",
             "title": "촬영 정보가 있는 JPEG 선택",
-            "caption": ".jpg / .jpeg 사진을 선택합니다. 촬영 EXIF가 없는 이미지나 지원하지 않는 형식은 새 게시물로 올릴 수 없습니다."
+            "caption": ".jpg / .jpeg 사진을 선택합니다. 촬영 EXIF가 없는 이미지나 지원하지 않는 형식은 새 게시물로 올릴 수 없습니다.",
+            "img": "14-upload-ios.png",
+            "w": 1284,
+            "h": 2778,
+            "frameClass": "is-portrait",
+            "alt": "촬영 EXIF가 있는 JPEG, 새 Board와 추가 저장 위치를 선택하는 iOS 업로드 화면입니다. 화면 언어는 일본어입니다.",
+            "imageCaption": "촬영 EXIF가 있는 JPEG, 새 Board와 추가 저장 위치를 선택하는 iOS 업로드 화면입니다. 화면 언어는 일본어입니다."
           },
           {
             "code": "04.2",
