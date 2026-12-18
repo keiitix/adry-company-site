@@ -1,0 +1,560 @@
+{
+  "ja": {
+    "lang": "ja",
+    "outRel": "product/index.html",
+    "assetPrefix": "../assets",
+    "ogLocale": "ja_JP",
+    "nav": {
+      "home": "ホーム",
+      "adry": "Adry",
+      "product": "プロダクト",
+      "terms": "利用規約",
+      "guidelines": "ガイドライン",
+      "privacy": "プライバシーポリシー",
+      "dataAi": "データ・AI",
+      "support": "問い合わせ",
+      "commerce": "特定商取引法に基づく表記",
+      "copyright": "© 2025 Ａｕｄｒｅｙ合同会社. All rights reserved.",
+      "breadcrumbHome": "ホーム",
+      "breadcrumbProduct": "プロダクト"
+    },
+    "hero": {
+      "category": "Creative Infrastructure Platform",
+      "title": "Adry",
+      "webLink": "Web版を開く（adry-jp.com） ↗",
+      "iosLink": "iOS版をApp Storeで見る ↗",
+      "statement": "写真を見つけ、撮影情報を知り、次の一枚へ。",
+      "summary": "Adryは、写真のEXIFから機材や撮影条件を探し、写真やEXIFのBoardを保存して、次の撮影につなげる写真中心のプラットフォームです。"
+    },
+    "indexLabel": "写真から次の撮影まで",
+    "flows": [
+      {
+        "num": "01",
+        "id": "discover",
+        "stage": "Discover",
+        "shortSub": "写真を探す",
+        "surface": "Web · iOS（ログイン後）",
+        "heading": "Discover｜写真を探す",
+        "lead": "「探す」でカメラ名などを検索するか、写真詳細のEXIFで下線付きの値を選びます。",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "01.1",
+            "title": "カメラやレンズを入口にする",
+            "caption": "「探す」でカメラ名などを検索するか、写真詳細のEXIFで下線付きの値を選びます。"
+          },
+          {
+            "code": "01.2",
+            "title": "条件の合う写真を開く",
+            "caption": "公開写真を開いて撮影情報と作者を確認します。GPSなどの機微情報は公開検索に使用しません。"
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "id": "save",
+        "stage": "Save",
+        "shortSub": "写真とBoardを保存",
+        "surface": "Web · iOS",
+        "heading": "Save｜写真とBoardを保存",
+        "lead": "保存モーダルでAdry内の保存先、保存名、公開範囲を選びます。端末への出力を選ばない通常の保存は、Adry内での整理です。",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "02.1",
+            "title": "写真を長押しして保存する",
+            "caption": "保存モーダルでAdry内の保存先、保存名、公開範囲を選びます。端末への出力を選ばない通常の保存は、Adry内での整理です。"
+          },
+          {
+            "code": "02.2",
+            "title": "EXIFのBoardをもう一度開く",
+            "caption": "メーカー・カメラ・レンズの条件を保存すると、Boardの切替一覧からその条件の公開写真へ戻れます。"
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "id": "shoot",
+        "stage": "Shoot",
+        "shortSub": "EXIFから撮影する",
+        "surface": "iOS",
+        "heading": "Shoot｜EXIFから撮影する",
+        "lead": "iOSのカメラで保存した写真を選び、その撮影情報を出発点にします。カメラと写真ライブラリは必要な場面で権限を確認します。",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "03.1",
+            "title": "保存した写真のEXIFを開く",
+            "caption": "iOSのカメラで保存した写真を選び、その撮影情報を出発点にします。カメラと写真ライブラリは必要な場面で権限を確認します。"
+          },
+          {
+            "code": "03.2",
+            "title": "端末の対応範囲で撮影する",
+            "caption": "引き継ぐ設定を確認・切替して撮影します。機材、レンズ、光、端末の制約が異なるため、元の写真や数値の完全再現を保証するものではありません。"
+          }
+        ]
+      },
+      {
+        "num": "04",
+        "id": "upload",
+        "stage": "Upload",
+        "shortSub": "写真を公開する",
+        "surface": "Web · iOS",
+        "heading": "Upload｜写真を公開する",
+        "lead": ".jpg／.jpegの写真を選択します。撮影EXIFのない画像や対応外形式は新規投稿の対象になりません。",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "04.1",
+            "title": "撮影情報のあるJPEGを選ぶ",
+            "caption": ".jpg／.jpegの写真を選択します。撮影EXIFのない画像や対応外形式は新規投稿の対象になりません。"
+          },
+          {
+            "code": "04.2",
+            "title": "権利と保存先を確認する",
+            "caption": "公開する権利を確認し、必要なBoard・Accountを選んでアップロードします。Accountへの保存は相手の受け取り設定に従います。"
+          }
+        ]
+      },
+      {
+        "num": "05",
+        "id": "download",
+        "stage": "Export",
+        "shortSub": "JPEGを端末へ",
+        "surface": "Web · iOS",
+        "heading": "Export｜JPEGを端末へ",
+        "lead": "写真の保存モーダルで既存のJPEG出力操作を使います。認証・公開状態などの出力条件を満たす必要があります。",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "05.1",
+            "title": "Adry内の保存と端末出力を選び分ける",
+            "caption": "写真の保存モーダルで既存のJPEG出力操作を使います。認証・公開状態などの出力条件を満たす必要があります。"
+          },
+          {
+            "code": "05.2",
+            "title": "原本の情報も確認する",
+            "caption": "端末へ出すJPEGでは撮影EXIFを保持します。公開画面の機微情報除外とは別に、原本を共有する前にも位置情報などを確認してください。"
+          }
+        ]
+      }
+    ],
+    "specs": {
+      "heading": "現在の対応範囲",
+      "note": "写真の閲覧・検索・Board保存はWebとiOS、EXIFカメラと写真アプリへの保存はiOSの機能です。掲載内容は確認日の実装を基準とし、App Storeの配布版と同一とは限りません。",
+      "rows": [
+        [
+          "現在の対象",
+          "写真と撮影情報（EXIF）"
+        ],
+        [
+          "新規アップロード",
+          "撮影EXIF付きJPEG（.jpg／.jpeg）。公開する権利の確認が必要"
+        ],
+        [
+          "EXIFと検索",
+          "カメラ・レンズ・撮影条件。追加の撮影情報は取得可能な写真のみ"
+        ],
+        [
+          "保存",
+          "写真のBoard保存、EXIF Board、Accountの♡保存。相手Accountへの写真保存は受け取り設定に従う"
+        ],
+        [
+          "撮影",
+          "EXIFカメラはiOS。端末の対応範囲で設定を引き継ぐ"
+        ],
+        [
+          "端末出力",
+          "JPEGの取得。iOSの対応する保存操作では写真アプリへ。公開情報の除外と原本の情報保持は別"
+        ],
+        [
+          "提供範囲",
+          "Web・iOS。実装確認日とApp Store配布版を区別"
+        ]
+      ]
+    },
+    "jsonLd": {
+      "orgName": "Ａｕｄｒｅｙ合同会社",
+      "orgAltName": "Audrey LLC",
+      "founderName": "中村研斗",
+      "addressLocality": "吹田市",
+      "addressRegion": "大阪府",
+      "streetAddress": "山手町3-9-13-207",
+      "postalCode": "565-0845",
+      "appDescription": "Adryで写真とEXIFを発見。カメラ・レンズから写真を探し、BoardやAccountに保存。iOSのEXIFカメラで次の撮影につなげ、撮影情報付きJPEGを公開できます。",
+      "features": []
+    }
+  },
+  "en": {
+    "lang": "en",
+    "outRel": "en/product/index.html",
+    "assetPrefix": "../../assets",
+    "ogLocale": "en_US",
+    "nav": {
+      "home": "Home",
+      "adry": "Adry",
+      "product": "Product",
+      "terms": "Terms",
+      "guidelines": "Guidelines",
+      "privacy": "Privacy",
+      "dataAi": "Data & AI",
+      "support": "Support",
+      "commerce": "Legal Notice",
+      "copyright": "© 2025 Audrey LLC. All rights reserved.",
+      "breadcrumbHome": "Home",
+      "breadcrumbProduct": "Product"
+    },
+    "hero": {
+      "category": "Creative Infrastructure Platform",
+      "title": "Adry",
+      "webLink": "Open Web Application (adry-jp.com) ↗",
+      "iosLink": "View iOS App on the App Store ↗",
+      "statement": "Find a photograph. Understand its settings. Take your next shot.",
+      "summary": "Adry is a photography platform for discovering camera settings through EXIF, saving photos and EXIF Boards, and taking those references into your next shoot."
+    },
+    "indexLabel": "From discovery to your next photograph",
+    "flows": [
+      {
+        "num": "01",
+        "id": "discover",
+        "stage": "Discover",
+        "shortSub": "Find photographs",
+        "surface": "Web · iOS (signed in)",
+        "heading": "Discover｜Find photographs",
+        "lead": "Search for a camera name in Discover, or select an underlined EXIF value in photo details.",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "01.1",
+            "title": "Start with a camera or lens",
+            "caption": "Search for a camera name in Discover, or select an underlined EXIF value in photo details."
+          },
+          {
+            "code": "01.2",
+            "title": "Open matching photographs",
+            "caption": "Inspect the public photo, its capture information and its creator. GPS and other sensitive information are excluded from public search."
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "id": "save",
+        "stage": "Save",
+        "shortSub": "Keep photos and Boards",
+        "surface": "Web · iOS",
+        "heading": "Save｜Keep photos and Boards",
+        "lead": "Choose an Adry destination, save name and visibility. An ordinary save without device export organizes the photograph inside Adry.",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "02.1",
+            "title": "Long-press to save a photo",
+            "caption": "Choose an Adry destination, save name and visibility. An ordinary save without device export organizes the photograph inside Adry."
+          },
+          {
+            "code": "02.2",
+            "title": "Return to an EXIF Board",
+            "caption": "Save a manufacturer, camera or lens condition and reopen its public photos through the Board switcher."
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "id": "shoot",
+        "stage": "Shoot",
+        "shortSub": "Start from EXIF",
+        "surface": "iOS",
+        "heading": "Shoot｜Start from EXIF",
+        "lead": "In the iOS camera, use a saved photograph’s EXIF as a starting point. Camera and photo-library permissions are requested when needed.",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "03.1",
+            "title": "Select a saved photograph",
+            "caption": "In the iOS camera, use a saved photograph’s EXIF as a starting point. Camera and photo-library permissions are requested when needed."
+          },
+          {
+            "code": "03.2",
+            "title": "Shoot within your device’s capabilities",
+            "caption": "Review and switch the settings you inherit. Different equipment, optics, lighting and device limits mean an identical photograph or every numeric value cannot be guaranteed."
+          }
+        ]
+      },
+      {
+        "num": "04",
+        "id": "upload",
+        "stage": "Upload",
+        "shortSub": "Publish a photograph",
+        "surface": "Web · iOS",
+        "heading": "Upload｜Publish a photograph",
+        "lead": "Select a .jpg / .jpeg photograph. Images without capture EXIF and unsupported file types are not accepted as new posts.",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "04.1",
+            "title": "Choose a JPEG with capture metadata",
+            "caption": "Select a .jpg / .jpeg photograph. Images without capture EXIF and unsupported file types are not accepted as new posts."
+          },
+          {
+            "code": "04.2",
+            "title": "Confirm rights and destinations",
+            "caption": "Confirm your right to publish and select any Boards or eligible Accounts before uploading. Recipient Account settings still apply."
+          }
+        ]
+      },
+      {
+        "num": "05",
+        "id": "download",
+        "stage": "Export",
+        "shortSub": "Obtain a JPEG",
+        "surface": "Web · iOS",
+        "heading": "Export｜Obtain a JPEG",
+        "lead": "Use the existing JPEG export operation in the photo save modal. Authentication, publication status and other export conditions must be met.",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "05.1",
+            "title": "Distinguish saving from device export",
+            "caption": "Use the existing JPEG export operation in the photo save modal. Authentication, publication status and other export conditions must be met."
+          },
+          {
+            "code": "05.2",
+            "title": "Check the original’s metadata too",
+            "caption": "Device JPEG output retains capture EXIF. Excluding sensitive fields from public previews does not remove those fields from every original you share."
+          }
+        ]
+      }
+    ],
+    "specs": {
+      "heading": "Current scope and availability",
+      "note": "Photo viewing, search and Board saves are available on Web and iOS; the EXIF camera and Photos integration are iOS features. This guide describes the checked implementation, which may differ from the App Store release.",
+      "rows": [
+        [
+          "Current focus",
+          "Photographs and photographic EXIF"
+        ],
+        [
+          "New uploads",
+          "JPEG (.jpg / .jpeg) with capture metadata and confirmation of publication rights"
+        ],
+        [
+          "EXIF and search",
+          "Camera, lens and capture settings; additional metadata when present"
+        ],
+        [
+          "Saving",
+          "Photo Boards, EXIF Boards and heart-saved Accounts; recipient settings apply to incoming photos"
+        ],
+        [
+          "Camera",
+          "iOS EXIF camera; settings applied within device capabilities"
+        ],
+        [
+          "Device export",
+          "JPEG output; supported iOS saves integrate with Photos. Public metadata exclusion differs from retaining original EXIF"
+        ],
+        [
+          "Platforms",
+          "Web and iOS. The checked implementation and App Store release are distinct"
+        ]
+      ]
+    },
+    "jsonLd": {
+      "orgName": "Audrey LLC",
+      "orgAltName": "Ａｕｄｒｅｙ合同会社",
+      "founderName": "Kento Nakamura",
+      "addressLocality": "Suita-shi",
+      "addressRegion": "Osaka",
+      "streetAddress": "3-9-13-207 Yamate-cho",
+      "postalCode": "565-0845",
+      "appDescription": "Discover photographs by camera, lens and EXIF in Adry. Save photos, Boards and Accounts, use the iOS EXIF camera, and publish JPEG photographs with capture metadata.",
+      "features": []
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "outRel": "ko/product/index.html",
+    "assetPrefix": "../../assets",
+    "ogLocale": "ko_KR",
+    "nav": {
+      "home": "홈",
+      "adry": "Adry",
+      "product": "프로덕트",
+      "terms": "이용약관",
+      "guidelines": "가이드라인",
+      "privacy": "개인정보처리방침",
+      "dataAi": "데이터・AI",
+      "support": "문의",
+      "commerce": "특정상거래법 표기",
+      "copyright": "© 2025 Audrey LLC. All rights reserved.",
+      "breadcrumbHome": "홈",
+      "breadcrumbProduct": "프로덕트"
+    },
+    "hero": {
+      "category": "Creative Infrastructure Platform",
+      "title": "Adry",
+      "webLink": "Web 앱 열기 (adry-jp.com) ↗",
+      "iosLink": "App Store에서 iOS 앱 보기 ↗",
+      "statement": "사진을 발견하고, 촬영 정보를 이해하고, 다음 한 장으로.",
+      "summary": "Adry는 사진의 EXIF로 장비와 촬영 조건을 탐색하고, 사진과 EXIF Board를 저장해 다음 촬영에 활용하는 사진 중심 플랫폼입니다."
+    },
+    "indexLabel": "사진 발견에서 다음 촬영까지",
+    "flows": [
+      {
+        "num": "01",
+        "id": "discover",
+        "stage": "Discover",
+        "shortSub": "사진 찾기",
+        "surface": "Web · iOS(로그인 후)",
+        "heading": "Discover｜사진 찾기",
+        "lead": "탐색에서 카메라 이름을 검색하거나 사진 상세의 밑줄 친 EXIF 값을 선택합니다.",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "01.1",
+            "title": "카메라나 렌즈에서 시작",
+            "caption": "탐색에서 카메라 이름을 검색하거나 사진 상세의 밑줄 친 EXIF 값을 선택합니다."
+          },
+          {
+            "code": "01.2",
+            "title": "조건에 맞는 사진 열기",
+            "caption": "공개 사진과 촬영 정보, 작가를 확인합니다. GPS 등 민감한 정보는 공개 검색에 사용하지 않습니다."
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "id": "save",
+        "stage": "Save",
+        "shortSub": "사진과 Board 저장",
+        "surface": "Web · iOS",
+        "heading": "Save｜사진과 Board 저장",
+        "lead": "저장 모달에서 Adry 내 위치·이름·공개 범위를 선택합니다. 기기 출력을 선택하지 않은 일반 저장은 Adry 안에서 정리하는 동작입니다.",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "02.1",
+            "title": "사진을 길게 눌러 저장",
+            "caption": "저장 모달에서 Adry 내 위치·이름·공개 범위를 선택합니다. 기기 출력을 선택하지 않은 일반 저장은 Adry 안에서 정리하는 동작입니다."
+          },
+          {
+            "code": "02.2",
+            "title": "EXIF Board 다시 열기",
+            "caption": "제조사·카메라·렌즈 조건을 저장하면 Board 전환 목록에서 해당 조건의 공개 사진으로 돌아올 수 있습니다."
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "id": "shoot",
+        "stage": "Shoot",
+        "shortSub": "EXIF로 촬영 시작",
+        "surface": "iOS",
+        "heading": "Shoot｜EXIF로 촬영 시작",
+        "lead": "iOS 카메라에서 저장한 사진을 선택하고 EXIF를 출발점으로 삼습니다. 카메라·사진 보관함 권한은 필요한 때 확인합니다.",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "03.1",
+            "title": "저장한 사진 선택",
+            "caption": "iOS 카메라에서 저장한 사진을 선택하고 EXIF를 출발점으로 삼습니다. 카메라·사진 보관함 권한은 필요한 때 확인합니다."
+          },
+          {
+            "code": "03.2",
+            "title": "기기 지원 범위에서 촬영",
+            "caption": "반영할 설정을 확인하고 전환해 촬영합니다. 장비·렌즈·빛·기기 제약이 달라 원본 사진이나 모든 수치의 완전한 재현을 보장하지 않습니다."
+          }
+        ]
+      },
+      {
+        "num": "04",
+        "id": "upload",
+        "stage": "Upload",
+        "shortSub": "사진 공개",
+        "surface": "Web · iOS",
+        "heading": "Upload｜사진 공개",
+        "lead": ".jpg / .jpeg 사진을 선택합니다. 촬영 EXIF가 없는 이미지나 지원하지 않는 형식은 새 게시물로 올릴 수 없습니다.",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "04.1",
+            "title": "촬영 정보가 있는 JPEG 선택",
+            "caption": ".jpg / .jpeg 사진을 선택합니다. 촬영 EXIF가 없는 이미지나 지원하지 않는 형식은 새 게시물로 올릴 수 없습니다."
+          },
+          {
+            "code": "04.2",
+            "title": "권리와 저장 위치 확인",
+            "caption": "공개 권리를 확인하고 필요한 Board·Account를 선택해 업로드합니다. Account 저장은 상대방의 수신 설정을 따릅니다."
+          }
+        ]
+      },
+      {
+        "num": "05",
+        "id": "download",
+        "stage": "Export",
+        "shortSub": "기기에 JPEG 저장",
+        "surface": "Web · iOS",
+        "heading": "Export｜기기에 JPEG 저장",
+        "lead": "사진 저장 모달에서 기존 JPEG 출력 동작을 사용합니다. 인증·공개 상태 등 출력 조건을 충족해야 합니다.",
+        "cols": 2,
+        "steps": [
+          {
+            "code": "05.1",
+            "title": "Adry 내 저장과 기기 출력 구분",
+            "caption": "사진 저장 모달에서 기존 JPEG 출력 동작을 사용합니다. 인증·공개 상태 등 출력 조건을 충족해야 합니다."
+          },
+          {
+            "code": "05.2",
+            "title": "원본의 정보도 확인",
+            "caption": "기기로 출력하는 JPEG에는 촬영 EXIF가 유지됩니다. 공개 미리보기의 민감 정보 제외와 별개로 원본 공유 전 위치 정보 등을 확인하세요."
+          }
+        ]
+      }
+    ],
+    "specs": {
+      "heading": "현재 지원 범위",
+      "note": "사진 보기·검색·Board 저장은 Web과 iOS, EXIF 카메라와 사진 앱 저장은 iOS 기능입니다. 확인일의 구현을 기준으로 하며 App Store 배포판과 같지 않을 수 있습니다.",
+      "rows": [
+        [
+          "현재 대상",
+          "사진과 촬영 정보(EXIF)"
+        ],
+        [
+          "새 업로드",
+          "촬영 EXIF가 있는 JPEG(.jpg / .jpeg). 공개 권리 확인 필요"
+        ],
+        [
+          "EXIF와 검색",
+          "카메라·렌즈·촬영 조건. 추가 정보는 원본에 있는 경우"
+        ],
+        [
+          "저장",
+          "사진 Board·EXIF Board·♡로 저장한 Account. 상대방 수신 설정 적용"
+        ],
+        [
+          "촬영",
+          "iOS EXIF 카메라. 기기 지원 범위에서 설정 반영"
+        ],
+        [
+          "기기 출력",
+          "JPEG 출력. iOS 지원 저장 동작은 사진 앱에 추가. 공개 정보 제외와 원본 EXIF 유지는 별도"
+        ],
+        [
+          "지원 범위",
+          "Web·iOS. 확인한 구현과 App Store 배포판 구분"
+        ]
+      ]
+    },
+    "jsonLd": {
+      "orgName": "오드리 합동회사",
+      "orgAltName": "Audrey LLC",
+      "founderName": "나카무라 켄토",
+      "addressLocality": "스이타시",
+      "addressRegion": "오사카부",
+      "streetAddress": "야마테초 3-9-13-207",
+      "postalCode": "565-0845",
+      "appDescription": "Adry에서 카메라·렌즈·EXIF로 사진을 찾고 Board와 Account를 저장하세요. iOS EXIF 카메라로 다음 촬영을 시작하고 촬영 정보가 담긴 JPEG를 공개할 수 있습니다.",
+      "features": []
+    }
+  }
+}

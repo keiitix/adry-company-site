@@ -43,3 +43,23 @@
 
 
 実装担当AI: Codex / 日付時間: 2026-12-09 JST / 変更箇所: 同階層のEXIF説明・導線・CSS/JS参照 / 変更理由: 許諾写真と現行仕様を公式に接続 / 変更内容: EXIF日英韓静的HTMLと相互リンク、14HTMLの内容ハッシュ参照を同期。方針ページは法務本文を維持し自己canonicalと用途案内を追加 / 補足: 設計・制約・反映/検証は /Users/kent/Adry_Project/adry-company-site/product/exif/exif_usage_design.md を参照。本文の正本はproduct/current_content.json。
+
+
+## 2026-12-18 写真・EXIF中心の現行Productへ更新
+実装担当AI: Codex / 日付時間: 2026-12-18 JST / 変更箇所: product-profile.json、product/{features_content,current_content,workflow_content}.json、generate_product_pages.js、generate_exif_pages.js、public_information.js、日英韓Product/EXIF・トップ定義・Sitemap・生成外部原稿、Web content/product-profile.json / 変更理由: 本人「仕様が大幅に変わったのでProductを変えて」。旧12機能/Work中心の公開原稿が現在の写真仕様と矛盾していた / 変更内容: 下記 / 補足: CSS・企業理念・法務本文・アプリ機能・Cloudflare設定は不変。新規ユーザー/既存ユーザーのデータ変更なし、Read/Write/Listener追加0。
+
+### 正本・対応範囲
+- 現行9機能: 撮影EXIF付きJPEGの新規公開、EXIF取得/表示、機材と撮影条件による写真検索、EXIF Board、写真のBoard保存、Accountの♡保存、iOS EXIFカメラ、全画面写真、JPEGの端末出力。
+- 根拠: Web components/picks/FilePostUpload.tsx のJPEGマジックバイト/撮影EXIF検査、lib/works/filePostExifServer.ts の13基本検索項目/部分一致検索、app/api/exif-board-saves/route.ts のmake/model/lensModel、Audrey/functions/src/file_posts.ts のrequireCameraJpegとsanitizeFilePostExif、iOS ExifCameraView.swiftの端末制約と設定、Adry.mdの12/11〜12/18実装/パージ記録。旧Work/動画/文書/Logic/Xcodeの互換コードが残ることを新規対応の根拠にしない。
+- 5フローはDiscover/Save/Shoot/Upload/Export。Save（Adry内の整理）とJPEG端末出力、iOS専用機能、対応可能な値の引き継ぎと完全再現の違いを明示。新規は撮影EXIF付きJPEG、旧形式の閲覧互換は別。EXIF Boardはメーカー/カメラ型番/レンズの1条件だけ。追加の数値メタデータと13基本項目の値検索も区別する。
+- GPS・日時・シリアル・所有者・自由記述・端末IDの公開除外を維持。未解析MakerNote全体は除外、許可された数値の撮影タグのみ追加表示。公開プレビューの機微情報除外は原本JPEG自体を匿名化する保証ではない。
+- product/features_content.jsonは現在の9機能、product/workflow_content.jsonは日英韓の操作原稿（旧生成器内に埋まっていた廃止機能の文章を移植せず置換）、product/current_content.jsonは仕様境界/EXIFガイド、profileは共通定義とURL。生成器が原稿から本文/メタ/JSON-LDを同時生成。featureList件数はcurrentFeatureIdsと一致し、旧audio/video/document/logic/xcode/work-publish/catalogの現行カード再出現をCIで拒否。
+- 既存のCreative Infrastructure Platform表記とデザインを保持し、写真とEXIFから次の撮影へという説明に更新。App Storeの最新配布版を再確認したとは表現せず、12/09時点の履歴スナップショットと実装確認日を区別。
+- 廃止済み入口の古い画像は掲載を外しただけでファイルを削除/加工しない。許諾済み13-exif-canon-r50.jpgは12/09撮影の実画面と明示して使用。現在の全UIを撮影済みと偽らない。新しい写真の無断転用なし。
+
+### 検証・反映
+- node public_information.js --write --web-root ../adry-web-app → --writeなしの整合検査成功、会社3テスト成功、生成JS構文・git diff --check成功。日英韓6HTMLのローカルHTTP200/ファイル完全一致、ローカル参照欠落0、XML解析成功。
+- ブラウザー: 日英韓×390px light/darkの6条件で9機能・5フロー・自己canonical・カメラ説明・横はみ出し0、EXIF日英韓の5手順/5体験リンク/横はみ出し0。JA撮影目次で見出しtop318px > 固定header169px。Product→既存利用規約をクリック成功、PC1280pxの2列と横はみ出し0。viewportを復元。サーバー生成前提ではなく静的初期HTMLから読める。
+- Webは共有JSONコピーだけ変更。通常npm run buildとtsc --noEmit成功（詳細 /tmp/adry-product-1218-web-build.log、-tsc.log）。新機能/認証/アップロード/保存の実操作や本番DBアクセスは本作業では行わない。iOSコード変更なしのためXcodeビルド不要。
+- 既存node audit_public.jsのローカルfetchはこの実行環境で全URL接続失敗。これは製品判定成功として扱わず、curl --noproxy '*'と実ブラウザーでHTTP・本文を確認。公開配備後の本番確認は別記。
+- 反映は会社サイトの通常Pages配備と、Web公開原稿コピーの通常配備。Functions/Rules/バックフィル、常駐Python・Xcode再起動不要。本作業の一時Nodeプレビュー4190だけ終了時に停止。元4173/3000/常駐処理は操作しない。

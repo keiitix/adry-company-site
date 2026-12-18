@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-18",
   "name": "Adry",
   "alternateName": "オードリー",
   "category": "Creative Infrastructure Platform",
@@ -16,23 +16,23 @@
   "locales": {
     "ja": {
       "url": "https://adry.jp/product/",
-      "title": "Adry | Creative Infrastructure Platform",
-      "definition": "Adryは、Upload（素材の提供）・Save（選択と保存）・Download（取得）を中心に、素材の発見から作品の制作・公開までを支えるプラットフォームです。",
-      "description": "写真・動画・音源・文書のUpload、Save、Downloadを中心に、EXIFによる写真の発見と作品公開を支えるWeb・iOSのクリエイティブプラットフォーム、Adry。",
+      "title": "Adry | 写真とEXIFから、次の撮影へ",
+      "definition": "Adryは、写真のEXIFから機材や撮影条件を探し、写真やEXIFのBoardを保存して、次の撮影につなげる写真中心のプラットフォームです。",
+      "description": "Adryで写真とEXIFを発見。カメラ・レンズから写真を探し、BoardやAccountに保存。iOSのEXIFカメラで次の撮影につなげ、撮影情報付きJPEGを公開できます。",
       "linkLabel": "Adryの機能と使い方"
     },
     "en": {
       "url": "https://adry.jp/en/product/",
-      "title": "Adry | Creative Infrastructure Platform",
-      "definition": "Adry is a creative platform centered on Upload, Save and Download, connecting creative resources with discovery, creation and published works.",
-      "description": "Adry is a Web and iOS creative platform centered on Upload, Save and Download, with EXIF photo discovery and publishing tools for creative works.",
+      "title": "Adry | Photographs, EXIF and your next shot",
+      "definition": "Adry is a photography platform for discovering camera settings through EXIF, saving photos and EXIF Boards, and taking those references into your next shoot.",
+      "description": "Discover photographs by camera, lens and EXIF in Adry. Save photos, Boards and Accounts, use the iOS EXIF camera, and publish JPEG photographs with capture metadata.",
       "linkLabel": "Adry features and how to use them"
     },
     "ko": {
       "url": "https://adry.jp/ko/product/",
-      "title": "Adry | Creative Infrastructure Platform",
-      "definition": "Adry는 Upload(소재 제공)·Save(선택과 저장)·Download(획득)를 중심으로 소재 발견부터 작품 제작·공개까지 지원하는 플랫폼입니다.",
-      "description": "Adry는 사진·영상·음원·문서의 Upload, Save, Download를 중심으로 EXIF 사진 탐색과 작품 공개를 지원하는 Web·iOS 크리에이티브 플랫폼입니다.",
+      "title": "Adry | 사진과 EXIF로 다음 촬영을",
+      "definition": "Adry는 사진의 EXIF로 장비와 촬영 조건을 탐색하고, 사진과 EXIF Board를 저장해 다음 촬영에 활용하는 사진 중심 플랫폼입니다.",
+      "description": "Adry에서 카메라·렌즈·EXIF로 사진을 찾고 Board와 Account를 저장하세요. iOS EXIF 카메라로 다음 촬영을 시작하고 촬영 정보가 담긴 JPEG를 공개할 수 있습니다.",
       "linkLabel": "Adry 기능과 사용 방법"
     }
   },
@@ -55,13 +55,15 @@
   },
   "_design": "/Users/kent/Adry_Project/adry-company-site/public_information_usage_design.md",
   "specification": {
-    "revision": "2026-12-09.2",
-    "verifiedAt": "2026-12-09",
-    "reviewedFeatureHash": "c10b24010cdccad2ff3201dff5437395a982194d9e7e3b15ae76a72fa051766a",
+    "revision": "2026-12-18.1",
+    "verifiedAt": "2026-12-18",
+    "reviewedFeatureHash": "24803917fde6fd638c595cbc344716fab91f250653105d9c5750355275eedece",
     "coreActions": [
-      "upload",
+      "discover",
       "save",
-      "download"
+      "shoot",
+      "upload",
+      "export"
     ],
     "retiredFeatures": [
       {
@@ -131,7 +133,25 @@
       "checkedAt": "2026-12-09",
       "releaseDate": "2026-11-25",
       "url": "https://apps.apple.com/jp/app/adry/id1618734040"
-    }
+    },
+    "currentFeatureIds": [
+      "photo-upload",
+      "exif",
+      "photo-search",
+      "exif-board",
+      "board-save",
+      "account-save",
+      "exif-camera",
+      "photo-view",
+      "jpeg-export"
+    ],
+    "scopeSource": [
+      "adry-web-app/components/picks/FilePostUpload.tsx",
+      "adry-web-app/lib/works/filePostExifServer.ts",
+      "adry-web-app/app/api/exif-board-saves/route.ts",
+      "Audrey/functions/src/file_posts.ts",
+      "Audrey/Audry/Controller/Works/View/ExifCameraView.swift"
+    ]
   },
   "exif": {
     "fields": [
@@ -246,7 +266,7 @@
       "serialNumber",
       "ownerName",
       "userComment",
-      "MakerNote",
+      "unparsedMakerNote",
       "deviceIdentifier"
     ],
     "demoPhotos": [

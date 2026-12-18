@@ -7,7 +7,7 @@
   var translations = {
     ja: {
       policyNote: "このページはAIとデータの取り扱い方針です。Adryの現行機能と使い方は公式Productページをご覧ください。",
-      productDefinition: "Adryは、Upload（素材の提供）・Save（選択と保存）・Download（取得）を中心に、素材の発見から作品の制作・公開までを支えるプラットフォームです。",
+      productDefinition: "Adryは、写真のEXIFから機材や撮影条件を探し、写真やEXIFのBoardを保存して、次の撮影につなげる写真中心のプラットフォームです。",
       productOfficialLink: "Adryの機能と使い方",
       siteTitleSuffix: " | Ａｕｄｒｅｙ合同会社",
       navHome: "ホーム",
@@ -95,7 +95,7 @@
 
     en: {
       policyNote: "This page explains AI and data handling policies. For current Adry features and instructions, use the official Product page.",
-      productDefinition: "Adry is a creative platform centered on Upload, Save and Download, connecting creative resources with discovery, creation and published works.",
+      productDefinition: "Adry is a photography platform for discovering camera settings through EXIF, saving photos and EXIF Boards, and taking those references into your next shoot.",
       productOfficialLink: "Adry features and how to use them",
       siteTitleSuffix: " | Audrey LLC",
       navHome: "Home",
@@ -183,7 +183,7 @@
 
     ko: {
       policyNote: "이 페이지는 AI와 데이터 처리 방침을 설명합니다. Adry의 현재 기능과 사용 방법은 공식 Product 페이지를 확인하세요.",
-      productDefinition: "Adry는 Upload(소재 제공)·Save(선택과 저장)·Download(획득)를 중심으로 소재 발견부터 작품 제작·공개까지 지원하는 플랫폼입니다.",
+      productDefinition: "Adry는 사진의 EXIF로 장비와 촬영 조건을 탐색하고, 사진과 EXIF Board를 저장해 다음 촬영에 활용하는 사진 중심 플랫폼입니다.",
       productOfficialLink: "Adry 기능과 사용 방법",
       siteTitleSuffix: " | 오드리 합동회사",
       navHome: "홈",

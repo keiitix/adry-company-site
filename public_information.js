@@ -87,7 +87,7 @@ for(const file of ['terms/index.html','guidelines/index.html','privacy/index.htm
  sync(target,fs.readFileSync(target,'utf8').replace(/href="\/\?page=adry"/g,'href="/product/"'));
 }
 let copy='# Adry 外部公開用原稿（生成物・未送信）\n\n正本: product-profile.json。公開前に現行配布版との一致を確認してください。\n';
-for(const [lang,c] of Object.entries(profile.locales)) copy+=`\n## ${lang}\n\nApp StoreマーケティングURL: ${c.url}\n\n説明文:\n${c.description}\n\n${c.definition}\nUpload → Discover → Save → Download → Work\n\n機能と使い方: ${c.url}\n\nnote・公式SNSプロフィール:\nAdry — ${profile.category}\n${c.definition}\n${c.url}\n\n`;
+for(const [lang,c] of Object.entries(profile.locales)) copy+=`\n## ${lang}\n\nApp StoreマーケティングURL: ${c.url}\n\n説明文:\n${c.description}\n\n${c.definition}\nDiscover → Save → Shoot (iOS) → Upload → Export\n\n機能と使い方: ${c.url}\n\nnote・公式SNSプロフィール:\nAdry — ${profile.category}\n${c.definition}\n${c.url}\n\n`;
 for(const [lang,c] of Object.entries(profile.exif.locales)) copy+=`\n## EXIF / ${lang}\n${require('./product/current_content.json')[lang].exifIntro}\n${c.url}\n${require('./product/current_content.json')[lang].storeNote}\n`;
 copy+='## note過去記事への追記\n\nこの記事は執筆当時の開発・運営記録です。Adryの現行機能・使い方は公式プロダクトページをご確認ください。https://adry.jp/product/\n';
 sync(path.join(root,'external_public_copy.md'),copy);
@@ -117,7 +117,10 @@ else {
     const software=graph.find(x=>x['@type']==='SoftwareApplication');
     assert.equal(software['@id'],profile.softwareId);
     assert.equal(software.url,ja.url);
-    assert.equal(software.featureList.length,12);
+    assert.equal(software.featureList.length,profile.specification.currentFeatureIds.length);
+    // 🛡️ Work等の旧入口を現行機能として再掲載しない。履歴説明とは分けて判定する。
+    for (const id of profile.specification.currentFeatureIds) assert.ok(html.includes(`id="feature-${id}"`));
+    for (const id of ['audio','video','document','logic','xcode','work-publish','catalog']) assert.ok(!html.includes(`id="feature-${id}"`));
     assert.equal(graph.filter(x=>['MobileApplication','WebApplication'].includes(x['@type'])).length,2);
   }
 }

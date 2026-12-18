@@ -37,3 +37,6 @@
 
 ## 2026-12-09 15:35 JST 本番確認
 実装担当AI: Codex / 日付時間: 2026-12-09 15:35 JST / 変更箇所: 配備記録 / 変更理由: ローカル実装と実配信を区別 / 変更内容: 会社の実装01dff8f/補正6f462e0、Web実装007365fをorigin/mainへ反映。会社Pages/整合CI成功、本番9URL監査pass、版付きCSS 4f569700dde2d1df・JS 219bfb43dad3e451がローカルとバイト一致。data-aiは200/selfcanonical/用途案内/旧ナビ消去を確認。Web公開写真の通常HTMLで日英韓の公式EXIFリンク、英韓200、Canon EOS R50検索200・本人指定写真あり・公式説明リンク・noindexを確認。公開整合CIとGitleaks成功。Semgrepは既存35指摘でfailureだが前回pinned結果の指摘本文と完全一致し今回の追加なし / 補足: /tmp/adry-exif-production-{audit.json,web.json,photo.html}。今回起動した検証Server4189は停止済み、従来3000/4173と常駐Pythonは変更なし。再起動・Functions/Rules/バックフィル不要。Googleの索引/AI要約、GA実着信、外部サービス管理、Cloudflare HTTP301は未実施/未検証。本人操作は会社external_service_steps.md。以降の記録だけのコミットは配信コードを変えずWeb [skip-cd]で再ビルドを省略する。
+
+
+実装担当AI: Codex / 日付時間: 2026-12-18 JST / 変更箇所: 同階層の公開情報生成物・原稿 / 変更理由: 写真とEXIF中心の現行仕様へProductを更新 / 変更内容: 日英韓の9機能・5フロー、JPEG新規受付・EXIF Board・iOSカメラ・端末出力の境界を同期。旧機能を現行機能として紹介しない / 補足: 正本・根拠・検証・反映と制約は /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md の2026-12-18節。既存デザイン・法務本文・アプリ機能は不変。

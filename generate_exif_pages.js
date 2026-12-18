@@ -24,8 +24,8 @@ for (const [lang, meta] of Object.entries(p.exif.locales)) {
 <header class="product-hero"><div><p class="product-category">Adry / EXIF</p><h1 class="product-flow-title">${e(meta.title)}</h1><p>${e(c.verified)}: <time datetime="${p.specification.verifiedAt}">${p.specification.verifiedAt}</time></p></div><div><p>${e(c.exifIntro)}</p><p>${e(c.availability)}</p><a class="product-access-link" href="${p.locales[lang].url}">${e(c.backProduct)}</a></div></header>
 <section><h2>${e(c.stepsHeading)}</h2><ol>${c.steps.map(s=>`<li>${e(s)}</li>`).join('')}</ol></section>
 <section id="try"><h2>${e(c.demoHeading)}</h2><p>${e(c.demoIntro)}</p><a class="product-access-link" href="${demo.url}">${e(c.openPhoto)}</a><ul>${searches}</ul><a class="product-access-link" href="${p.webUrl}">${e(c.join)}</a></section>
-<section><h2>${e(c.screenHeading)}</h2><figure><a href="${assets}/product/${demo.screenshot}"><img src="${assets}/product/${demo.screenshot}" alt="${e(c.screenNote)}" width="1024" height="1289" loading="lazy"></a><figcaption>${e(c.screenNote)}</figcaption></figure><figure><img src="${assets}/product/02-discover-list.png" alt="${e(c.search)}" width="1010" height="688" loading="lazy"><figcaption>${e(c.search)}</figcaption></figure></section>
-<section><h2>${e(c.fieldsHeading)}</h2><ul>${p.exif.fields.map(f=>`<li>${e(f.labels[lang])}</li>`).join('')}</ul></section>
+<section><h2>${e(c.screenHeading)}</h2><figure><a href="${assets}/product/${demo.screenshot}"><img src="${assets}/product/${demo.screenshot}" alt="${e(c.screenNote)}" width="1024" height="1289" loading="lazy"></a><figcaption>${e(c.screenNote)}</figcaption></figure></section>
+<section><h2>${e(c.fieldsHeading)}</h2><p>${e(c.extraFields)}</p><ul>${p.exif.fields.map(f=>`<li>${e(f.labels[lang])}</li>`).join('')}</ul></section>
 <section><h2>${e(c.privacyHeading)}</h2><p>${e(c.privacy)}</p><h2>${e(c.limitsHeading)}</h2><p>${e(c.limits)}</p></section>
 <a class="product-access-link" href="${p.locales[lang].url}">${e(c.backProduct)}</a>
 </article></main>${chrome('footer')}<script src="${assets}/js/i18n.js"></script></body></html>\n`;
