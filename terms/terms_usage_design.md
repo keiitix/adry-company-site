@@ -33,3 +33,8 @@
 
 
 実装担当AI: Codex / 日付時間: 2026-12-09 JST / 変更箇所: 公開情報同期 / 変更理由: 公式Productへの情報集約 / 変更内容: 同階層HTMLのJS内容ハッシュ参照だけを更新。法務本文・フォーム不変。 / 補足: 正本・検証・公開手順は /Users/kent/Adry_Project/adry-company-site/public_information_usage_design.md。通常配備が必要、常駐再起動/Rules/Functions/バックフィル不要。
+
+
+## 2026-12-19 現行写真機能を反映した規約
+
+実装担当AI: Codex / 日付時間: 2026-12-19 11:06 JST / 変更箇所: ../update_legal.js、index.html / 変更理由: 会社の公開原稿をアプリ・Webの2026-12-19版と合わせる / 変更内容: 日本語の第3・7〜10条と改定日を同期。会社ページの公開言語構成は既存の日本語 / 補足: 日英韓の全文はAdryアプリとWeb。出典・検証は adry-web-app/app/terms/terms_usage_design.md。
