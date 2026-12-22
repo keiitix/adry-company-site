@@ -38,7 +38,7 @@
     "scopeText": "現在は写真とEXIFを中心とした仕様です。音源・動画・文書・制作ファイルの新規アップロード、Workの作成・公開、Public Catalogを現行の入口として案内しません。旧データの互換処理が残っていても、新規利用できる機能を意味しません。"
   },
   "en": {
-    "specHeading": "Current Adry and its official feature guide",
+    "specHeading": "What Adry does today",
     "verified": "Specification checked",
     "specText": "Adry is a photography platform for discovering camera settings through EXIF, saving photos and EXIF Boards, and taking those references into your next shoot.",
     "historyHeading": "Current features and past release notes",

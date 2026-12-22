@@ -252,11 +252,11 @@
       "breadcrumbProduct": "Product"
     },
     "hero": {
-      "category": "Creative Infrastructure Platform",
+      "category": "See how a photo was shot",
       "title": "Adry",
       "webLink": "Open Web Application (adry-jp.com) ↗",
       "iosLink": "View iOS App on the App Store ↗",
-      "statement": "Find a photograph. Understand its settings. Take your next shot.",
+      "statement": "Find a photo you like. See its settings. Try them on your iPhone.",
       "summary": "Adry is a photography platform for discovering camera settings through EXIF, saving photos and EXIF Boards, and taking those references into your next shoot."
     },
     "indexLabel": "From discovery to your next photograph",
@@ -299,9 +299,9 @@
         "num": "02",
         "id": "save",
         "stage": "Save",
-        "shortSub": "Keep photos and Boards",
+        "shortSub": "Photos you want to come back to",
         "surface": "Web · iOS",
-        "heading": "Save｜Keep photos and Boards",
+        "heading": "Save｜Photos you want to come back to",
         "lead": "Choose an Adry destination, save name and visibility. An ordinary save without device export organizes the photograph inside Adry.",
         "cols": 2,
         "steps": [
@@ -327,9 +327,9 @@
         "num": "03",
         "id": "shoot",
         "stage": "Shoot",
-        "shortSub": "Start from EXIF",
+        "shortSub": "Use a photo's settings on your iPhone",
         "surface": "iOS",
-        "heading": "Shoot｜Start from EXIF",
+        "heading": "Shoot｜Use a photo's settings on your iPhone",
         "lead": "In the iOS camera, use a saved photograph’s EXIF as a starting point. Camera and photo-library permissions are requested when needed.",
         "cols": 2,
         "steps": [
@@ -400,9 +400,9 @@
         "num": "05",
         "id": "download",
         "stage": "Export",
-        "shortSub": "Obtain a JPEG",
+        "shortSub": "Download a JPEG",
         "surface": "Web · iOS",
-        "heading": "Export｜Obtain a JPEG",
+        "heading": "Export｜Download a JPEG",
         "lead": "Use the existing JPEG export operation in the photo save modal. Authentication, publication status and other export conditions must be met.",
         "cols": 2,
         "steps": [

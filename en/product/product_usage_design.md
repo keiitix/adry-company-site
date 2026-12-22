@@ -19,3 +19,6 @@
 
 
 実装担当AI: Codex / 日付時間: 2026-12-18 JST 提供画像 / 変更箇所: Product/EXIFの生成画像と説明 / 変更理由: 本人提供の現行iOS8画面を紹介へ反映 / 変更内容: 原画像を加工せず配置、日英韓alt/キャプション・構造化データを同期。実画面と体験URLの別写真を区別 / 補足: 正本・出典・検証・反映は /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md の本日「本人提供」節。仕様・デザイン・アプリは不変。
+
+
+実装担当AI: Claude (Opus 5.6) / 日付時間: 2026-12-22 21:40 JST / 変更箇所: product/workflow_content.json（en）・product/current_content.json（en）・en/product/index.html（生成物） / 変更理由: 研斗さんの依頼。アメリカとヨーロッパの人に、何ができるかを普通の言葉で伝える / 変更内容: 英語ページだけ、冒頭の短文・紹介文・Save/Shoot/Exportの見出し・仕様欄の見出しを言い換え。App Storeの英語サブタイトル「See how a photo was shot」とそろえた / 補足: 詳細と検証の正本は /Users/kent/Adry_Project/adry-company-site/product/product_usage_design.md の同日節。日本語・韓国語・JSON-LD・デザインは変更なし。
